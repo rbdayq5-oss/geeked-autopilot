@@ -58,7 +58,7 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-        with: {fetch-depth: 0}
+        with: {ref: main, fetch-depth: 0}
       - name: Tools
         run: |
           curl -LsSf https://astral.sh/uv/install.sh | sh
@@ -107,7 +107,7 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
-        with: {fetch-depth: 0}
+        with: {ref: main, fetch-depth: 0}
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - name: Tools
@@ -153,6 +153,7 @@ jobs:
       matrix: {share: [0, 1, 2, 3, 4, 5, 6, 7]}
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium && (command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg))
@@ -170,6 +171,7 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium && (command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg))
