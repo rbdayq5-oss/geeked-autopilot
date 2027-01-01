@@ -127,10 +127,10 @@
   {
    "id": "train",
    "who": "Y",
-   "text": "I'm in training, Greg.",
+   "text": "I am in training, Greg.",
    "cap": [
-    "I'm in *training,",
-    "Greg."
+    "I am in",
+    "*training, Greg."
    ]
   },
   {
@@ -272,10 +272,11 @@
   {
    "id": "last",
    "who": "N",
-   "text": "You put the pickle jar back.",
+   "text": "You do one last rep with the pickle jar.",
    "cap": [
-    "You put the",
-    "*pickle jar back."
+    "You do one",
+    "last rep with",
+    "the *pickle jar."
    ]
   }
  ]

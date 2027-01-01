@@ -63,10 +63,10 @@
   {
    "id": "far",
    "who": "Y",
-   "text": "How far out there?",
+   "text": "Where will my face go?",
    "cap": [
-    "How *far out",
-    "there?"
+    "Where will my",
+    "*face go?"
    ]
   },
   {
@@ -109,10 +109,10 @@
   {
    "id": "everywhere",
    "who": "Y",
-   "text": "I'm going to be everywhere.",
+   "text": "I'll be on every desk.",
    "cap": [
-    "I'm going to",
-    "be *everywhere."
+    "I'll be on",
+    "every *desk."
    ]
   },
   {
@@ -158,9 +158,9 @@
   {
    "id": "still",
    "who": "Y",
-   "text": "It's called exposure, Greg.",
+   "text": "That's called exposure, Greg.",
    "cap": [
-    "It's called",
+    "That's called",
     "*exposure, Greg."
    ]
   },
@@ -215,10 +215,10 @@
   {
    "id": "deny",
    "who": "Y",
-   "text": "Haven't seen them, ma'am.",
+   "text": "No, I haven't seen them.",
    "cap": [
-    "Haven't seen them,",
-    "ma'am."
+    "No, I haven't",
+    "*seen them."
    ]
   },
   {
@@ -253,10 +253,10 @@
   {
    "id": "so",
    "who": "Y",
-   "text": "So the copies were...",
+   "text": "Wait, those were copies?",
    "cap": [
-    "So the *copies",
-    "were..."
+    "Wait, those were",
+    "*copies?"
    ]
   },
   {
