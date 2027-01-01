@@ -165,9 +165,9 @@ export function build({ THREE, scene, tl }) {
   add('ornament', n('ornament'), (t, u, lt) => { show('greg', t, { x: 3.45, z: .1, ry: -.4, talk: 1, lid: .35, low: .4, tilt: -.12, smile: -.3, brow: .4, gx: -.5, hy: -.2, L: [-.8, 1.55, .55], R: [.8, 1.55, .55], kl: 'open', kr: 'open', noblink: 1 }); return gregc(u, { d0: 8.2, d1: 7.4 }); });
   // ---- hand
   add('hand1', w('hand', 2), (t, u, lt) => {
-    me(t, { ry: .55, lean: .25, lid: .32, smile: .45, gx: .5, hy: .2, R: [1.0, 1.55, .95], kr: 'fist', L: [-.3, 1.2, .5], kl: 'fist', noblink: 1 }); EN.visible = true;
+    me(t, { ry: .55, lean: .22, lid: .32, smile: .45, gx: .5, hy: .2, R: [1.08, 2.0, .85], kr: 'fist', L: [-.3, 1.2, .5], kl: 'fist', noblink: 1 }); EN.visible = true;
     gn(t, { lid: .55, gx: -.4, smile: .35, arm: -.75 });
-    return two(u);
+    return { pos: [-.28, 3.0, lerp(11.4, 10.6, u)], look: [-.28, 2.45, 0], focus: 10.4, at: [-.28, 0, 0], fov: 30 };
   });
   add('hand2', tl.duration + .1, (t, u, lt) => {
     show('you', t, { x: 0, z: 0, ry: 0, lid: .3, low: .22, smile: .45, gx: .15, hy: .05, R: [.55, 1.55, .95], kr: 'fist', L: [-.5, 1.15, .45], kl: 'fist' }); EN.visible = true;
