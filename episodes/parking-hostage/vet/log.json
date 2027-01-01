@@ -17,6 +17,24 @@
      "fix": "COINS ONLY."
     }
    ]
+  },
+  {
+   "role": "stills",
+   "reviewer": "Marco",
+   "key": "8cf12ce394236abfeb97fd4ab3bbfda0839f5e091f35dfa94fab4d92bfe55b78",
+   "round": 4,
+   "turn": 1,
+   "score": 9.0,
+   "passed": false,
+   "open": [
+    {
+     "id": "stills1-1",
+     "level": "must",
+     "time": "11.4-12.9",
+     "problem": "On the first shock ('Don't you DIE on me, buddy!') your eyes stay sleepy half-closed slits, so the close reaction with wide eyes on the first shock is missing and you look calm instead of shocked.",
+     "fix": "Open your eyes wide and round (white showing all round the pupils) in this close reaction, with the same raised hands and open mouth."
+    }
+   ]
   }
  ]
 }
