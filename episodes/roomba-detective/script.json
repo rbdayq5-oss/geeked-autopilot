@@ -270,10 +270,10 @@
   {
    "id": "open",
    "who": "N",
-   "text": "You open the Roomba's dust bin.",
+   "text": "You open the little bin.",
    "cap": [
     "You open the",
-    "*Roomba's dust bin."
+    "*little bin."
    ]
   },
   {

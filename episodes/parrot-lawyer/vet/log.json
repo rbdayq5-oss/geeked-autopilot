@@ -27,6 +27,31 @@
      "fix": "Objection, your honor!"
     }
    ]
+  },
+  {
+   "role": "script",
+   "reviewer": "Nadia",
+   "key": "0e01ad65533d299a61cc042d02e7154e64363c418709b90d72f5921f5c38527d",
+   "hook_seconds": 2.0,
+   "turn": 3,
+   "score": 9.8,
+   "passed": true,
+   "open": [
+    {
+     "id": "script2-1",
+     "level": "nit",
+     "time": "obj2",
+     "problem": "The parrot repeats the exact same objection line, which is funny, but it lands the same way twice.",
+     "fix": "Objection, your honor!"
+    },
+    {
+     "id": "script3-1",
+     "level": "nit",
+     "time": "price",
+     "problem": "The shop man no longer names a price; 'That's a lot of money' sounds like him reacting, not charging you.",
+     "fix": "That bird costs a lot of money."
+    }
+   ]
   }
  ]
 }
