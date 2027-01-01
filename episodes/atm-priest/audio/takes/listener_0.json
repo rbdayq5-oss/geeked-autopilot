@@ -1,0 +1,1 @@
+{"line": "He's a very good listener.", "who": "Y", "text": " He's a very good listener.", "acc": 1.0, "sim": 0.862596869468689, "dur": 1.9946666666666666, "wps": 2.5066844919786098, "words": [{"w": "He's", "s": 0.0, "e": 0.34}, {"w": "a", "s": 0.34, "e": 0.58}, {"w": "very", "s": 0.58, "e": 0.98}, {"w": "good", "s": 0.98, "e": 1.36}, {"w": "listener.", "s": 1.36, "e": 1.76}]}

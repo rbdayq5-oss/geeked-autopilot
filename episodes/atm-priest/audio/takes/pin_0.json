@@ -1,0 +1,1 @@
+{"line": "Please enter your PIN.", "who": "M", "text": " please enter your PIN.", "acc": 1.0, "sim": 1.0, "dur": 1.8346666666666667, "wps": 2.1802325581395348, "words": [{"w": "please", "s": 0.0, "e": 0.3}, {"w": "enter", "s": 0.3, "e": 0.62}, {"w": "your", "s": 0.62, "e": 0.84}, {"w": "PIN.", "s": 0.84, "e": 1.36}]}

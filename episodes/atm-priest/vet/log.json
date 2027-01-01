@@ -1,0 +1,29 @@
+{
+ "rounds": [
+  {
+   "role": "script",
+   "reviewer": "Nadia",
+   "key": "308b871d03f86ab8abf7adff3bb28cd0ccc3cfebe05e893bcefdbac3cae4014e",
+   "hook_seconds": 2.5,
+   "turn": 1,
+   "score": 9.8,
+   "passed": true,
+   "open": [
+    {
+     "id": "script1-1",
+     "level": "nit",
+     "time": "thanks",
+     "problem": "this line only repeats the joke and could be cut with nothing lost",
+     "fix": "Already feels lighter."
+    },
+    {
+     "id": "script1-2",
+     "level": "nit",
+     "time": "last",
+     "problem": "the last line is gentle; it brings the receipt back but is not the punchiest line in the script",
+     "fix": "You frame the receipt as proof of the miracle."
+    }
+   ]
+  }
+ ]
+}

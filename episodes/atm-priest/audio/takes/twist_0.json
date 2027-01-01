@@ -1,0 +1,1 @@
+{"line": "Your penance is twenty dollars.", "who": "M", "text": " Your penance is $20.", "acc": 0.8888888888888888, "sim": 1.0, "dur": 2.005333333333333, "wps": 2.4933510638297873, "words": [{"w": "Your", "s": 0.0, "e": 0.2}, {"w": "penance", "s": 0.2, "e": 0.64}, {"w": "is", "s": 0.64, "e": 0.86}, {"w": "$20.", "s": 0.86, "e": 1.3}]}
