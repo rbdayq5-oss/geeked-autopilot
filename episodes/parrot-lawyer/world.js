@@ -59,15 +59,15 @@ export function cage() {
   for (const x of [-.5, .5]) mesh(cyl(.045, .045, 2.6, 12), C, g, [x, 2.18, .68]);
   for (const x of [-.4, .4]) mesh(cyl(.045, .045, 2.6, 12), C, g, [x, 2.18, -.68]);
   // dome and hook
-  mesh(ball(.86, 28, 18), C, g, [0, 3.58, 0], [0, 0, 0], [1, .55, 1]);
-  mesh(cyl(.3, .36, .22, 20), C, g, [0, 3.44, 0]);
-  mesh(ball(.15, 16, 12), D, g, [0, 4.12, 0]);
-  mesh(cyl(.045, .045, .5, 12), D, g, [0, 4.42, 0]);
+  mesh(cyl(.84, .88, .18, 24), C, g, [0, 3.42, 0]);
+  mesh(ball(.78, 28, 18), plastic('#ff9d1c', { roughness: .4 }), g, [0, 3.62, 0], [0, 0, 0], [1, .44, 1]);
+  mesh(ball(.15, 16, 12), D, g, [0, 4.0, 0]);
+  mesh(cyl(.045, .045, .5, 12), D, g, [0, 4.3, 0]);
   return { g };
 }
 
 export function cracker() {
-  const g = new THREE.Group(), C = clay('#e8b45a'), K = clay('#c98d3e');
+  const g = new THREE.Group(), C = clay('#c0701f'), K = clay('#ffe9b0');
   mesh(box(.46, .4, .15, .07), C, g);
   for (const [x, y] of [[-.12, .08], [.1, .1], [-.02, -.08], [.14, -.06], [-.14, -.04]]) for (const z of [.08, -.08]) mesh(ball(.03, 8, 6), K, g, [x, y, z]);
   return g;
