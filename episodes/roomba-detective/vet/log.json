@@ -24,6 +24,45 @@
      "fix": "Dinner's ready, love."
     }
    ]
+  },
+  {
+   "role": "script",
+   "reviewer": "Quinn",
+   "key": "7f66c02eba1ed3215185fec80612458a04873d052d36a158f05ffd238dc7e22f",
+   "hook_seconds": 1.9,
+   "turn": 2,
+   "score": 9.6,
+   "passed": true,
+   "open": [
+    {
+     "id": "script1-1",
+     "level": "nit",
+     "time": "clues",
+     "problem": "The line repeats the clue idea from spin and does not push the case forward.",
+     "fix": "He's dusting for prints!"
+    },
+    {
+     "id": "script1-2",
+     "level": "nit",
+     "time": "nan",
+     "problem": "Nan sounds like she is playing along instead of flatly doubting you.",
+     "fix": "Dinner's ready, love."
+    },
+    {
+     "id": "script2-1",
+     "level": "nit",
+     "time": "clues",
+     "problem": "The line repeats the clue idea from spin and does not push the case forward.",
+     "fix": "He's dusting for prints!"
+    },
+    {
+     "id": "script2-2",
+     "level": "nit",
+     "time": "nan",
+     "problem": "Nan sounds like she is playing along instead of flatly doubting you.",
+     "fix": "Dinner's ready, love."
+    }
+   ]
   }
  ]
 }

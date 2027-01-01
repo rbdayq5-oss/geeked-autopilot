@@ -1,16 +1,16 @@
 {
- "reviewer": "Dev",
+ "reviewer": "Quinn",
  "made_this_video": false,
- "hook_seconds": 2.0,
+ "hook_seconds": 1.9,
  "chain": [
-  {"line": "hook", "waiting_for": "how the Roomba will solve your sock problem"},
+  {"line": "hook", "waiting_for": "what you ask the vacuum to investigate"},
   {"line": "kneel", "waiting_for": "what you say to the little robot"},
-  {"line": "socks", "waiting_for": "who the robot will suspect"},
+  {"line": "socks", "waiting_for": "whether the robot takes the sock case"},
   {"line": "afoot", "waiting_for": "what clue the robot finds first"},
-  {"line": "sofa", "waiting_for": "what the robot bumps into next"},
-  {"line": "rug", "waiting_for": "how you will explain the rug chewing"},
+  {"line": "sofa", "waiting_for": "what the bump into the sofa means"},
+  {"line": "rug", "waiting_for": "how you explain the rug chewing"},
   {"line": "dock", "waiting_for": "what you think the robot's message means"},
-  {"line": "docks", "waiting_for": "how you connect the docks to the socks"},
+  {"line": "docks", "waiting_for": "how the docks lead back to your socks"},
   {"line": "crawl", "waiting_for": "where the robot is leading you"},
   {"line": "floor", "waiting_for": "what you tell your flatmate"},
   {"line": "shh", "waiting_for": "whether the flatmate will play along"},
@@ -18,7 +18,7 @@
   {"line": "error", "waiting_for": "what error four means to you"},
   {"line": "suspects", "waiting_for": "who the four suspects are"},
   {"line": "low", "waiting_for": "how you read the low battery warning"},
-  {"line": "time", "waiting_for": "how close the case is to going cold"},
+  {"line": "time", "waiting_for": "whether the case is about to go cold"},
   {"line": "nan", "waiting_for": "what you tell your nan"},
   {"line": "blink", "waiting_for": "what the red light means"},
   {"line": "bin", "waiting_for": "what you think is in the bin"},
@@ -41,5 +41,8 @@
   {"level": "nit", "time": "clues", "problem": "The line repeats the clue idea from spin and does not push the case forward.", "fix": "He's dusting for prints!"},
   {"level": "nit", "time": "nan", "problem": "Nan sounds like she is playing along instead of flatly doubting you.", "fix": "Dinner's ready, love."}
  ],
- "previous": []
+ "previous": [
+  {"id": "script1-1", "status": "open"},
+  {"id": "script1-2", "status": "open"}
+ ]
 }
