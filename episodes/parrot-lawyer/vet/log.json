@@ -9,6 +9,24 @@
    "score": 10,
    "passed": true,
    "open": []
+  },
+  {
+   "role": "script",
+   "reviewer": "Iris",
+   "key": "9f2d1b23d315e10cd076f9c4cb081b57d79066f77609297692ed7816f1416798",
+   "hook_seconds": 2.0,
+   "turn": 2,
+   "score": 9.9,
+   "passed": true,
+   "open": [
+    {
+     "id": "script2-1",
+     "level": "nit",
+     "time": "obj2",
+     "problem": "The parrot repeats the exact same objection line, which is funny, but it lands the same way twice.",
+     "fix": "Objection, your honor!"
+    }
+   ]
   }
  ]
 }

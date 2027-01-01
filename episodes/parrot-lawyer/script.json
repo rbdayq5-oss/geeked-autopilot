@@ -142,10 +142,10 @@
   {
    "id": "price",
    "who": "G",
-   "text": "That's four hundred dollars.",
+   "text": "That's a lot of money.",
    "cap": [
-    "That's *four",
-    "hundred dollars."
+    "That's a *lot",
+    "of money."
    ]
   },
   {
