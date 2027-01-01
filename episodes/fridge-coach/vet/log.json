@@ -1,0 +1,22 @@
+{
+ "rounds": [
+  {
+   "role": "script",
+   "reviewer": "Mara",
+   "key": "8766892c073c5ca56e56605335dd6aa147d1ea7a1675c563129e64bef3560ec4",
+   "hook_seconds": 2.2,
+   "turn": 1,
+   "score": 9.7,
+   "passed": true,
+   "open": [
+    {
+     "id": "script1-1",
+     "level": "should",
+     "time": "last",
+     "problem": "the last line brings back the pickle jar but is the softest line in the script; after 'You moved a lot of cheese.' and 'Same time tomorrow, champ?' it does not land a punch or loop back into the hook",
+     "fix": "You do one last rep with the pickle jar."
+    }
+   ]
+  }
+ ]
+}

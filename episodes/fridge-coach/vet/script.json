@@ -1,0 +1,40 @@
+{
+ "reviewer": "Mara",
+ "made_this_video": false,
+ "hook_seconds": 2.2,
+ "chain": [
+  {"line": "hook", "waiting_for": "what a workout with this fridge looks like"},
+  {"line": "open", "waiting_for": "who he is opening the door for at six a.m."},
+  {"line": "ready", "waiting_for": "how the fridge coach answers him"},
+  {"line": "ten", "waiting_for": "ten reps of what, inside a fridge"},
+  {"line": "curl", "waiting_for": "whether the coach is impressed by pickle jar curls"},
+  {"line": "burn", "waiting_for": "how hard the coach will push him"},
+  {"line": "burns", "waiting_for": "what the coach says about the pain"},
+  {"line": "proud", "waiting_for": "what the coach demands next"},
+  {"line": "shake", "waiting_for": "whether the coach approves of the protein shake"},
+  {"line": "sip", "waiting_for": "if one more sip is proper training fuel"},
+  {"line": "greg", "waiting_for": "how Greg reacts to the fridge workout"},
+  {"line": "gym", "waiting_for": "how you explain the fridge to Greg"},
+  {"line": "train", "waiting_for": "whether Greg buys the training story"},
+  {"line": "hour", "waiting_for": "what Greg says about the time of day"},
+  {"line": "push", "waiting_for": "what the coach does with Greg watching"},
+  {"line": "rival", "waiting_for": "why the coach is pointing at Greg"},
+  {"line": "form", "waiting_for": "who the coach prefers now"},
+  {"line": "jealous", "waiting_for": "how the coach answers your jealousy"},
+  {"line": "serious", "waiting_for": "what the championship means for this fridge"},
+  {"line": "yes", "waiting_for": "what the coach demands for the championship"},
+  {"line": "lean", "waiting_for": "what the last rep will be"},
+  {"line": "one", "waiting_for": "whether you can manage one more rep"},
+  {"line": "cant", "waiting_for": "how the coach answers that you are full"},
+  {"line": "twist", "waiting_for": "what all those reps were really for"},
+  {"line": "quiet", "waiting_for": "what the empty fridge means for you"},
+  {"line": "truth", "waiting_for": "how the coach explains the reps"},
+  {"line": "used", "waiting_for": "how he justifies all that cheese"},
+  {"line": "late", "waiting_for": "whether training continues tomorrow"},
+  {"line": "last", "waiting_for": "what happens to the pickle jar now"}
+ ],
+ "notes": [
+  {"level": "should", "time": "last", "problem": "the last line brings back the pickle jar but is the softest line in the script; after 'You moved a lot of cheese.' and 'Same time tomorrow, champ?' it does not land a punch or loop back into the hook", "fix": "You do one last rep with the pickle jar."}
+ ],
+ "previous": []
+}

@@ -1,0 +1,1 @@
+{"line": "You moved a lot of cheese.", "who": "M", "text": " You moved a lot of cheese.", "acc": 1.0, "sim": 1.0, "dur": 1.728, "wps": 3.4722222222222223, "words": [{"w": "You", "s": 0.0, "e": 0.14}, {"w": "moved", "s": 0.14, "e": 0.46}, {"w": "a", "s": 0.46, "e": 0.66}, {"w": "lot", "s": 0.66, "e": 0.8}, {"w": "of", "s": 0.8, "e": 0.96}, {"w": "cheese.", "s": 0.96, "e": 1.32}]}

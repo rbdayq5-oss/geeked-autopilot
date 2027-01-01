@@ -1,0 +1,1 @@
+{"line": "I am in training, Greg.", "who": "Y", "text": " I am in training Greg.", "acc": 1.0, "sim": 0.7903183698654175, "dur": 1.536, "wps": 3.2552083333333335, "words": [{"w": "I", "s": 0.0, "e": 0.18}, {"w": "am", "s": 0.18, "e": 0.34}, {"w": "in", "s": 0.34, "e": 0.48}, {"w": "training", "s": 0.48, "e": 0.96}, {"w": "Greg.", "s": 0.96, "e": 1.28}]}

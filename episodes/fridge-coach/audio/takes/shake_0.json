@@ -1,0 +1,1 @@
+{"line": "You chug a protein shake.", "who": "N", "text": " You chug a protein shake.", "acc": 1.0, "sim": 0.7514667510986328, "dur": 1.7653333333333334, "wps": 2.832326283987915, "words": [{"w": "You", "s": 0.0, "e": 0.16}, {"w": "chug", "s": 0.16, "e": 0.64}, {"w": "a", "s": 0.64, "e": 0.82}, {"w": "protein", "s": 0.82, "e": 1.2}, {"w": "shake.", "s": 1.2, "e": 1.56}]}
