@@ -1,0 +1,22 @@
+{
+ "rounds": [
+  {
+   "role": "script",
+   "reviewer": "Talia",
+   "key": "8cf12ce394236abfeb97fd4ab3bbfda0839f5e091f35dfa94fab4d92bfe55b78",
+   "hook_seconds": 2.0,
+   "turn": 1,
+   "score": 9.9,
+   "passed": true,
+   "open": [
+    {
+     "id": "script1-1",
+     "level": "nit",
+     "time": "refunds",
+     "problem": "The meter answers a refund nobody asked for, so the joke steps slightly sideways from the ransom idea.",
+     "fix": "COINS ONLY."
+    }
+   ]
+  }
+ ]
+}

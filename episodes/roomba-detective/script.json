@@ -1,0 +1,325 @@
+{
+ "title": "The Roomba is a detective",
+ "plant": "sock",
+ "twist": "forty",
+ "cast": {
+  "M": {
+   "voice": "am_michael",
+   "speed": 1.0,
+   "fx": "speaker"
+  },
+  "G": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "person": "greg"
+  },
+  "O": {
+   "voice": "bf_alice",
+   "speed": 1.0,
+   "person": "granny",
+   "fx": "old"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "N",
+   "text": "You're so fucking geeked, you think the Roomba is a detective.",
+   "cap": [
+    "You're so",
+    "*f**king geeked,",
+    "you think the",
+    "*Roomba",
+    "is a *DETECTIVE."
+   ]
+  },
+  {
+   "id": "kneel",
+   "who": "N",
+   "text": "You kneel beside the little robot.",
+   "cap": [
+    "You kneel beside",
+    "the *little robot."
+   ]
+  },
+  {
+   "id": "socks",
+   "who": "Y",
+   "text": "Who keeps stealing my socks?",
+   "cap": [
+    "Who keeps stealing",
+    "my *socks?"
+   ]
+  },
+  {
+   "id": "afoot",
+   "who": "Y",
+   "text": "The game is afoot, little guy.",
+   "cap": [
+    "The *game is afoot,",
+    "little guy."
+   ]
+  },
+  {
+   "id": "sofa",
+   "who": "N",
+   "text": "It bumps the sofa, deep in thought.",
+   "cap": [
+    "It bumps the sofa,",
+    "*deep in thought."
+   ]
+  },
+  {
+   "id": "rug",
+   "who": "G",
+   "text": "It's eating the rug again.",
+   "cap": [
+    "It's *eating the rug",
+    "again."
+   ]
+  },
+  {
+   "id": "dock",
+   "who": "M",
+   "text": "DOCK NOT FOUND.",
+   "cap": [
+    "*DOCK NOT FOUND."
+   ]
+  },
+  {
+   "id": "docks",
+   "who": "Y",
+   "text": "He's working the docks!",
+   "cap": [
+    "He's working",
+    "the *docks!"
+   ]
+  },
+  {
+   "id": "crawl",
+   "who": "N",
+   "text": "You crawl after it under the table.",
+   "cap": [
+    "You crawl after it",
+    "*under the table."
+   ]
+  },
+  {
+   "id": "floor",
+   "who": "G",
+   "text": "Why are you on the floor?",
+   "cap": [
+    "Why are you",
+    "on the *floor?"
+   ]
+  },
+  {
+   "id": "shh",
+   "who": "Y",
+   "text": "Shh! He's cracking the case!",
+   "cap": [
+    "*Shh!",
+    "He's cracking",
+    "the *case!"
+   ]
+  },
+  {
+   "id": "spin",
+   "who": "N",
+   "text": "It spins in a circle, scanning for clues.",
+   "cap": [
+    "It spins",
+    "in a circle,",
+    "*scanning for clues."
+   ]
+  },
+  {
+   "id": "error",
+   "who": "M",
+   "text": "ERROR FOUR.",
+   "cap": [
+    "*ERROR FOUR."
+   ]
+  },
+  {
+   "id": "suspects",
+   "who": "Y",
+   "text": "That's four suspects.",
+   "cap": [
+    "That's",
+    "*four suspects."
+   ]
+  },
+  {
+   "id": "low",
+   "who": "M",
+   "text": "LOW BATTERY.",
+   "cap": [
+    "*LOW BATTERY."
+   ]
+  },
+  {
+   "id": "time",
+   "who": "Y",
+   "text": "He's running out of time!",
+   "cap": [
+    "He's *running out",
+    "of time!"
+   ]
+  },
+  {
+   "id": "nan",
+   "who": "O",
+   "text": "Is it finding anything, dear?",
+   "cap": [
+    "Is it *finding",
+    "anything, dear?"
+   ]
+  },
+  {
+   "id": "blink",
+   "who": "N",
+   "text": "It stops. The red light blinks.",
+   "cap": [
+    "It stops.",
+    "The red light",
+    "*blinks."
+   ]
+  },
+  {
+   "id": "bin",
+   "who": "M",
+   "text": "PLEASE EMPTY THE BIN.",
+   "cap": [
+    "PLEASE *EMPTY",
+    "THE BIN."
+   ]
+  },
+  {
+   "id": "evidence",
+   "who": "Y",
+   "text": "He found evidence in the bin!",
+   "cap": [
+    "He found *evidence",
+    "in the bin!"
+   ]
+  },
+  {
+   "id": "clues",
+   "who": "Y",
+   "text": "The clues are everywhere!",
+   "cap": [
+    "The *clues are",
+    "everywhere!"
+   ]
+  },
+  {
+   "id": "guard",
+   "who": "N",
+   "text": "You stand guard by the door.",
+   "cap": [
+    "You stand",
+    "*guard by the door."
+   ]
+  },
+  {
+   "id": "vacuum",
+   "who": "G",
+   "text": "It's a vacuum, mate.",
+   "cap": [
+    "It's a *vacuum,",
+    "mate."
+   ]
+  },
+  {
+   "id": "best",
+   "who": "Y",
+   "text": "He's the best detective in this house.",
+   "cap": [
+    "He's the *best",
+    "detective in",
+    "this house."
+   ]
+  },
+  {
+   "id": "quiet",
+   "who": "N",
+   "text": "The whole house goes quiet.",
+   "cap": [
+    "The whole house",
+    "*goes quiet."
+   ]
+  },
+  {
+   "id": "truth",
+   "who": "Y",
+   "text": "Do you even care about the truth?",
+   "cap": [
+    "Do you even care",
+    "about the *truth?"
+   ]
+  },
+  {
+   "id": "full",
+   "who": "M",
+   "text": "BIN FULL.",
+   "cap": [
+    "*BIN FULL."
+   ]
+  },
+  {
+   "id": "open",
+   "who": "N",
+   "text": "You open the Roomba's dust bin.",
+   "cap": [
+    "You open the",
+    "*Roomba's dust bin."
+   ]
+  },
+  {
+   "id": "forty",
+   "who": "M",
+   "text": "FORTY SOCKS INSIDE.",
+   "cap": [
+    "*FORTY SOCKS",
+    "INSIDE."
+   ]
+  },
+  {
+   "id": "thief",
+   "who": "Y",
+   "text": "You've been stealing them?!",
+   "cap": [
+    "You've been",
+    "*stealing them?!"
+   ]
+  },
+  {
+   "id": "dock2",
+   "who": "N",
+   "text": "The Roomba hums and rolls away.",
+   "cap": [
+    "The Roomba *hums",
+    "and rolls away."
+   ]
+  },
+  {
+   "id": "closed",
+   "who": "Y",
+   "text": "Case closed.",
+   "cap": [
+    "*Case closed."
+   ]
+  },
+  {
+   "id": "last",
+   "who": "N",
+   "text": "You offer the detective your last sock.",
+   "cap": [
+    "You offer the",
+    "detective your",
+    "last *sock."
+   ]
+  }
+ ]
+}

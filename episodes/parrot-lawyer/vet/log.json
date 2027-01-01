@@ -1,0 +1,14 @@
+{
+ "rounds": [
+  {
+   "role": "script",
+   "reviewer": "Mara",
+   "key": "6a3e185f19e791d62290ce0925f08779158238ec4be8b2889bb4dcc60d99c5ef",
+   "hook_seconds": 2.2,
+   "turn": 1,
+   "score": 10,
+   "passed": true,
+   "open": []
+  }
+ ]
+}
