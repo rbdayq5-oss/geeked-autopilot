@@ -1,13 +1,13 @@
 {
- "reviewer": "Quill",
- "made_this_video": false,
- "codes": {"stills_1": "GUXNM", "stills_2": "HXELR", "stills_3": "DZKKA", "stills_4": "HJKNR", "stills_5": "DZRKZ"},
- "notes": [],
- "previous": [
-  {"id": "stills1-1", "status": "fixed"},
-  {"id": "stills1-2", "status": "fixed"},
-  {"id": "stills1-3", "status": "fixed"},
-  {"id": "stills1-4", "status": "fixed"},
-  {"id": "stills1-5", "status": "fixed"}
- ]
+  "reviewer": "Vera",
+  "made_this_video": false,
+  "codes": {
+    "stills_1": "LKRCC",
+    "stills_2": "EUDZP",
+    "stills_3": "AFGHT",
+    "stills_4": "GPJMX",
+    "stills_5": "NJEJM"
+  },
+  "notes": [],
+  "previous": []
 }

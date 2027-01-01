@@ -196,6 +196,16 @@
    "score": 10,
    "passed": true,
    "open": []
+  },
+  {
+   "role": "stills",
+   "reviewer": "Vera",
+   "key": "7f66c02eba1ed3215185fec80612458a04873d052d36a158f05ffd238dc7e22f",
+   "round": 6,
+   "turn": 3,
+   "score": 10,
+   "passed": true,
+   "open": []
   }
  ]
 }
