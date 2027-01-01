@@ -154,7 +154,7 @@ jobs:
     timeout-minutes: 180
     strategy:
       fail-fast: false
-      matrix: {share: [0, 1, 2, 3, 4, 5, 6, 7]}
+      matrix: {share: [0, 1, 2, 3, 4, 5]}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
@@ -164,7 +164,7 @@ jobs:
       - run: |
           set -euo pipefail
           EP="${{ inputs.episode }}"; [[ "$EP" =~ ^[a-z0-9-]+$ ]] || exit 1
-          export EP SHARD=${{ matrix.share }}/8
+          export EP SHARD=${{ matrix.share }}/6
           node render.mjs video "out/$EP.silent.mp4" "${{ inputs.samples }}"
       - uses: actions/upload-artifact@v4
         with: {name: "share-${{ matrix.share }}", path: out, retention-days: 1}
@@ -187,9 +187,8 @@ jobs:
           [[ "$EP" =~ ^[a-z0-9-]+$ && "$B" =~ ^render-[a-z0-9-]+$ ]] || exit 1
           export EP
           mkdir -p "out/$EP.silent.mp4.parts"
-          for f in out/*.mp4; do [ -e "$f" ] && mv "$f" "out/$EP.silent.mp4.parts/"; done
-          [ -e out/id ] && mv out/id "out/$EP.silent.mp4.parts/id" || true
-          ls out out/$EP.silent.mp4.parts | head -40
+          find out -type f \( -name '*.mp4' -o -name id \) ! -path "out/$EP.silent.mp4.parts/*" -exec mv -ft "out/$EP.silent.mp4.parts/" {} +
+          ls -la "out/$EP.silent.mp4.parts" | head -40
           node render.mjs video "out/$EP.silent.mp4" "$S"
           mkdir -p ../give && cp "out/$EP.silent.mp4" "out/$EP.silent.shots.json" ../give/
           cd ../give && git init -q -b "$B" && git add . && git -c user.name=render -c user.email=render@users.noreply.github.com commit -qm "Film for $EP"
