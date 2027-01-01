@@ -187,19 +187,19 @@
   {
    "id": "obj",
    "who": "Y",
-   "text": "Objection, your honour!",
+   "text": "Objection, your honor!",
    "cap": [
     "*Objection,",
-    "your honour!"
+    "your honor!"
    ]
   },
   {
    "id": "obj2",
    "who": "M",
-   "text": "Objection, your honour!",
+   "text": "Objection, your honor!",
    "cap": [
     "*Objection,",
-    "your honour!"
+    "your honor!"
    ]
   },
   {

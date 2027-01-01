@@ -1,0 +1,29 @@
+{
+ "rounds": [
+  {
+   "role": "script",
+   "reviewer": "Dev",
+   "key": "1d793ebf8c3d3ad501b1a76fb1bd8d0f2efd72ea057545ef735b58fb23a5ab6c",
+   "hook_seconds": 2.0,
+   "turn": 1,
+   "score": 9.8,
+   "passed": true,
+   "open": [
+    {
+     "id": "script1-1",
+     "level": "nit",
+     "time": "clues",
+     "problem": "The line repeats the clue idea from spin and does not push the case forward.",
+     "fix": "He's dusting for prints!"
+    },
+    {
+     "id": "script1-2",
+     "level": "nit",
+     "time": "nan",
+     "problem": "Nan sounds like she is playing along instead of flatly doubting you.",
+     "fix": "Dinner's ready, love."
+    }
+   ]
+  }
+ ]
+}
