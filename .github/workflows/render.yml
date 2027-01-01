@@ -34,6 +34,10 @@ on:
         description: 'patch only: comma separated shot names to redraw'
         required: false
         default: ''
+      music:
+        description: 'sound only: url of the song (opus) to decode into assets/voyage_trending.wav'
+        required: false
+        default: ''
 permissions:
   contents: write
 concurrency:
@@ -55,6 +59,7 @@ jobs:
           git config user.name geeked
           git config user.email geeked@users.noreply.github.com
           git add -A
+          git add -f "episodes/${{ inputs.episode }}/audio" 2>/dev/null || true
           git reset -q -- .github
           if git diff --cached --quiet; then echo 'no file changes'; exit 0; fi
           git commit -q -m "sync files ${{ inputs.episode }}"
@@ -92,6 +97,15 @@ jobs:
         run: |
           uv venv -q --python 3.11 .venv
           uv pip install -q --python .venv/bin/python --torch-backend cpu -r requirements.txt
+      - name: Song
+        run: |
+          set -euo pipefail
+          if [ -s assets/voyage_trending.wav ]; then echo song already here; exit 0; fi
+          U="${{ inputs.music }}"
+          [ -n "$U" ] || { echo '::error::no music url and no song on the runner'; exit 1; }
+          curl -fsSL --retry 4 --retry-delay 3 -o /tmp/song.bin "$U"
+          ffmpeg -y -v error -i /tmp/song.bin -ar 44100 -ac 2 -c:a pcm_s16le assets/voyage_trending.wav
+          ls -la assets/voyage_trending.wav
       - name: Side voices
         run: |
           uv venv -q --python 3.11 .venv-side
@@ -112,19 +126,22 @@ jobs:
           if grep -q '^REWRITE' voice.log; then echo '::error::a line needs a rewrite (see REWRITE above)'; exit 1; fi
       - name: Full mix and listening check
         run: |
-          set -euo pipefail
+          set -uo pipefail
           EP="${{ inputs.episode }}"
-          rc=0
+          rc=0; mixrc=0
+          : > mix.log
           for i in 1 2 3; do
-            .venv/bin/python -B tools/build_audio.py "episodes/$EP" 2>&1 | tee mix.log
-            set +e
-            .venv/bin/python -B tools/hear.py "episodes/$EP" 2>&1 | tee -a mix.log
-            rc=${PIPESTATUS[0]}
-            set -e
+            mixrc=0
+            .venv/bin/python -B tools/build_audio.py "episodes/$EP" > mix.log 2>&1 || mixrc=$?
+            cat mix.log
+            if [ "$mixrc" != 0 ]; then echo "::error::build_audio rc=$mixrc: $(tail -c 300 mix.log | tr '\n' ' ')"; exit 1; fi
+            rc=0
+            .venv/bin/python -B tools/hear.py "episodes/$EP" > hear.log 2>&1 || rc=$?
+            cat hear.log | tee -a mix.log
             [ "$rc" = 3 ] || break
           done
-          if [ "$rc" = 4 ]; then echo '::error::some lines still cannot be understood (see mix.log)'; exit 1; fi
-          [ "$rc" = 0 ] || { echo '::error::the mix failed (see mix.log)'; exit 1; }
+          if [ "$rc" = 4 ]; then echo "::error::some lines still cannot be understood: $(tail -c 300 hear.log | tr '\n' ' ')"; exit 1; fi
+          [ "$rc" = 0 ] || { echo "::error::hear rc=$rc: $(tail -c 300 hear.log | tr '\n' ' ')"; exit 1; }
       - name: Chromium
         run: npm install --no-audit --no-fund --silent && npx playwright install --with-deps chromium >/dev/null
       - name: Draw one picture per shot
@@ -140,16 +157,20 @@ jobs:
       - name: Send sound, sheets and state back
         if: ${{ always() }}
         run: |
-          set -euo pipefail
+          set -uo pipefail
           EP="${{ inputs.episode }}"
+          cfail() { echo "::error::$1: $(tr '\n' ' ' < /tmp/e | tail -c 400)"; exit 1; }
           mkdir -p out/logs
           for f in voice.log mix.log stills.log; do [ -f "$f" ] && cp "$f" out/logs/ || true; done
-          git config user.name geeked
-          git config user.email geeked@users.noreply.github.com
-          git checkout -q -B send-stills
-          for x in out/logs "episodes/$EP/audio" "episodes/$EP/timeline.json" "episodes/$EP/mix.json" "episodes/$EP/vet" "out/$EP-stills/shots.json"; do [ -e "$x" ] && git add -f "$x" || true; done
-          git commit -qm "sound and stills for $EP" || true
-          git push -qf origin "HEAD:refs/heads/stills-$EP"
+          git config user.name geeked || true
+          git config user.email geeked@users.noreply.github.com || true
+          git checkout -B send-stills 2>/tmp/e || cfail checkout
+          for x in out/logs "episodes/$EP/audio" "episodes/$EP/timeline.json" "episodes/$EP/mix.json" "episodes/$EP/vet" "out/$EP-stills/shots.json"; do
+            if [ -e "$x" ]; then git add -f "$x" 2>/tmp/e || cfail "add $x"; fi
+          done
+          git commit -qm "sound and stills for $EP" > /tmp/e 2>&1 || true
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "HEAD:refs/heads/stills-$EP" 2>/tmp/e || cfail push
+          echo "sent stills-$EP"
   stills:
     needs: sync
     if: ${{ !cancelled() && (needs.sync.result == 'success' || needs.sync.result == 'skipped') && inputs.mode == 'stills' }}
@@ -189,15 +210,19 @@ jobs:
       - name: Send the sheets back
         if: ${{ always() }}
         run: |
-          set -euo pipefail
+          set -uo pipefail
           EP="${{ inputs.episode }}"
+          cfail() { echo "::error::$1: $(tr '\n' ' ' < /tmp/e | tail -c 400)"; exit 1; }
           mkdir -p out/logs && cp stills.log out/logs/ || true
-          git config user.name geeked
-          git config user.email geeked@users.noreply.github.com
-          git checkout -q -B send-stills
-          for x in out/logs "episodes/$EP/vet" "out/$EP-stills/shots.json"; do [ -e "$x" ] && git add -f "$x" || true; done
-          git commit -qm "stills for $EP" || true
-          git push -qf origin "HEAD:refs/heads/stills-$EP"
+          git config user.name geeked || true
+          git config user.email geeked@users.noreply.github.com || true
+          git checkout -B send-stills 2>/tmp/e || cfail checkout
+          for x in out/logs "episodes/$EP/vet" "out/$EP-stills/shots.json"; do
+            if [ -e "$x" ]; then git add -f "$x" 2>/tmp/e || cfail "add $x"; fi
+          done
+          git commit -qm "stills for $EP" > /tmp/e 2>&1 || true
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "HEAD:refs/heads/stills-$EP" 2>/tmp/e || cfail push
+          echo "sent stills-$EP"
   draw:
     needs: sync
     if: ${{ !cancelled() && (needs.sync.result == 'success' || needs.sync.result == 'skipped') && inputs.mode == 'film' }}
