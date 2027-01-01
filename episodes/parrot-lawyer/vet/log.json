@@ -52,6 +52,31 @@
      "fix": "That bird costs a lot of money."
     }
    ]
+  },
+  {
+   "role": "stills",
+   "reviewer": "Quill",
+   "key": "0e01ad65533d299a61cc042d02e7154e64363c418709b90d72f5921f5c38527d",
+   "round": 4,
+   "turn": 1,
+   "score": 8.0,
+   "passed": false,
+   "open": [
+    {
+     "id": "stills1-1",
+     "level": "must",
+     "time": "11.0-12.8",
+     "problem": "The line says 'You slide a cracker through the bars,' but no cracker is visible in either picture: it is hidden behind your hand and the parrot's beak and body.",
+     "fix": "Show the brown cracker clearly in your fingers as it passes between the cage bars, in front of the parrot's face."
+    },
+    {
+     "id": "stills1-2",
+     "level": "must",
+     "time": "34.1-35.9",
+     "problem": "The line says 'Three shoppers stop to watch,' but the frame only has you, the parrot and the shop man (GREG); no shoppers are watching.",
+     "fix": "Put two or three shoppers in the frame beside or behind Greg, looking toward the parrot."
+    }
+   ]
   }
  ]
 }
