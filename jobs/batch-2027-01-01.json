@@ -1,0 +1,10 @@
+{
+ "batch": "2027-01-01",
+ "idea_start_utc": {
+  "toaster-therapist": "2027-01-01T07:15:30Z",
+  "gnome-landlord": "2027-01-01T07:15:30Z",
+  "vending-oracle": "2027-01-01T07:15:30Z"
+ },
+ "note": "idea start = maker agents launched for the three films",
+ "delivered_utc": {}
+}
