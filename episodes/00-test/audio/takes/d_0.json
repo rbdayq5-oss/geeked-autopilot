@@ -1,0 +1,1 @@
+{"line": "Sir, that is a toaster.", "who": "G", "text": " So that is a toaster.", "acc": 0.8, "sim": 1.0, "dur": 1.216, "wps": 4.111842105263158, "words": [{"w": "So", "s": 0.0, "e": 0.12}, {"w": "that", "s": 0.12, "e": 0.26}, {"w": "is", "s": 0.26, "e": 0.36}, {"w": "a", "s": 0.36, "e": 0.46}, {"w": "toaster.", "s": 0.46, "e": 0.84}]}

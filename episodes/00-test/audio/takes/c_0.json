@@ -1,0 +1,1 @@
+{"line": "Your toast is ready.", "who": "M", "text": " Your toast is ready.", "acc": 1.0, "sim": 1.0, "dur": 1.3226666666666667, "wps": 3.024193548387097, "words": [{"w": "Your", "s": 0.0, "e": 0.18}, {"w": "toast", "s": 0.18, "e": 0.5}, {"w": "is", "s": 0.5, "e": 0.74}, {"w": "ready.", "s": 0.74, "e": 0.98}]}
