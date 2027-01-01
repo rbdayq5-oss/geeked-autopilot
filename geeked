@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# The one command for everything. ./geeked help
+cd "$(dirname "$0")"; export PATH="$HOME/.local/bin:$PWD/.bin:$PATH"
+if [ "$1" = setup ]; then exec bash setup.sh; fi
+[ -x .venv/bin/python ] || { echo "Not set up yet. Run: ./geeked setup"; exit 1; }
+exec .venv/bin/python -B tools/geeked.py "$@"

@@ -1,0 +1,56 @@
+{
+ "title": "Self-checkout is flirting with you",
+ "plant": "banana",
+ "twist": "call",
+ "cast": {
+  "M": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "fx": "speaker"
+  },
+  "G": {
+   "voice": "am_puck",
+   "person": "greg"
+  },
+  "O": {
+   "voice": "bf_alice",
+   "person": "granny",
+   "fx": "old"
+  }
+ },
+ "lines": [
+  {"id": "hook", "who": "N", "text": "You're so fucking geeked, you think the self-checkout is flirting with you.", "cap": ["You're so", "*f**king geeked,", "you think the", "*self-checkout", "is *FLIRTING", "with you."]},
+  {"id": "scan", "who": "N", "text": "You scan one banana.", "cap": ["You scan", "*one banana."]},
+  {"id": "welcome", "who": "M", "text": "Welcome, valued customer.", "cap": ["Welcome,", "*VALUED customer."]},
+  {"id": "valued", "who": "Y", "text": "Valued?", "cap": ["*Valued?"]},
+  {"id": "months", "who": "N", "text": "Nobody's called you valued in months.", "cap": ["Nobody's called", "you valued", "*in months."]},
+  {"id": "bag", "who": "N", "text": "You put the banana in the bag.", "cap": ["You put", "the banana", "*in the bag."]},
+  {"id": "unexpected", "who": "M", "text": "Unexpected item in the bagging area.", "cap": ["*UNEXPECTED item", "in the", "*bagging area."]},
+  {"id": "dinner", "who": "Y", "text": "Whoa! Buy me dinner first.", "cap": ["*Whoa!", "Buy me", "*DINNER first."]},
+  {"id": "eleven", "who": "N", "text": "There's eleven people behind you.", "cap": ["There's", "*eleven people", "behind you."]},
+  {"id": "minute", "who": "N", "text": "You tell them you two need a minute.", "cap": ["You tell them", "you two", "*need a minute."]},
+  {"id": "rewards", "who": "M", "text": "Do you have a rewards card?", "cap": ["Do you have a", "*rewards card?"]},
+  {"id": "reward", "who": "Y", "text": "Baby, you are the reward.", "cap": ["Baby,", "*YOU ARE", "*the reward."]},
+  {"id": "blush", "who": "N", "text": "Her light starts flashing. She's blushing.", "cap": ["Her light", "starts flashing.", "*She's blushing."]},
+  {"id": "help", "who": "M", "text": "Help is on the way.", "cap": ["*HELP is", "on the way."]},
+  {"id": "who", "who": "Y", "text": "Help from who?", "cap": ["Help from", "*WHO?"]},
+  {"id": "greg", "who": "N", "text": "Then a guy named Greg walks up.", "cap": ["Then a guy", "*named Greg", "walks up."]},
+  {"id": "touch", "who": "N", "text": "He touches her screen. He knows her password.", "cap": ["He touches", "*her screen.", "He knows", "*her PASSWORD."]},
+  {"id": "howlong", "who": "Y", "text": "How long has this been going on?", "cap": ["*How long", "has this been", "*going on?"]},
+  {"id": "six", "who": "G", "text": "Uh, six years?", "cap": ["Uh...", "*six years?"]},
+  {"id": "sixyears", "who": "Y", "text": "Six years?!", "cap": ["*SIX YEARS?!"]},
+  {"id": "better", "who": "O", "text": "You deserve better, baby.", "cap": ["You deserve", "*better, baby."]},
+  {"id": "eyes", "who": "N", "text": "You look Greg dead in the eyes.", "cap": ["You look Greg", "*dead in the eyes."]},
+  {"id": "love", "who": "Y", "text": "Do you even love her?", "cap": ["Do you even", "*LOVE her?"]},
+  {"id": "cents", "who": "G", "text": "Sir, it's thirty cents.", "cap": ["Sir, it's", "*thirty cents."]},
+  {"id": "pay", "who": "N", "text": "So you pay. Like a gentleman.", "cap": ["So you pay.", "*Like a gentleman."]},
+  {"id": "paper", "who": "N", "text": "She hands you a piece of paper. It's got her number on it.", "cap": ["She hands you", "a piece of paper.", "It's got", "*her NUMBER", "on it."]},
+  {"id": "run", "who": "N", "text": "You run outside and call it.", "cap": ["You run outside", "*and call it."]},
+  {"id": "ring", "who": "N", "text": "She picks up on the first ring.", "cap": ["She picks up", "*on the first ring."]},
+  {"id": "call", "who": "M", "text": "Your call is very important to us.", "cap": ["Your call is", "very important", "*to us."]},
+  {"id": "us", "who": "Y", "text": "Us? Who the fuck is us?!", "cap": ["*US?!", "Who the", "*f**k is US?!"]},
+  {"id": "window", "who": "N", "text": "You look back through the window.", "cap": ["You look back", "through the window."]},
+  {"id": "waves", "who": "N", "text": "Greg waves.", "cap": ["*Greg waves."]},
+  {"id": "eating", "who": "N", "text": "He's eating your fucking banana.", "cap": ["He's eating", "your", "*F**KING BANANA."]}
+ ]
+}

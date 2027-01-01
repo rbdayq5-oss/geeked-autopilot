@@ -1,0 +1,12 @@
+.venv/
+.venv-side/
+node_modules/
+models/
+out/
+Finished Videos/
+*.mp3
+*.m4a
+assets/voyage_*.wav
+episodes/*/audio/
+__pycache__/
+.DS_Store

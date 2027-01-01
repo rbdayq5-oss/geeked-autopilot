@@ -1,0 +1,13 @@
+{
+ "title": "REPLACE: the idea in one line",
+ "plant": "REPLACE: one small object, such as banana",
+ "twist": "REPLACE: id of the twist line",
+ "cast": {
+  "M": {"voice": "af_heart", "speed": 0.98, "fx": "speaker"},
+  "G": {"voice": "am_puck", "person": "greg"},
+  "O": {"voice": "bf_alice", "person": "granny", "fx": "old"}
+ },
+ "lines": [
+  {"id": "hook", "who": "N", "text": "You're so fucking geeked, REPLACE.", "cap": ["You're so", "*f**king geeked,", "REPLACE"]}
+ ]
+}
