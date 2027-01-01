@@ -60,6 +60,7 @@ jobs:
           git config user.email geeked@users.noreply.github.com
           git add -A
           git add -f "episodes/${{ inputs.episode }}/audio" 2>/dev/null || true
+          git reset -q -- .github
           if git diff --cached --quiet; then echo 'no file changes'; exit 0; fi
           git commit -q -m "sync files ${{ inputs.episode }}"
           for i in 1 2 3 4; do
@@ -158,17 +159,16 @@ jobs:
         run: |
           set -uo pipefail
           EP="${{ inputs.episode }}"
-          cfail() { echo "::error::$1: $(tr '\n' ' ' < /tmp/e | tail -c 400)"; exit 1; }
-          mkdir -p out/logs
-          for f in voice.log mix.log stills.log; do [ -f "$f" ] && cp "$f" out/logs/ || true; done
-          git config user.name geeked || true
-          git config user.email geeked@users.noreply.github.com || true
-          git checkout -B send-stills 2>/tmp/e || cfail checkout
-          for x in out/logs "episodes/$EP/audio" "episodes/$EP/timeline.json" "episodes/$EP/mix.json" "episodes/$EP/vet" "out/$EP-stills/shots.json"; do
-            if [ -e "$x" ]; then git add -f "$x" 2>/tmp/e || cfail "add $x"; fi
-          done
-          git commit -qm "sound and stills for $EP" > /tmp/e 2>&1 || true
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "HEAD:refs/heads/stills-$EP" 2>/tmp/e || cfail push
+          R="$(pwd)"
+          rm -rf ../give && mkdir -p ../give && cd ../give
+          mkdir -p out "episodes/$EP" "out/$EP-stills"
+          cp -r "$R/out/logs" out/ 2>/dev/null || true
+          cp -r "$R/episodes/$EP/audio" "episodes/$EP/" 2>/dev/null || true
+          for f in timeline.json mix.json; do cp "$R/episodes/$EP/$f" "episodes/$EP/" 2>/dev/null || true; done
+          cp -r "$R/episodes/$EP/vet" "episodes/$EP/" 2>/dev/null || true
+          cp "$R/out/$EP-stills/shots.json" "out/$EP-stills/" 2>/dev/null || true
+          git init -q -b "stills-$EP" && git add . && git -c user.name=geeked -c user.email=geeked@users.noreply.github.com commit -qm "sound and stills for $EP" || true
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "stills-$EP" 2>/tmp/e || { echo "::error::push: $(tr '\n' ' ' < /tmp/e | tail -c 400)"; exit 1; }
           echo "sent stills-$EP"
   stills:
     needs: sync
@@ -211,16 +211,14 @@ jobs:
         run: |
           set -uo pipefail
           EP="${{ inputs.episode }}"
-          cfail() { echo "::error::$1: $(tr '\n' ' ' < /tmp/e | tail -c 400)"; exit 1; }
-          mkdir -p out/logs && cp stills.log out/logs/ || true
-          git config user.name geeked || true
-          git config user.email geeked@users.noreply.github.com || true
-          git checkout -B send-stills 2>/tmp/e || cfail checkout
-          for x in out/logs "episodes/$EP/vet" "out/$EP-stills/shots.json"; do
-            if [ -e "$x" ]; then git add -f "$x" 2>/tmp/e || cfail "add $x"; fi
-          done
-          git commit -qm "stills for $EP" > /tmp/e 2>&1 || true
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "HEAD:refs/heads/stills-$EP" 2>/tmp/e || cfail push
+          R="$(pwd)"
+          rm -rf ../give && mkdir -p ../give && cd ../give
+          mkdir -p out/logs "episodes/$EP" "out/$EP-stills"
+          cp "$R/stills.log" out/logs/ 2>/dev/null || true
+          cp -r "$R/episodes/$EP/vet" "episodes/$EP/" 2>/dev/null || true
+          cp "$R/out/$EP-stills/shots.json" "out/$EP-stills/" 2>/dev/null || true
+          git init -q -b "stills-$EP" && git add . && git -c user.name=geeked -c user.email=geeked@users.noreply.github.com commit -qm "stills for $EP" || true
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "stills-$EP" 2>/tmp/e || { echo "::error::push: $(tr '\n' ' ' < /tmp/e | tail -c 400)"; exit 1; }
           echo "sent stills-$EP"
   draw:
     needs: sync
