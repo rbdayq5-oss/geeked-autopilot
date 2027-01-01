@@ -109,6 +109,16 @@
      "fix": "Hold the sock out in your open hand toward the Roomba, clear of your face, and keep the DETECTIVE sign visible above the caption."
     }
    ]
+  },
+  {
+   "role": "stills",
+   "reviewer": "Quill",
+   "key": "7f66c02eba1ed3215185fec80612458a04873d052d36a158f05ffd238dc7e22f",
+   "round": 4,
+   "turn": 2,
+   "score": 10,
+   "passed": true,
+   "open": []
   }
  ]
 }
