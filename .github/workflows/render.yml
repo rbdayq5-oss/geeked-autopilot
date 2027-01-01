@@ -227,7 +227,7 @@ jobs:
     timeout-minutes: 180
     strategy:
       fail-fast: false
-      matrix: {share: [0, 1, 2, 3]}
+      matrix: {share: [0, 1, 2, 3, 4, 5]}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
@@ -237,7 +237,7 @@ jobs:
       - run: |
           set -euo pipefail
           EP="${{ inputs.episode }}"; [[ "$EP" =~ ^[a-z0-9-]+$ ]] || exit 1
-          export EP SHARD=${{ matrix.share }}/4
+          export EP SHARD=${{ matrix.share }}/6
           node render.mjs video "out/$EP.silent.mp4" "${{ inputs.samples }}"
       - uses: actions/upload-artifact@v4
         with: {name: "share-${{ matrix.share }}", path: out, retention-days: 1}
