@@ -35,6 +35,31 @@
      "fix": "You take back your headshot and slide it into the next printer."
     }
    ]
+  },
+  {
+   "role": "stills",
+   "reviewer": "Dana",
+   "key": "86f5d16125b65a398a8ba22a19c377320bedb0445548d2db7946d9145518d28f",
+   "round": 2,
+   "turn": 1,
+   "score": 8.0,
+   "passed": false,
+   "open": [
+    {
+     "id": "stills1-1",
+     "level": "must",
+     "time": "3.3-4.9",
+     "problem": "On \"You slide your headshot into the\" the headshot is only a thin white sliver seen edge-on and cut by the right frame edge; the hand looks like it is holding nothing and the paper seems to float below the fingers.",
+     "fix": "Hold the headshot clearly in your hand, tilted so its face is readable, as you reach to the printer tray."
+    },
+    {
+     "id": "stills1-2",
+     "level": "must",
+     "time": "30.5-33.0",
+     "problem": "On \"Then the printer blinks a red warning light\" the red lamp is dark in both tiles: only the dark lamp post and a pink wash on the printer show. No glowing red light is visible, so the warning light does not read.",
+     "fix": "Show the round red warning lamp glowing bright on top of the printer in both tiles (steady on, not caught off) with the red light wash."
+    }
+   ]
   }
  ]
 }
