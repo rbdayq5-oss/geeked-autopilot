@@ -8,3 +8,4 @@ fridge-coach.mp4, 62.8 MB, https://raw.githubusercontent.com/rbdayq5-oss/geeked-
 printer-agent.mp4, 65.5 MB, https://raw.githubusercontent.com/rbdayq5-oss/geeked-autopilot/main/finished/printer-agent.mp4
 atm-priest.mp4, 70.3 MB, https://raw.githubusercontent.com/rbdayq5-oss/geeked-autopilot/main/finished/atm-priest.mp4
 vending-oracle-v2.mp4, 60.8 MB, https://raw.githubusercontent.com/rbdayq5-oss/geeked-autopilot/main/finished/vending-oracle-v2.mp4
+parrot-lawyer-v2.mp4, 58.4 MB, https://raw.githubusercontent.com/rbdayq5-oss/geeked-autopilot/main/finished/parrot-lawyer-v2.mp4
