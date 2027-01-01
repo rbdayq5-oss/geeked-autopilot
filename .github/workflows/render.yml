@@ -59,6 +59,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main, fetch-depth: 0}
+      - name: Earlier takes
+        run: |
+          EP="${{ inputs.episode }}"
+          git fetch -q origin "voice-$EP" && git restore --source=FETCH_HEAD -- "episodes/$EP/audio" || true
       - name: Tools
         run: |
           curl -LsSf https://astral.sh/uv/install.sh | sh
