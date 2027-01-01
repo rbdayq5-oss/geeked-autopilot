@@ -44,7 +44,7 @@ export function coin() {
 export function traffic() {
   // a line of waiting cars, parked along the street
   const g = new THREE.Group();
-  [['#ff4f6d', -6.2, 0], ['#3f8bff', 0, 0], ['#5fd46a', 6.2, 0], ['#ffd23c', 12.4, 0]].forEach(([c, x, z]) => { const k = car(c); k.position.set(x, 0, z - 3.1); g.add(k); });
+  [['#ff4f6d', -6.4, 0], ['#3f8bff', 0, 0], ['#5fd46a', 6.4, 0], ['#ffd23c', 12.8, 0]].forEach(([c, x, z]) => { const k = car(c); k.scale.setScalar(1.1); k.position.set(x, 0, z - 3.6); g.add(k); });
   return g;
 }
 
