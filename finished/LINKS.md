@@ -6,3 +6,4 @@ toaster-therapist.mp4, 65.4 MB, https://raw.githubusercontent.com/rbdayq5-oss/ge
 vending-oracle.mp4, 68.5 MB, https://raw.githubusercontent.com/rbdayq5-oss/geeked-autopilot/main/finished/vending-oracle.mp4
 fridge-coach.mp4, 62.8 MB, https://raw.githubusercontent.com/rbdayq5-oss/geeked-autopilot/main/finished/fridge-coach.mp4
 printer-agent.mp4, 65.5 MB, https://raw.githubusercontent.com/rbdayq5-oss/geeked-autopilot/main/finished/printer-agent.mp4
+atm-priest.mp4, 70.3 MB, https://raw.githubusercontent.com/rbdayq5-oss/geeked-autopilot/main/finished/atm-priest.mp4
