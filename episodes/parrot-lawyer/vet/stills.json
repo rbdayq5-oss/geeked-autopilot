@@ -1,10 +1,4 @@
-{
- "reviewer": "Quill",
- "made_this_video": false,
- "codes": {"stills_1": "XKCGW", "stills_2": "WPGWA", "stills_3": "TEPGZ", "stills_4": "WGKAM", "stills_5": "BKFVJ"},
- "notes": [
-  {"level": "must", "time": "11.0-12.8", "problem": "The line says 'You slide a cracker through the bars,' but no cracker is visible in either picture: it is hidden behind your hand and the parrot's beak and body.", "fix": "Show the brown cracker clearly in your fingers as it passes between the cage bars, in front of the parrot's face."},
-  {"level": "must", "time": "34.1-35.9", "problem": "The line says 'Three shoppers stop to watch,' but the frame only has you, the parrot and the shop man (GREG); no shoppers are watching.", "fix": "Put two or three shoppers in the frame beside or behind Greg, looking toward the parrot."}
- ],
- "previous": []
-}
+{"reviewer": "Quill round 2", "made_this_video": false,
+ "codes": {"stills_1": "UJXNF", "stills_2": "KMNRB", "stills_3": "YMWCF", "stills_4": "NVFFY", "stills_5": "EXKXX"},
+ "notes": [],
+ "previous": [{"id": "stills1-1", "status": "fixed"}, {"id": "stills1-2", "status": "fixed"}]}

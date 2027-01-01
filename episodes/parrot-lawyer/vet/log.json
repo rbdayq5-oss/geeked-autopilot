@@ -77,6 +77,16 @@
      "fix": "Put two or three shoppers in the frame beside or behind Greg, looking toward the parrot."
     }
    ]
+  },
+  {
+   "role": "stills",
+   "reviewer": "Quill round 2",
+   "key": "0e01ad65533d299a61cc042d02e7154e64363c418709b90d72f5921f5c38527d",
+   "round": 5,
+   "turn": 2,
+   "score": 10,
+   "passed": true,
+   "open": []
   }
  ]
 }
