@@ -1,0 +1,1 @@
+{"line": "Anything for my agent.", "who": "Y", "text": " anything from my agent.", "acc": 0.75, "sim": 0.8664159774780273, "dur": 1.4346666666666668, "wps": 2.7881040892193307, "words": [{"w": "anything", "s": 0.0, "e": 0.44}, {"w": "from", "s": 0.44, "e": 0.68}, {"w": "my", "s": 0.68, "e": 0.82}, {"w": "agent.", "s": 0.82, "e": 1.14}]}

@@ -1,0 +1,40 @@
+{
+ "reviewer": "Nora",
+ "made_this_video": false,
+ "hook_seconds": 2.6,
+ "chain": [
+  {"line": "hook", "waiting_for": "how the printer will act as his agent"},
+  {"line": "deck", "waiting_for": "whether the printer takes him on as a client"},
+  {"line": "top", "waiting_for": "how the printer answers this big pitch"},
+  {"line": "deal", "waiting_for": "how far the printer claims his face will reach"},
+  {"line": "far", "waiting_for": "where exactly the printer will put his face"},
+  {"line": "every", "waiting_for": "what happens when it prints for every desk"},
+  {"line": "copies", "waiting_for": "what he thinks the eight hundred copies are"},
+  {"line": "contract", "waiting_for": "how the printer explains the huge pile of paper"},
+  {"line": "exposure", "waiting_for": "whether he accepts that answer as a win"},
+  {"line": "everywhere", "waiting_for": "who will notice he is suddenly everywhere"},
+  {"line": "greg", "waiting_for": "what Greg says about the headshot in the bin"},
+  {"line": "why", "waiting_for": "how he defends his face being in the recycling"},
+  {"line": "star", "waiting_for": "how Greg answers his big deal claim"},
+  {"line": "laughed", "waiting_for": "his comeback to Greg laughing at the copies"},
+  {"line": "still", "waiting_for": "what changes after he brushes Greg off"},
+  {"line": "serious", "waiting_for": "what the red warning light on the printer means"},
+  {"line": "ink", "waiting_for": "what he will do to get the printer ink"},
+  {"line": "anything", "waiting_for": "what anything will cost him for his agent"},
+  {"line": "steal", "waiting_for": "whether anyone catches him stealing the ink"},
+  {"line": "caught", "waiting_for": "whether he admits he took the cartridges"},
+  {"line": "deny", "waiting_for": "what happens when he brings the ink back"},
+  {"line": "promise", "waiting_for": "what his big break will finally be"},
+  {"line": "pause", "waiting_for": "what the printer decides after thinking"},
+  {"line": "twist", "waiting_for": "what the copies were if there was no agent"},
+  {"line": "so", "waiting_for": "what the copies really were all along"},
+  {"line": "just", "waiting_for": "how he takes the news that they were copies"},
+  {"line": "dream", "waiting_for": "whether anything good comes from the print job"},
+  {"line": "quote", "waiting_for": "what he does now with the good headshot"},
+  {"line": "last", "waiting_for": "whether he tries another printer next"}
+ ],
+ "notes": [
+  {"level": "nit", "time": "last", "problem": "the last line is a calm action and not the strongest line; the twist lands harder", "fix": "You take back your headshot and slide it into the next printer."}
+ ],
+ "previous": []
+}

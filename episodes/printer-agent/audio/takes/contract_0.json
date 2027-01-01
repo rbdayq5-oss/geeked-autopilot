@@ -1,0 +1,1 @@
+{"line": "Is this my big contract?", "who": "Y", "text": " Is this my big contract?", "acc": 1.0, "sim": 0.8347181677818298, "dur": 1.504, "wps": 3.324468085106383, "words": [{"w": "Is", "s": 0.0, "e": 0.18}, {"w": "this", "s": 0.18, "e": 0.4}, {"w": "my", "s": 0.4, "e": 0.58}, {"w": "big", "s": 0.58, "e": 0.8}, {"w": "contract?", "s": 0.8, "e": 1.28}]}

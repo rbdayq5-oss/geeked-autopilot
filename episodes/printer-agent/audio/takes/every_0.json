@@ -1,0 +1,1 @@
+{"line": "Every desk in the building.", "who": "M", "text": " every desk in the building.", "acc": 1.0, "sim": 1.0, "dur": 1.6, "wps": 3.125, "words": [{"w": "every", "s": 0.0, "e": 0.34}, {"w": "desk", "s": 0.34, "e": 0.68}, {"w": "in", "s": 0.68, "e": 0.92}, {"w": "the", "s": 0.92, "e": 1.02}, {"w": "building.", "s": 1.02, "e": 1.28}]}
