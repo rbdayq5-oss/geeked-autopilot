@@ -35,6 +35,16 @@
      "fix": "Open your eyes wide and round (white showing all round the pupils) in this close reaction, with the same raised hands and open mouth."
     }
    ]
+  },
+  {
+   "role": "stills",
+   "reviewer": "Nadia",
+   "key": "8cf12ce394236abfeb97fd4ab3bbfda0839f5e091f35dfa94fab4d92bfe55b78",
+   "round": 5,
+   "turn": 2,
+   "score": 10,
+   "passed": true,
+   "open": []
   }
  ]
 }
