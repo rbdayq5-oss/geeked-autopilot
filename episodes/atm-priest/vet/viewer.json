@@ -1,15 +1,15 @@
 {
-  "reviewer": "Mina",
+  "reviewer": "Vera",
   "made_this_video": false,
   "codes": {
-    "viewer_1": "VECXL",
-    "viewer_2": "AWZBJ",
-    "viewer_3": "PNJLJ",
-    "viewer_4": "UGGHH",
-    "viewer_5": "ULPDT",
-    "viewer_6": "XLDTH",
-    "viewer_7": "XKXEC",
-    "viewer_8": "DCWHE"
+    "viewer_1": "KRLWD",
+    "viewer_2": "WCFVR",
+    "viewer_3": "LXNLM",
+    "viewer_4": "UXJRJ",
+    "viewer_5": "HRKZM",
+    "viewer_6": "LWLTK",
+    "viewer_7": "CXLXH",
+    "viewer_8": "AFGMJ"
   },
   "questions": [
     {"from": 0, "to": 3.4, "question": "is the ATM really his priest?"},
@@ -28,9 +28,9 @@
     {"from": 61.2, "to": 64.17, "question": "what will he do with the printed receipt?"}
   ],
   "weakest": [
-    "27.1-30.4: Greg's lines are funny but the two-shot holds still with little movement",
-    "39.5-42.7: the 'machine whirs' pause reads well but the face is static for over three seconds",
-    "59.0-61.0: the receipt is readable but small in the wide shot before the close-up"
+    "27.5-29.5: 'Not now, Greg' holds on the back of his head with little movement",
+    "39.5-44.5: the thinking pause is funny but the ATM face stays nearly still for five seconds",
+    "59.5-61.2: the receipt printing shot is fairly static before the close-up"
   ],
   "notes": [],
   "previous": []

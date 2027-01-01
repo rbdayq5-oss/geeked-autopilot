@@ -1,4 +1,13 @@
-{"reviewer": "Quill round 2", "made_this_video": false,
- "codes": {"stills_1": "UJXNF", "stills_2": "KMNRB", "stills_3": "YMWCF", "stills_4": "NVFFY", "stills_5": "EXKXX"},
- "notes": [],
- "previous": [{"id": "stills1-1", "status": "fixed"}, {"id": "stills1-2", "status": "fixed"}]}
+{
+  "reviewer": "Stills Reviewer Parrot 3",
+  "made_this_video": false,
+  "codes": {
+    "stills_1": "BUUAU",
+    "stills_2": "CCEPL",
+    "stills_3": "TTDVF",
+    "stills_4": "CYCDE",
+    "stills_5": "PNYAN"
+  },
+  "notes": [],
+  "previous": []
+}

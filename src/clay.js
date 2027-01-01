@@ -36,7 +36,7 @@ export const v3 = (...a) => new THREE.Vector3(...a);
 export function sign(w, h, draw, k = 256, basic = 0) {
   const t = canvasTex(Math.round(w * k), Math.round(h * k), draw);
   const m = basic ? new THREE.MeshBasicMaterial({ map: t, color: new THREE.Color(basic, basic, basic) }) : new THREE.MeshPhysicalMaterial({ map: t, roughness: .6 });
-  const g = new THREE.Mesh(new THREE.PlaneGeometry(w, h), m); g.receiveShadow = !basic; g.userData.tex = t; return g;
+  const g = new THREE.Mesh(new THREE.PlaneGeometry(w, h), m); g.receiveShadow = !basic; g.userData.tex = t; g.userData.isSign = true; return g;
 }
 export function txt(g, s, x, y, size, color, o = {}) { g.font = `800 ${size}px Pop`; g.textAlign = o.align || 'center'; g.textBaseline = 'middle'; if (o.stroke) { g.lineJoin = 'round'; g.lineWidth = o.lw; g.strokeStyle = o.stroke; g.strokeText(s, x, y); } g.fillStyle = color; g.fillText(s, x, y); }
 // motion

@@ -8,3 +8,4 @@
 - toaster-therapist: You're so fucking geeked, you think the toaster is your therapist. (made)
 - fridge-coach: You're so fucking geeked, you think the fridge is your gym coach. (made)
 - printer-agent: You're so fucking geeked, you think the printer is your agent. (made)
+- atm-priest: You're so fucking geeked, you think the ATM is your priest. (made)

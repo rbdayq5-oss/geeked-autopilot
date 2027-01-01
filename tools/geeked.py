@@ -178,7 +178,8 @@ def do_stills(n,only=None):
     idx=[i for i,s in enumerate(S) if not partial or s[2] in names]
     if partial and not idx: raise Stop('None of those shot names are in the film: '+', '.join(s[2] for s in S))
     td=ROOT/'out'/f'{n}-stills-new'; shutil.rmtree(td,ignore_errors=True)
-    need(run('node','render.mjs','stills',','.join(f'{S[i][0]+(S[i][1]-S[i][0])*.6:.3f}' for i in idx),td,'6',env={'EP':n}),'The pictures did not draw; fix the error above')
+    env={'EP':n}; env.update({'GEEKED_AUDIT_SHOTS':','.join(S[i][2] for i in idx)} if partial else {})
+    need(run('node','render.mjs','stills',','.join(f'{S[i][0]+(S[i][1]-S[i][0])*.6:.3f}' for i in idx),td,'6',env=env),'The pictures did not draw; fix the error above')
     new=sorted(td.glob('*.jpg'))
     if len(new)!=len(idx): raise Stop('The pictures did not all come out.')
     for k,i in enumerate(idx): shutil.copyfile(new[k],d/f'{i:03d}_{S[i][0]+(S[i][1]-S[i][0])*.6:.2f}.jpg')
@@ -189,7 +190,7 @@ def do_stills(n,only=None):
     for f in sorted(d.glob('*.jpg')): shutil.copyfile(f, w/f.name)
     save(w/'pack.json',p)
     print(f"{len(S)} shots on {len(p['sheets'])} sheets in {w.relative_to(ROOT)}"+(f' ({len(idx)} redrawn: {", ".join(S[i][2] for i in idx)})' if partial else '')+". Look at them yourself first and fix what is plainly wrong."); brief(n,'stills')
-def do_look(n,ts): d=ROOT/'out'/f'{n}-look'; shutil.rmtree(d,ignore_errors=True); need(run('node','render.mjs','stills',ts,d,'6',env={'EP':n}),'The pictures did not draw'); print('\n'.join(str(f) for f in sorted(d.glob('*.jpg'))))
+def do_look(n,ts): d=ROOT/'out'/f'{n}-look'; shutil.rmtree(d,ignore_errors=True); need(run('node','render.mjs','stills',ts,d,'6',env={'EP':n,'GEEKED_AUDIT':'0'}),'The pictures did not draw'); print('\n'.join(str(f) for f in sorted(d.glob('*.jpg'))))
 def alive(pid):
     if pid<=0: return False
     try: os.kill(pid,0)

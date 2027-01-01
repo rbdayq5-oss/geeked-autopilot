@@ -60,6 +60,11 @@
    "stills": "10/10",
    "picture": "10/10",
    "viewer": "10/10"
+  },
+  "atm-priest": {
+   "stills": "10/10",
+   "picture": "10/10 (turn 2 after patch)",
+   "viewer": "10/10 (turn 2 after patch)"
   }
  },
  "film_ready_utc": {
@@ -69,15 +74,27 @@
  },
  "delivered_utc": {
   "fridge-coach": "2027-01-01T15:28:30Z",
-  "printer-agent": "2027-01-01T15:40:45Z"
+  "printer-agent": "2027-01-01T15:40:45Z",
+  "atm-priest": "2027-01-01T16:48:00Z"
  },
  "published_utc": {
   "fridge-coach": "2027-01-01T15:30:54Z",
-  "printer-agent": "2027-01-01T15:42:29Z"
+  "printer-agent": "2027-01-01T15:42:29Z",
+  "atm-priest": "2027-01-01T16:50:30Z"
  },
  "film_joins_utc": {
   "fridge-coach": "2027-01-01T15:20:24Z",
   "printer-agent": "2027-01-01T15:32:50Z",
   "atm-priest": "2027-01-01T15:56:41Z"
- }
+ },
+ "patch": {
+  "atm-priest": {
+   "shots": "kneel2",
+   "run": 53164092954,
+   "branch": "render-atm-priest-7ab835c720",
+   "done_utc": "2027-01-01T16:44:49Z",
+   "why": "picture must: receipt not visible in receipt-in-hand close-up"
+  }
+ },
+ "batch_end_utc": "2027-01-01T16:50:30Z"
 }

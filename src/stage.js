@@ -26,7 +26,10 @@ export function stage({ scene, tl, people = {}, use }) {
   const w = (id, i) => L[id].w[i], n = id => L[id].n, add = (name, to, fn) => { to = Math.round(to * 24) / 24; shots.push({ name, from: cur, to, fn }); cur = to; };
   // finish({props, sets: {gym, street}, reset}): props are hidden at the start of every frame. A shot returning set: 'street' plays there; without it the first set is used
   const finish = ({ props = [], sets = {}, reset } = {}) => ({ shots, apply(sh, ts) {
+    for (const o of props) if (o) o.parent === scene && (o.userData.isProp = true);
     for (const p of Object.values(P)) p.root.visible = false; H.forEach(h => h.visible = false); for (const o of props) o.visible = false; reset?.();
     const lt = ts - sh.from, c = sh.fn(ts, clamp(lt / (sh.to - sh.from)), lt); const on = c.set || Object.keys(sets)[0]; for (const k in sets) sets[k].visible = k === on; c.pos = [c.pos[0] + wob(ts * .7, 1) * .02, c.pos[1] + wob(ts * .8, 5) * .02, c.pos[2]]; return c; } });
-  return { P, L, w, n, add, show, talk, blink, hearts, shake, cu, wide, finish };
+  // hold(prop, who, side): attach a prop to a hand so it stays in the hand at all times
+  const hold = (prop, who, side = 'R') => { P[who].grip(side === 'L' || side === -1 ? -1 : 1).add(prop); prop.userData.held = true; prop.userData.isProp = true; return prop; };
+  return { P, L, w, n, add, show, talk, blink, hearts, shake, cu, wide, hold, finish };
 }

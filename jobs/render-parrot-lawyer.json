@@ -1,0 +1,9 @@
+{
+ "episode": "parrot-lawyer",
+ "samples": "8",
+ "branch": "render-parrot-lawyer-d6688c95b5",
+ "from": "render-parrot-lawyer-54b6652612",
+ "shots": "last1,last2",
+ "key": "d6688c95b530386b2fdbef5b2b0ae611bfe6d44a2de9682913535aba30374811",
+ "mode": "patch"
+}

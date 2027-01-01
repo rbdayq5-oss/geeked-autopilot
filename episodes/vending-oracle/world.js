@@ -13,7 +13,7 @@ export function vending() {
   // header sign
   mesh(box(1.5, .32, .06, .03), D, g, [.45, 4.36, .59]);
   const hs = sign(1.36, .26, (c, w, h) => { c.fillStyle = '#1d2566'; c.fillRect(0, 0, w, h); txt(c, 'SNACKS', w / 2, h * .54, h * .72, '#ffd23c'); }, 300, 1.0);
-  hs.position.set(.45, 4.36, .625); g.add(hs);
+  hs.userData.tag = 'sign:SNACKS'; hs.position.set(.45, 4.36, .625); g.add(hs);
   // oracle face panel (top of the front)
   mesh(box(1.98, 1.44, .08, .08), Y, g, [.12, 3.46, .60]);
   mesh(box(1.84, 1.30, .06, .06), plastic('#141a3f', { roughness: .45 }), g, [.12, 3.46, .615]);
@@ -35,7 +35,7 @@ export function vending() {
       c.fillStyle = '#2c3aa0'; c.fillRect(0, cy + bh * .5, w, h * .022);
     }
   }, 300, 1.0);
-  ws.position.set(.10, 2.0, .645); g.add(ws);
+  ws.userData.isSign = false; ws.position.set(.10, 2.0, .645); g.add(ws);
   // left column: keypad and coin slot
   mesh(box(.34, 2.36, .1, .06), D, g, [-1.06, 2.72, .60]);
   const btn = ['#3fd0ff', '#ff5b8d', '#ffd23c', '#7cf08a', '#ff8a2b', '#c46bff'];
@@ -43,7 +43,7 @@ export function vending() {
   mesh(box(.26, .3, .05, .04), Y, g, [-1.06, 2.34, .665]);
   mesh(box(.16, .06, .05, .02), K, g, [-1.06, 2.34, .695]);
   const cs = sign(.3, .12, (c, w, h) => { c.fillStyle = '#1d2566'; c.fillRect(0, 0, w, h); txt(c, 'COIN', w / 2, h * .54, h * .66, '#ffd23c'); }, 300, 1.0);
-  cs.position.set(-1.06, 2.08, .665); g.add(cs);
+  cs.userData.tag = 'sign:COIN'; cs.position.set(-1.06, 2.08, .665); g.add(cs);
   // delivery flap low on the front
   mesh(box(1.4, .62, .08, .06), D, g, [.10, .82, .60]);
   mesh(box(1.24, .44, .06, .05), K, g, [.10, .81, .655]);
@@ -71,8 +71,8 @@ export function chips() {
   mesh(box(.68, .09, .24, .03), Y, g, [0, .86, 0]);
   mesh(box(.66, .08, .24, .03), Y, g, [0, .07, 0]);
   const s = sign(.48, .32, (c, w, h) => { c.fillStyle = '#fffaf0'; c.beginPath(); c.roundRect(0, 0, w, h, h * .22); c.fill(); txt(c, 'CHIPS', w / 2, h * .54, h * .4, '#e2284a'); }, 400, 1.0);
-  s.position.set(0, .5, .112); g.add(s);
+  s.userData.tag = 'sign:CHIPS'; s.position.set(0, .5, .112); g.add(s);
   const t = sign(.24, .18, (c, w, h) => { c.fillStyle = '#ffd23c'; c.beginPath(); c.roundRect(0, 0, w, h, h * .25); c.fill(); txt(c, 'A1', w / 2, h * .54, h * .58, '#201030'); }, 400, 1.0);
-  t.position.set(-.17, .71, .111); g.add(t);
+  t.userData.tag = 'sign:A1'; t.position.set(-.17, .71, .111); g.add(t);
   return g;
 }

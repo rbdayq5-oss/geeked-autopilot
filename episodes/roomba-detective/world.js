@@ -14,7 +14,7 @@ export function roomba() {
     for (let i = 0; i < 3; i++) mesh(box(.1, .05, .3, .02), plastic('#23b5b0', { roughness: .4 }), g, [s * (.94 + i * .06), .1, .2], [0, i * .5, 0]);
   }
   const s = sign(.92, .36, (c, w, h) => { c.fillStyle = '#17102e'; c.beginPath(); c.roundRect(0, 0, w, h, h * .3); c.fill(); let z = h * .58; c.font = `800 ${z}px Pop`; const m = c.measureText('DETECTIVE').width; if (m > w * .86) z *= w * .86 / m; txt(c, 'DETECTIVE', w / 2, h * .54, z, '#ffd23c'); }, 300, 1.0);
-  s.position.set(0, .96, .12); s.rotation.x = -.42; g.add(s);
+  s.userData.tag = 'sign:DETECTIVE'; s.position.set(0, .96, .12); s.rotation.x = -.42; g.add(s);
   const RL = mesh(ball(.115, 16, 12), glow('#ff2a2a', 1.7), g, [0, .9, .34]);
   const f = face({ iris: '#1f6feb', lid: '#243a8a', lips: '#1a2a66' });
   f.scale.setScalar(.54); f.position.set(0, .52, .72); f.rotation.x = -.34; g.add(f);

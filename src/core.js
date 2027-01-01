@@ -60,5 +60,69 @@ function captions(t) {
     if (pass < 2) { g.lineWidth = size * .3; g.strokeStyle = '#160b1e'; g.strokeText(w.w, x, 0); } else { g.fillStyle = w.y ? '#ffd23c' : '#fff'; g.fillText(w.w, x, 0); } x += g.measureText(w.w).width + sp; } }
   g.restore();
 }
+// ---- layout audit: signs keep a 4% margin, captions keep clear of faces and signs, props stay in a hand ----
+const SAFE = { x0: W * .04, x1: W * .96, y0: H * .04, y1: H * .96 }, BAND = { x0: 45, x1: 1035, y0: 1310, y1: 1475 };
+window.LAYOUT = { safe: SAFE, band: BAND };
+const _av = new THREE.Vector3(), _ap = new THREE.Vector3();
+const shown = o => { for (let p = o; p; p = p.parent) if (!p.visible) return false; return true; };
+const gripOf = o => { for (let p = o; p; p = p.parent) if (p.userData && p.userData.grip) return p; return null; };
+function screenRect(o) {
+  const g = o.geometry; if (!g) return null; if (!g.boundingBox) g.computeBoundingBox(); const b = g.boundingBox;
+  let bx0 = b.min.x, bx1 = b.max.x, by0 = b.min.y, by1 = b.max.y;
+  if (o.userData && o.userData.tag === 'face') { const cx = (bx0 + bx1) / 2, cy = (by0 + by1) / 2; bx0 = cx + (bx0 - cx) * .78; bx1 = cx + (bx1 - cx) * .78; by0 = cy + (by0 - cy) * .9; by1 = cy + (by1 - cy) * .9; }
+  let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9, front = 0, back = 0;
+  for (let i = 0; i < 8; i++) { _av.set(i & 1 ? bx1 : bx0, i & 2 ? by1 : by0, i & 4 ? b.max.z : b.min.z).applyMatrix4(o.matrixWorld); if (_av.clone().applyMatrix4(cam.matrixWorldInverse).z > -.08) { back++; continue; } front++; _av.project(cam); const sx = (_av.x * .5 + .5) * W, sy = (-_av.y * .5 + .5) * H; if (sx < x0) x0 = sx; if (sx > x1) x1 = sx; if (sy < y0) y0 = sy; if (sy > y1) y1 = sy; }
+  if (!front) return null; return { x0, x1, y0, y1, back };
+}
+const hitBand = r => r.x0 < BAND.x1 - 3 && r.x1 > BAND.x0 + 3 && r.y0 < BAND.y1 - 3 && r.y1 > BAND.y0 + 3;
+const _ray = new THREE.Raycaster(), _hp = new THREE.Vector3(), _dir = new THREE.Vector3();
+let _blockers = null;
+const blockers = () => _blockers ||= (() => { const B = []; scene.traverse(o => { if (!o.isMesh || o.isInstancedMesh || !o.geometry || (o.material && o.material.transparent) || o.userData.isSign || o.userData.isFace) return; if (!o.geometry.boundingSphere) o.geometry.computeBoundingSphere(); if (o.geometry.boundingSphere.radius < .09) return; B.push(o); }); return B; })();
+function visiblePoint(o, pt, heads) {
+  _dir.copy(pt).sub(cam.position); const d = _dir.length(); if (d < .05) return true; _dir.divideScalar(d);
+  for (const h of heads) { const oc = h.c.clone().sub(cam.position), t = oc.dot(_dir); if (t > .02 && t < d - .02 && oc.lengthSq() - t * t < h.r * h.r) return false; }
+  _ray.set(cam.position, _dir); _ray.near = .02; _ray.far = d - .04;
+  const hits = _ray.intersectObjects(blockers(), false);
+  for (const h of hits) { if (h.object === o || !shown(h.object)) continue; return false; }
+  return true;
+}
+function signSeen(o, heads) {
+  if (!o.geometry.boundingBox) o.geometry.computeBoundingBox(); const b = o.geometry.boundingBox, fr = [.05, .2, .4, .6, .8, .95];
+  for (const u of fr) for (const v of fr) { _hp.set(b.min.x + (b.max.x - b.min.x) * u, b.min.y + (b.max.y - b.min.y) * v, 0).applyMatrix4(o.matrixWorld); const vz = _hp.clone().applyMatrix4(cam.matrixWorldInverse).z; if (vz > -.08) continue; const pr = _hp.clone().project(cam), sx = (pr.x * .5 + .5) * W, sy = (-pr.y * .5 + .5) * H; if (sx < 1 || sx > W - 1 || sy < 1 || sy > H - 1) continue; if (visiblePoint(o, _hp, heads)) return true; }
+  return false;
+}
+const hasFace = o => { let f = false; o.traverse(c => { if (c.userData && c.userData.isFace) f = true; }); return f; };
+let AUDIT_ONLY = null; { try { const r = await fetch(`episodes/${EP}/audit.json`); if (r.ok) AUDIT_ONLY = (await r.json()).shots || null; } catch {} }
+window.audit = (k = 9, names = null) => {
+  const out = [], seen = new Set(), want = names ? new Set(names) : (AUDIT_ONLY ? new Set(AUDIT_ONLY) : null); _blockers = null;
+  const add = (shot, rule, time, detail) => { const id = shot + '|' + rule + '|' + detail; if (seen.has(id)) return; seen.add(id); out.push({ shot, rule, time: +time.toFixed(2), detail }); };
+  for (const sh of shots) {
+    if (want && !want.has(sh.name)) continue;
+    const props = new Map();
+    for (let i = 0; i < k; i++) {
+      const ts = sh.from + (sh.to - sh.from) * ((i + .5) / k), c = { ...S.apply(sh, ts) };
+      cam.fov = c.fov || 30; cam.position.set(...c.pos); cam.up.set(Math.sin(c.roll || 0), Math.cos(c.roll || 0), 0); cam.lookAt(...c.look); cam.updateMatrixWorld(); cam.updateProjectionMatrix(); cam.matrixWorldInverse.copy(cam.matrixWorld).invert(); scene.updateMatrixWorld(true);
+      const grips = [], heads = []; scene.traverse(o => {
+        if (o.userData && o.userData.grip && shown(o)) grips.push(_ap.setFromMatrixPosition(o.matrixWorld).clone());
+        if (o.isMesh && o.userData.tag === 'head' && shown(o)) { const sc = new THREE.Vector3().setFromMatrixScale(o.matrixWorld); heads.push({ c: _ap.setFromMatrixPosition(o.matrixWorld).clone(), r: Math.max(sc.x, sc.y, sc.z) * 1.38 }); }
+      });
+      scene.traverse(o => {
+        if (!shown(o)) return; const u = o.userData || {}, tag = u.tag || (u.isFace ? 'face' : 'sign');
+        if (u.isProp && !hasFace(o)) { if (!props.has(o)) props.set(o, { tag: u.tag || 'prop', minHand: 1e9, pts: [], att: !!gripOf(o), free: !!u.freefall }); const Q = props.get(o), v = new THREE.Vector3().setFromMatrixPosition(o.matrixWorld); Q.pts.push(v); if (!Q.att) for (const g of grips) { const d = v.distanceTo(g); if (d < Q.minHand) Q.minHand = d; } }
+        if (!o.isMesh) return;
+        if (u.isSign) { const r = screenRect(o); if (!r) return;
+          if (r.back > 0) { if (signSeen(o, heads)) add(sh.name, 'sign-margin', ts, tag); }
+          else if (!(r.x1 < 0 || r.x0 > W || r.y1 < 0 || r.y0 > H)) { const edge = r.x0 < SAFE.x0 - .5 || r.x1 > SAFE.x1 + .5 || r.y0 < SAFE.y0 - .5 || r.y1 > SAFE.y1 + .5; if ((edge || hitBand(r)) && signSeen(o, heads)) { if (edge) add(sh.name, 'sign-margin', ts, tag); if (hitBand(r)) add(sh.name, 'caption-sign', ts, tag); } } }
+        if (u.isFace) { const r = screenRect(o); if (r && hitBand(r)) { _hp.setFromMatrixPosition(o.matrixWorld); if (_hp.clone().applyMatrix4(cam.matrixWorldInverse).z < -.08) add(sh.name, 'caption-face', ts, tag); } }
+      });
+    }
+    for (const [, Q] of props) {
+      if (Q.att) continue; let mv = 0; for (let i = 1; i < Q.pts.length; i++) { const d = Q.pts[i].distanceTo(Q.pts[i - 1]); if (d > mv) mv = d; }
+      if (mv > .06 && !Q.free) add(sh.name, 'prop-float', sh.from + (sh.to - sh.from) * .5, `${Q.tag} moves ${mv.toFixed(2)} without a hand`);
+      if (Q.minHand < .55) add(sh.name, 'prop-hand', sh.from + (sh.to - sh.from) * .5, `${Q.tag} is ${Q.minHand.toFixed(2)} from a hand but not attached`);
+    }
+  }
+  return out;
+};
 window.grab = async (t, q = .95) => { window.renderAt(t); const b = await new Promise(r => cv.toBlob(r, 'image/jpeg', q)); const u = new Uint8Array(await b.arrayBuffer()); let s = ''; for (let i = 0; i < u.length; i += 32768) s += String.fromCharCode.apply(null, u.subarray(i, i + 32768)); return btoa(s); };
 window.ready = true; if (qs.has('t')) renderAt(+qs.get('t'));
