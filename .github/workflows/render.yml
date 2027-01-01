@@ -1,0 +1,185 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'bootstrap | voice | stills | render'
+        required: true
+        default: 'bootstrap'
+      episode:
+        description: 'episode folder name'
+        required: false
+        default: ''
+      url:
+        description: 'tar.gz with the current files from the makers machine'
+        required: false
+        default: ''
+      samples:
+        description: 'samples per frame'
+        required: false
+        default: '8'
+      branch:
+        description: 'branch the silent film is sent back on'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: cloud-${{ inputs.episode }}-${{ inputs.mode }}
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: ${{ inputs.url != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - name: Unpack files and commit them to main
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 4 --retry-delay 3 -o /tmp/pack.tgz "${{ inputs.url }}"
+          tar xzf /tmp/pack.tgz -C .
+          git config user.name geeked
+          git config user.email geeked@users.noreply.github.com
+          git add -A
+          if git diff --cached --quiet; then echo 'no file changes'; exit 0; fi
+          git commit -q -m "sync files ${{ inputs.episode }}"
+          for i in 1 2 3 4; do
+            if git push -q origin HEAD:main; then echo pushed; exit 0; fi
+            git pull -q --rebase origin main || true
+          done
+          echo '::error::could not push the synced files'; exit 1
+  voice:
+    needs: sync
+    if: ${{ !cancelled() && (needs.sync.result == 'success' || needs.sync.result == 'skipped') && inputs.mode == 'voice' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - name: Tools
+        run: |
+          curl -LsSf https://astral.sh/uv/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libsndfile1)
+      - name: Narrator environment
+        run: |
+          uv venv -q --python 3.11 .venv
+          uv pip install -q --python .venv/bin/python --torch-backend cpu -r requirements.txt
+      - name: Side voices
+        run: |
+          uv venv -q --python 3.11 .venv-side
+          uv pip install -q --python .venv-side/bin/python kokoro-onnx==0.4.9 soundfile
+          mkdir -p models
+          B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s models/$f ] || curl -fL --retry 4 -sS -o models/$f $B/$f; done
+      - name: Make the voice takes
+        run: |
+          set -euo pipefail
+          EP="${{ inputs.episode }}"
+          [[ "$EP" =~ ^[a-z0-9-]+$ ]] || exit 1
+          set +e
+          .venv/bin/python -B tools/voice.py "episodes/$EP" > voice.log 2>&1
+          rc=$?
+          set -e
+          cat voice.log
+          [ $rc = 0 ] || { echo '::error::voice.py failed'; exit 1; }
+          if grep -q '^REWRITE' voice.log; then echo '::error::a line needs a rewrite (see REWRITE above)'; exit 1; fi
+      - name: Send the takes back
+        if: ${{ always() }}
+        run: |
+          set -euo pipefail
+          EP="${{ inputs.episode }}"
+          mkdir -p out/logs && cp voice.log out/logs/voice.log
+          git config user.name geeked
+          git config user.email geeked@users.noreply.github.com
+          git checkout -q -B send-voice
+          git add -f out/logs/voice.log
+          [ -d "episodes/$EP/audio" ] && git add -f "episodes/$EP/audio" || true
+          git commit -qm "voice for $EP" || true
+          git push -qf origin "HEAD:refs/heads/voice-$EP"
+  stills:
+    needs: sync
+    if: ${{ !cancelled() && (needs.sync.result == 'success' || needs.sync.result == 'skipped') && inputs.mode == 'stills' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Tools
+        run: |
+          curl -LsSf https://astral.sh/uv/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          uv venv -q --python 3.11 .venv
+          uv pip install -q --python .venv/bin/python pillow
+      - name: Chromium
+        run: npm install --no-audit --no-fund --silent && npx playwright install --with-deps chromium >/dev/null
+      - name: Draw one picture per shot
+        run: |
+          set -euo pipefail
+          EP="${{ inputs.episode }}"
+          [[ "$EP" =~ ^[a-z0-9-]+$ ]] || exit 1
+          set +e
+          .venv/bin/python -B tools/geeked.py stills "$EP" > stills.log 2>&1
+          rc=$?
+          set -e
+          cat stills.log
+          [ $rc = 0 ] || { echo '::error::stills failed'; exit 1; }
+      - name: Send the sheets back
+        if: ${{ always() }}
+        run: |
+          set -euo pipefail
+          EP="${{ inputs.episode }}"
+          mkdir -p out/logs && cp stills.log out/logs/stills.log
+          git config user.name geeked
+          git config user.email geeked@users.noreply.github.com
+          git checkout -q -B send-stills
+          git add -f out/logs/stills.log
+          [ -d "episodes/$EP/vet" ] && git add -f "episodes/$EP/vet" || true
+          [ -d "out/$EP-stills" ] && git add -f "out/$EP-stills/shots.json" || true
+          git commit -qm "stills for $EP" || true
+          git push -qf origin "HEAD:refs/heads/stills-$EP"
+  draw:
+    needs: sync
+    if: ${{ !cancelled() && (needs.sync.result == 'success' || needs.sync.result == 'skipped') && inputs.mode == 'render' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix: {share: [0, 1, 2, 3, 4, 5, 6, 7]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium && (command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg))
+      - run: |
+          set -euo pipefail
+          EP="${{ inputs.episode }}"; [[ "$EP" =~ ^[a-z0-9-]+$ ]] || exit 1
+          export EP SHARD=${{ matrix.share }}/8
+          node render.mjs video "out/$EP.silent.mp4" "${{ inputs.samples }}"
+      - uses: actions/upload-artifact@v4
+        with: {name: "share-${{ matrix.share }}", path: out, retention-days: 1}
+  join:
+    needs: draw
+    if: ${{ !cancelled() && needs.draw.result == 'success' && inputs.mode == 'render' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium && (command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg))
+      - uses: actions/download-artifact@v4
+        with: {path: out, pattern: share-*, merge-multiple: true}
+      - run: |
+          set -euo pipefail
+          EP="${{ inputs.episode }}"; B="${{ inputs.branch }}"; S="${{ inputs.samples }}"
+          [[ "$EP" =~ ^[a-z0-9-]+$ && "$B" =~ ^render-[a-z0-9-]+$ ]] || exit 1
+          export EP
+          node render.mjs video "out/$EP.silent.mp4" "$S"
+          mkdir -p ../give && cp "out/$EP.silent.mp4" "out/$EP.silent.shots.json" ../give/
+          cd ../give && git init -q -b "$B" && git add . && git -c user.name=render -c user.email=render@users.noreply.github.com commit -qm "Film for $EP"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "$B"
