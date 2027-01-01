@@ -1,0 +1,1 @@
+{"line": "It's eating the rug again.", "who": "G", "text": " It's eating the rug again.", "acc": 1.0, "sim": 1.0, "dur": 1.2586666666666666, "wps": 3.9724576271186445, "words": [{"w": "It's", "s": 0.0, "e": 0.18}, {"w": "eating", "s": 0.18, "e": 0.32}, {"w": "the", "s": 0.32, "e": 0.48}, {"w": "rug", "s": 0.48, "e": 0.64}, {"w": "again.", "s": 0.64, "e": 0.9}]}

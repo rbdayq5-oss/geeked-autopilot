@@ -1,0 +1,1 @@
+{"line": "Who keeps stealing my socks?", "who": "Y", "text": " Who'll keep stealing my socks?", "acc": 0.6, "sim": 0.8367142677307129, "dur": 1.6053333333333333, "wps": 3.1146179401993357, "words": [{"w": "Who'll", "s": 0.0, "e": 0.3}, {"w": "keep", "s": 0.3, "e": 0.4}, {"w": "stealing", "s": 0.4, "e": 0.8}, {"w": "my", "s": 0.8, "e": 1.04}, {"w": "socks?", "s": 1.04, "e": 1.3}]}

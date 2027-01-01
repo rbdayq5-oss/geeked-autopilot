@@ -1,0 +1,1 @@
+{"line": "He's running out of time!", "who": "Y", "text": " He's running out of time.", "acc": 1.0, "sim": 0.7889231443405151, "dur": 1.824, "wps": 2.7412280701754383, "words": [{"w": "He's", "s": 0.0, "e": 0.28}, {"w": "running", "s": 0.28, "e": 0.6}, {"w": "out", "s": 0.6, "e": 1.0}, {"w": "of", "s": 1.0, "e": 1.2}, {"w": "time.", "s": 1.2, "e": 1.54}]}

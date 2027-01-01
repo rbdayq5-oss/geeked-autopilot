@@ -1,0 +1,1 @@
+{"line": "That's four suspects.", "who": "Y", "text": " That's four suspects.", "acc": 1.0, "sim": 0.7823284268379211, "dur": 1.3386666666666667, "wps": 2.241035856573705, "words": [{"w": "That's", "s": 0.0, "e": 0.28}, {"w": "four", "s": 0.28, "e": 0.58}, {"w": "suspects.", "s": 0.58, "e": 1.0}]}
