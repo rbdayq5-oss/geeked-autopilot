@@ -1,0 +1,1 @@
+{"line": "A woman stops to watch.", "who": "N", "text": " A woman stops to watch.", "acc": 1.0, "sim": 0.7981981039047241, "dur": 1.632, "wps": 3.0637254901960786, "words": [{"w": "A", "s": 0.0, "e": 0.2}, {"w": "woman", "s": 0.2, "e": 0.44}, {"w": "stops", "s": 0.44, "e": 0.8}, {"w": "to", "s": 0.8, "e": 1.04}, {"w": "watch.", "s": 1.04, "e": 1.28}]}

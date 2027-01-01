@@ -1,0 +1,1 @@
+{"line": "You pat its little screen.", "who": "N", "text": " You pad its little screen.", "acc": 0.8, "sim": 0.7584329843521118, "dur": 1.3173333333333332, "wps": 3.7955465587044537, "words": [{"w": "You", "s": 0.0, "e": 0.2}, {"w": "pad", "s": 0.2, "e": 0.44}, {"w": "its", "s": 0.44, "e": 0.62}, {"w": "little", "s": 0.62, "e": 0.78}, {"w": "screen.", "s": 0.78, "e": 1.16}]}

@@ -1,0 +1,1 @@
+{"line": "You called the tow truck?", "who": "Y", "text": " You called the tow truck?", "acc": 1.0, "sim": 0.7355145812034607, "dur": 1.136, "wps": 4.401408450704226, "words": [{"w": "You", "s": 0.0, "e": 0.14}, {"w": "called", "s": 0.14, "e": 0.38}, {"w": "the", "s": 0.38, "e": 0.56}, {"w": "tow", "s": 0.56, "e": 0.74}, {"w": "truck?", "s": 0.74, "e": 0.96}]}
