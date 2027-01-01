@@ -60,7 +60,6 @@ jobs:
           git config user.email geeked@users.noreply.github.com
           git add -A
           git add -f "episodes/${{ inputs.episode }}/audio" 2>/dev/null || true
-          git reset -q -- .github
           if git diff --cached --quiet; then echo 'no file changes'; exit 0; fi
           git commit -q -m "sync files ${{ inputs.episode }}"
           for i in 1 2 3 4; do
@@ -293,7 +292,7 @@ jobs:
           export EP
           mkdir -p out
           git fetch -q origin "$F"
-          git show "FETCH_HEAD:$EP.silent.mp4" > "out/$EP.old.mp4"
+          git show "FETCH_HEAD:$EP.mp4" > "out/$EP.old.mp4"
           git show "FETCH_HEAD:$EP.silent.shots.json" > "out/$EP.silent.shots.json"
           [ -s "out/$EP.old.mp4" ] || { echo '::error::the old film is empty'; exit 1; }
           node render.mjs patch "out/$EP.old.mp4" "out/$EP.silent.mp4" "$SH" "$S"
