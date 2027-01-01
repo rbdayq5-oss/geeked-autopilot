@@ -185,7 +185,9 @@ def do_stills(n,only=None):
     if partial:
         for i,s in enumerate(S):
             if i not in idx: shutil.copyfile(next(old.glob(f'{i:03d}_*.jpg')),d/f'{i:03d}_{s[0]+(s[1]-s[0])*.6:.2f}.jpg')
-    w,p=newpack(n,'stills',pict=pict(n)); sheets(w,'stills',[(f'{a:.1f} {says(n,a,b)}',f) for (a,b,_),f in zip(S,sorted(d.glob('*.jpg')))],4,(360,640),n,p); save(w/'pack.json',p)
+    w,p=newpack(n,'stills',pict=pict(n)); sheets(w,'stills',[(f'{a:.1f} {says(n,a,b)}',f) for (a,b,_),f in zip(S,sorted(d.glob('*.jpg')))],4,(360,640),n,p)
+    for f in sorted(d.glob('*.jpg')): shutil.copyfile(f, w/f.name)
+    save(w/'pack.json',p)
     print(f"{len(S)} shots on {len(p['sheets'])} sheets in {w.relative_to(ROOT)}"+(f' ({len(idx)} redrawn: {", ".join(S[i][2] for i in idx)})' if partial else '')+". Look at them yourself first and fix what is plainly wrong."); brief(n,'stills')
 def do_look(n,ts): d=ROOT/'out'/f'{n}-look'; shutil.rmtree(d,ignore_errors=True); need(run('node','render.mjs','stills',ts,d,'6',env={'EP':n}),'The pictures did not draw'); print('\n'.join(str(f) for f in sorted(d.glob('*.jpg'))))
 def alive(pid):
