@@ -6,3 +6,5 @@
 - gnome-landlord: You're so fucking geeked, you think the garden gnome is your landlord. (made)
 - vending-oracle: You're so fucking geeked, you think the vending machine is a fortune teller. (made)
 - toaster-therapist: You're so fucking geeked, you think the toaster is your therapist. (made)
+- fridge-coach: You're so fucking geeked, you think the fridge is your gym coach. (made)
+- printer-agent: You're so fucking geeked, you think the printer is your agent. (made)

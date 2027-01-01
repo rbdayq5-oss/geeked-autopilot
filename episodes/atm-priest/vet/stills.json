@@ -1,27 +1,17 @@
 {
- "reviewer": "Mara",
+ "reviewer": "Owen",
  "made_this_video": false,
  "codes": {
-  "stills_1": "PDWGB",
-  "stills_2": "EABAZ",
-  "stills_3": "UVLNT",
-  "stills_4": "JMHVH",
-  "stills_5": "HRZWN",
-  "stills_6": "EYDVP"
+  "stills_1": "UWFLR",
+  "stills_2": "AYNBC",
+  "stills_3": "KVDCH",
+  "stills_4": "NKKBG",
+  "stills_5": "JVJVN",
+  "stills_6": "EXLJR"
  },
- "notes": [
-  {
-   "level": "must",
-   "time": "15.7-17.6",
-   "problem": "In the shot for 'the credit card.' no credit card is in the picture; the hand is raised empty next to the face.",
-   "fix": "Show the credit card held up in the raised hand in the 'the credit card.' shot, clearly visible beside the face."
-  },
-  {
-   "level": "should",
-   "time": "54.0-55.3",
-   "problem": "'He gave me forty!' shows Granny close up, but the green bill is almost all out of frame at the right edge, so she does not look like she is holding money.",
-   "fix": "Show Granny holding the green bill up clearly inside the frame beside her face."
-  }
- ],
- "previous": []
+ "notes": [],
+ "previous": [
+  {"id": "stills1-1", "status": "fixed"},
+  {"id": "stills1-2", "status": "fixed"}
+ ]
 }

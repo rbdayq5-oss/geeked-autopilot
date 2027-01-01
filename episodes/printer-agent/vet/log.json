@@ -38,28 +38,95 @@
   },
   {
    "role": "stills",
-   "reviewer": "Dana",
+   "reviewer": "Vera",
    "key": "86f5d16125b65a398a8ba22a19c377320bedb0445548d2db7946d9145518d28f",
-   "round": 2,
+   "round": 3,
    "turn": 1,
-   "score": 8.0,
-   "passed": false,
-   "open": [
+   "score": 10,
+   "passed": true,
+   "open": []
+  },
+  {
+   "role": "viewer",
+   "reviewer": "Nora",
+   "key": "12193e48a103e912171b5d37327be5694469ce7a7b1fd2c817d0e1e2c85e491e",
+   "round": 4,
+   "questions": [
     {
-     "id": "stills1-1",
-     "level": "must",
-     "time": "3.3-4.9",
-     "problem": "On \"You slide your headshot into the\" the headshot is only a thin white sliver seen edge-on and cut by the right frame edge; the hand looks like it is holding nothing and the paper seems to float below the fingers.",
-     "fix": "Hold the headshot clearly in your hand, tilted so its face is readable, as you reach to the printer tray."
+     "from": 0,
+     "to": 3.1,
+     "question": "why does he think the printer is his agent?"
     },
     {
-     "id": "stills1-2",
-     "level": "must",
-     "time": "30.5-33.0",
-     "problem": "On \"Then the printer blinks a red warning light\" the red lamp is dark in both tiles: only the dark lamp post and a pink wash on the printer show. No glowing red light is visible, so the warning light does not read.",
-     "fix": "Show the round red warning lamp glowing bright on top of the printer in both tiles (steady on, not caught off) with the red light wash."
+     "from": 3.1,
+     "to": 6.0,
+     "question": "will the printer take his headshot?"
+    },
+    {
+     "from": 6.0,
+     "to": 12.9,
+     "question": "will the printer really make him famous?"
+    },
+    {
+     "from": 12.9,
+     "to": 18.9,
+     "question": "what will the printer do with his face?"
+    },
+    {
+     "from": 18.9,
+     "to": 24.4,
+     "question": "why is his headshot in the recycling bin?"
+    },
+    {
+     "from": 24.4,
+     "to": 30.5,
+     "question": "how will he explain the copies to Greg?"
+    },
+    {
+     "from": 30.5,
+     "to": 36.5,
+     "question": "what does the printer want from him now?"
+    },
+    {
+     "from": 36.5,
+     "to": 43.1,
+     "question": "will he get away with stealing the ink?"
+    },
+    {
+     "from": 43.1,
+     "to": 49.9,
+     "question": "is his big break finally coming?"
+    },
+    {
+     "from": 49.9,
+     "to": 56.4,
+     "question": "was any of it a real career?"
+    },
+    {
+     "from": 56.4,
+     "to": 59.8,
+     "question": "will he get his headshot back?"
     }
-   ]
+   ],
+   "weakest": [
+    "37.0-38.5: the ink grab and bag drop read fast and the props are small",
+    "45.0-46.5: the thinking pause is only a still printer face",
+    "52.0-52.5: 'Just copies.' lands well but the shot holds still"
+   ],
+   "turn": 1,
+   "score": 10,
+   "passed": true,
+   "open": []
+  },
+  {
+   "role": "picture",
+   "reviewer": "Tessa",
+   "key": "12193e48a103e912171b5d37327be5694469ce7a7b1fd2c817d0e1e2c85e491e",
+   "round": 4,
+   "turn": 1,
+   "score": 10,
+   "passed": true,
+   "open": []
   }
  ]
 }

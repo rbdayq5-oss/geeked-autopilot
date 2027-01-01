@@ -27,26 +27,116 @@
   },
   {
    "role": "stills",
-   "reviewer": "Mara",
+   "reviewer": "Owen",
    "key": "308b871d03f86ab8abf7adff3bb28cd0ccc3cfebe05e893bcefdbac3cae4014e",
-   "round": 2,
+   "round": 3,
    "turn": 1,
-   "score": 8.7,
+   "score": 10,
+   "passed": true,
+   "open": []
+  },
+  {
+   "role": "viewer",
+   "reviewer": "Mina",
+   "key": "043e422cfc93e91e69e54872d98595c9f48191e195af8fb888aedc8d8b3ff6c1",
+   "round": 4,
+   "questions": [
+    {
+     "from": 0,
+     "to": 3.4,
+     "question": "is the ATM really his priest?"
+    },
+    {
+     "from": 3.4,
+     "to": 7.0,
+     "question": "what will he confess to the cash machine?"
+    },
+    {
+     "from": 7.0,
+     "to": 14.0,
+     "question": "will the ATM answer his confession?"
+    },
+    {
+     "from": 14.0,
+     "to": 17.6,
+     "question": "what does the ATM sense in him?"
+    },
+    {
+     "from": 17.6,
+     "to": 23.5,
+     "question": "what penance and fee will the machine demand?"
+    },
+    {
+     "from": 23.5,
+     "to": 30.5,
+     "question": "will Greg make him stop confessing?"
+    },
+    {
+     "from": 30.5,
+     "to": 34.8,
+     "question": "does the machine listen better than Greg?"
+    },
+    {
+     "from": 34.8,
+     "to": 39.3,
+     "question": "will the ATM grant him forgiveness?"
+    },
+    {
+     "from": 39.3,
+     "to": 42.9,
+     "question": "what is the machine thinking while nobody breathes?"
+    },
+    {
+     "from": 42.9,
+     "to": 48.0,
+     "question": "is he sorry enough to be forgiven?"
+    },
+    {
+     "from": 48.0,
+     "to": 54.0,
+     "question": "what will his penance cost and will cash come out?"
+    },
+    {
+     "from": 54.0,
+     "to": 57.5,
+     "question": "did Granny get her miracle too?"
+    },
+    {
+     "from": 57.5,
+     "to": 61.2,
+     "question": "what happens when he asks to be blessed with fifty?"
+    },
+    {
+     "from": 61.2,
+     "to": 64.17,
+     "question": "what will he do with the printed receipt?"
+    }
+   ],
+   "weakest": [
+    "27.1-30.4: Greg's lines are funny but the two-shot holds still with little movement",
+    "39.5-42.7: the 'machine whirs' pause reads well but the face is static for over three seconds",
+    "59.0-61.0: the receipt is readable but small in the wide shot before the close-up"
+   ],
+   "turn": 1,
+   "score": 10,
+   "passed": true,
+   "open": []
+  },
+  {
+   "role": "picture",
+   "reviewer": "Tessa",
+   "key": "043e422cfc93e91e69e54872d98595c9f48191e195af8fb888aedc8d8b3ff6c1",
+   "round": 4,
+   "turn": 1,
+   "score": 9.0,
    "passed": false,
    "open": [
     {
-     "id": "stills1-1",
+     "id": "picture1-1",
      "level": "must",
-     "time": "15.7-17.6",
-     "problem": "In the shot for 'the credit card.' no credit card is in the picture; the hand is raised empty next to the face.",
-     "fix": "Show the credit card held up in the raised hand in the 'the credit card.' shot, clearly visible beside the face."
-    },
-    {
-     "id": "stills1-2",
-     "level": "should",
-     "time": "54.0-55.3",
-     "problem": "'He gave me forty!' shows Granny close up, but the green bill is almost all out of frame at the right edge, so she does not look like she is holding money.",
-     "fix": "Show Granny holding the green bill up clearly inside the frame beside her face."
+     "time": "5.8-7.0",
+     "problem": "On the close-up for 'receipt in hand.' the raised hand is empty: the open palm is held up in front of the face and the receipt is not in the picture at all.",
+     "fix": "Show the white receipt clearly held in the raised hand beside the face in the close-up, like it is shown in the kneeling shot just before it."
     }
    ]
   }

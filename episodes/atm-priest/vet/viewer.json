@@ -1,0 +1,37 @@
+{
+  "reviewer": "Mina",
+  "made_this_video": false,
+  "codes": {
+    "viewer_1": "VECXL",
+    "viewer_2": "AWZBJ",
+    "viewer_3": "PNJLJ",
+    "viewer_4": "UGGHH",
+    "viewer_5": "ULPDT",
+    "viewer_6": "XLDTH",
+    "viewer_7": "XKXEC",
+    "viewer_8": "DCWHE"
+  },
+  "questions": [
+    {"from": 0, "to": 3.4, "question": "is the ATM really his priest?"},
+    {"from": 3.4, "to": 7.0, "question": "what will he confess to the cash machine?"},
+    {"from": 7.0, "to": 14.0, "question": "will the ATM answer his confession?"},
+    {"from": 14.0, "to": 17.6, "question": "what does the ATM sense in him?"},
+    {"from": 17.6, "to": 23.5, "question": "what penance and fee will the machine demand?"},
+    {"from": 23.5, "to": 30.5, "question": "will Greg make him stop confessing?"},
+    {"from": 30.5, "to": 34.8, "question": "does the machine listen better than Greg?"},
+    {"from": 34.8, "to": 39.3, "question": "will the ATM grant him forgiveness?"},
+    {"from": 39.3, "to": 42.9, "question": "what is the machine thinking while nobody breathes?"},
+    {"from": 42.9, "to": 48.0, "question": "is he sorry enough to be forgiven?"},
+    {"from": 48.0, "to": 54.0, "question": "what will his penance cost and will cash come out?"},
+    {"from": 54.0, "to": 57.5, "question": "did Granny get her miracle too?"},
+    {"from": 57.5, "to": 61.2, "question": "what happens when he asks to be blessed with fifty?"},
+    {"from": 61.2, "to": 64.17, "question": "what will he do with the printed receipt?"}
+  ],
+  "weakest": [
+    "27.1-30.4: Greg's lines are funny but the two-shot holds still with little movement",
+    "39.5-42.7: the 'machine whirs' pause reads well but the face is static for over three seconds",
+    "59.0-61.0: the receipt is readable but small in the wide shot before the close-up"
+  ],
+  "notes": [],
+  "previous": []
+}

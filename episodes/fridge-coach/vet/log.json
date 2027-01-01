@@ -37,6 +37,88 @@
    "score": 10,
    "passed": true,
    "open": []
+  },
+  {
+   "role": "viewer",
+   "reviewer": "Nora",
+   "key": "b0293457a0356be73c1883aab40cf7463d4b1b7cfc426d982cc902dd7e185270",
+   "round": 3,
+   "questions": [
+    {
+     "from": 0.0,
+     "to": 3.0,
+     "question": "Is the fridge really his gym coach?"
+    },
+    {
+     "from": 3.0,
+     "to": 8.5,
+     "question": "How will the fridge coach him at six in the morning?"
+    },
+    {
+     "from": 8.5,
+     "to": 14.0,
+     "question": "Can he finish ten curls with the pickle jar?"
+    },
+    {
+     "from": 14.0,
+     "to": 20.5,
+     "question": "Will the coach approve after his protein shake?"
+    },
+    {
+     "from": 20.5,
+     "to": 27.5,
+     "question": "What will Greg say about him training at the fridge?"
+    },
+    {
+     "from": 27.5,
+     "to": 32.5,
+     "question": "Why is the coach more impressed with Greg?"
+    },
+    {
+     "from": 32.5,
+     "to": 37.0,
+     "question": "Will the fridge pick him for the championship?"
+    },
+    {
+     "from": 37.0,
+     "to": 43.5,
+     "question": "Can he do one more rep or will he give up?"
+    },
+    {
+     "from": 43.5,
+     "to": 48.5,
+     "question": "What does the fridge really want if it is not a coach?"
+    },
+    {
+     "from": 48.5,
+     "to": 54.0,
+     "question": "How does he take the twist, and what will the fridge say next?"
+    },
+    {
+     "from": 54.0,
+     "to": 56.8,
+     "question": "Will he do the last rep with the pickle jar?"
+    }
+   ],
+   "weakest": [
+    "8.5-12.2: the pickle jar is small and its label is hard to read during the curls, but the line names it",
+    "29.0-30.0: 'The coach points at Greg' shows the fridge only looking toward Greg, with no visible pointing",
+    "56.5-56.8: the last frame is wider than the first close-up, so the loop cut is a small jolt in the same room"
+   ],
+   "turn": 1,
+   "score": 10,
+   "passed": true,
+   "open": []
+  },
+  {
+   "role": "picture",
+   "reviewer": "Tessa",
+   "key": "b0293457a0356be73c1883aab40cf7463d4b1b7cfc426d982cc902dd7e185270",
+   "round": 3,
+   "turn": 1,
+   "score": 10,
+   "passed": true,
+   "open": []
   }
  ]
 }

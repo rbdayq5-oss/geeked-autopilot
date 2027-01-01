@@ -1,0 +1,77 @@
+{
+ "reviewer": "Nora",
+ "made_this_video": false,
+ "codes": {
+  "viewer_1": "EBHGG",
+  "viewer_2": "MEMRL",
+  "viewer_3": "RMVJT",
+  "viewer_4": "ZAZWW",
+  "viewer_5": "AENEV",
+  "viewer_6": "LDVUF",
+  "viewer_7": "VKDPB"
+ },
+ "questions": [
+  {
+   "from": 0,
+   "to": 3.1,
+   "question": "why does he think the printer is his agent?"
+  },
+  {
+   "from": 3.1,
+   "to": 6.0,
+   "question": "will the printer take his headshot?"
+  },
+  {
+   "from": 6.0,
+   "to": 12.9,
+   "question": "will the printer really make him famous?"
+  },
+  {
+   "from": 12.9,
+   "to": 18.9,
+   "question": "what will the printer do with his face?"
+  },
+  {
+   "from": 18.9,
+   "to": 24.4,
+   "question": "why is his headshot in the recycling bin?"
+  },
+  {
+   "from": 24.4,
+   "to": 30.5,
+   "question": "how will he explain the copies to Greg?"
+  },
+  {
+   "from": 30.5,
+   "to": 36.5,
+   "question": "what does the printer want from him now?"
+  },
+  {
+   "from": 36.5,
+   "to": 43.1,
+   "question": "will he get away with stealing the ink?"
+  },
+  {
+   "from": 43.1,
+   "to": 49.9,
+   "question": "is his big break finally coming?"
+  },
+  {
+   "from": 49.9,
+   "to": 56.4,
+   "question": "was any of it a real career?"
+  },
+  {
+   "from": 56.4,
+   "to": 59.8,
+   "question": "will he get his headshot back?"
+  }
+ ],
+ "weakest": [
+  "37.0-38.5: the ink grab and bag drop read fast and the props are small",
+  "45.0-46.5: the thinking pause is only a still printer face",
+  "52.0-52.5: 'Just copies.' lands well but the shot holds still"
+ ],
+ "notes": [],
+ "previous": []
+}
