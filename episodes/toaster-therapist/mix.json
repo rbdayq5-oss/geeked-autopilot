@@ -1,0 +1,26 @@
+{
+ "lead": 0,
+ "rate": {"N": 1.0, "Y": 1.0, "M": 1.02, "G": 1.0, "O": 1.05},
+ "gap": {"_": 0.2, "hook": 0.24},
+ "phone": [],
+ "sfx": [
+  ["whoosh", "hook", -0.02, -19],
+  ["pop", "hook.2", 0, -20],
+  ["thud", "sit", 0.05, -21],
+  ["pop", "toast", 0.06, -21],
+  ["boing", "eggs", 0.02, -22],
+  ["whoosh", "open", -0.02, -21],
+  ["pop", "lever", 0.02, -21],
+  ["thud", "press", 0.04, -19],
+  ["boing", "crumbs", 0.02, -23],
+  ["whoosh", "quiet", -0.02, -20],
+  ["thud", "care", 0.05, -20],
+  ["ring", "needed", 0.02, -24],
+  ["thud", "slam", 0.03, -16],
+  ["ding", "ding", 0, -14],
+  ["pop", "pop", 0, -18],
+  ["ding", "time", 0, -17],
+  ["pop", "bill", 0, -20],
+  ["boing", "next", 0.02, -22]
+ ]
+}

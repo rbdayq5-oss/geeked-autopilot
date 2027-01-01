@@ -1,0 +1,345 @@
+{
+ "title": "The garden gnome is your landlord",
+ "plant": "envelope",
+ "twist": "first",
+ "cast": {
+  "M": {
+   "voice": "am_adam",
+   "speed": 1.0,
+   "fx": "old"
+  },
+  "G": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "person": "greg"
+  },
+  "O": {
+   "voice": "bf_alice",
+   "speed": 1.0,
+   "person": "granny",
+   "fx": "old"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "N",
+   "text": "You're so fucking geeked, you think the garden gnome is your landlord.",
+   "cap": [
+    "You're so",
+    "*f**king geeked,",
+    "you think the",
+    "*garden gnome",
+    "is your *LANDLORD."
+   ]
+  },
+  {
+   "id": "env",
+   "who": "N",
+   "text": "You kneel on the lawn with your rent envelope.",
+   "cap": [
+    "You kneel",
+    "on the lawn",
+    "with your",
+    "*rent envelope."
+   ]
+  },
+  {
+   "id": "have",
+   "who": "Y",
+   "text": "Morning, Mr. Gnome. I have the rent.",
+   "cap": [
+    "Morning,",
+    "Mr. Gnome.",
+    "I have",
+    "*the rent."
+   ]
+  },
+  {
+   "id": "due",
+   "who": "M",
+   "text": "Rent is due on Friday.",
+   "cap": [
+    "Rent is due",
+    "*on FRIDAY."
+   ]
+  },
+  {
+   "id": "friday",
+   "who": "Y",
+   "text": "It's Friday today.",
+   "cap": [
+    "It's",
+    "*FRIDAY today."
+   ]
+  },
+  {
+   "id": "late",
+   "who": "M",
+   "text": "Late is late.",
+   "cap": [
+    "*LATE is late."
+   ]
+  },
+  {
+   "id": "evict",
+   "who": "Y",
+   "text": "Please don't evict me, Mr. Gnome!",
+   "cap": [
+    "Please don't",
+    "*EVICT me,",
+    "Mr. Gnome!"
+   ]
+  },
+  {
+   "id": "fee",
+   "who": "M",
+   "text": "There's a late fee.",
+   "cap": [
+    "There's a",
+    "*LATE FEE."
+   ]
+  },
+  {
+   "id": "anything",
+   "who": "Y",
+   "text": "I'll pay it! Anything!",
+   "cap": [
+    "I'll pay it!",
+    "*ANYTHING!"
+   ]
+  },
+  {
+   "id": "deposit",
+   "who": "M",
+   "text": "And the deposit.",
+   "cap": [
+    "And the",
+    "*DEPOSIT."
+   ]
+  },
+  {
+   "id": "howmuch",
+   "who": "Y",
+   "text": "How much?",
+   "cap": [
+    "How",
+    "*MUCH?"
+   ]
+  },
+  {
+   "id": "twomonths",
+   "who": "M",
+   "text": "Two months' rent.",
+   "cap": [
+    "*TWO months'",
+    "rent."
+   ]
+  },
+  {
+   "id": "q",
+   "who": "Y",
+   "text": "Two months?!",
+   "cap": [
+    "*TWO MONTHS?!"
+   ]
+  },
+  {
+   "id": "pockets",
+   "who": "N",
+   "text": "You empty both your pockets onto the grass.",
+   "cap": [
+    "You empty",
+    "both your pockets",
+    "*onto the grass."
+   ]
+  },
+  {
+   "id": "all",
+   "who": "Y",
+   "text": "That's everything I have!",
+   "cap": [
+    "That's",
+    "*EVERYTHING",
+    "I have!"
+   ]
+  },
+  {
+   "id": "greg",
+   "who": "N",
+   "text": "Greg steps out the front door.",
+   "cap": [
+    "Greg steps out",
+    "*the front door."
+   ]
+  },
+  {
+   "id": "who",
+   "who": "G",
+   "text": "Who exactly are you talking to?",
+   "cap": [
+    "Who exactly",
+    "are you",
+    "*talking to?"
+   ]
+  },
+  {
+   "id": "landlord",
+   "who": "Y",
+   "text": "Greg, the landlord is here.",
+   "cap": [
+    "Greg, the",
+    "*LANDLORD is here."
+   ]
+  },
+  {
+   "id": "gnome",
+   "who": "G",
+   "text": "That's a garden gnome.",
+   "cap": [
+    "That's a",
+    "*GARDEN GNOME."
+   ]
+  },
+  {
+   "id": "ceramic",
+   "who": "G",
+   "text": "It's actually made of ceramic.",
+   "cap": [
+    "It's actually",
+    "made of",
+    "*CERAMIC."
+   ]
+  },
+  {
+   "id": "owns",
+   "who": "Y",
+   "text": "He owns the house, Greg.",
+   "cap": [
+    "He *OWNS",
+    "the house, Greg."
+   ]
+  },
+  {
+   "id": "private",
+   "who": "Y",
+   "text": "He's a very private man.",
+   "cap": [
+    "He's a very",
+    "*PRIVATE man."
+   ]
+  },
+  {
+   "id": "pets",
+   "who": "M",
+   "text": "No pets. No parties.",
+   "cap": [
+    "*NO PETS.",
+    "*NO PARTIES."
+   ]
+  },
+  {
+   "id": "parties",
+   "who": "G",
+   "text": "Fine, no parties.",
+   "cap": [
+    "Fine,",
+    "*no parties."
+   ]
+  },
+  {
+   "id": "music",
+   "who": "M",
+   "text": "And no loud music.",
+   "cap": [
+    "And *NO loud",
+    "music."
+   ]
+  },
+  {
+   "id": "inspect",
+   "who": "M",
+   "text": "I'll do a full inspection.",
+   "cap": [
+    "I'll do a",
+    "*FULL INSPECTION."
+   ]
+  },
+  {
+   "id": "watch",
+   "who": "N",
+   "text": "A neighbor stops to watch.",
+   "cap": [
+    "A neighbor",
+    "stops to *WATCH."
+   ]
+  },
+  {
+   "id": "ship",
+   "who": "O",
+   "text": "He runs a tight ship, dear.",
+   "cap": [
+    "He runs a",
+    "*TIGHT SHIP, dear."
+   ]
+  },
+  {
+   "id": "serious",
+   "who": "M",
+   "text": "Do you even really want to live here?",
+   "cap": [
+    "Do you even",
+    "really want",
+    "to *LIVE here?"
+   ]
+  },
+  {
+   "id": "heart",
+   "who": "Y",
+   "text": "More than anything in the world, Mr. Gnome.",
+   "cap": [
+    "*MORE than anything",
+    "in the world,",
+    "Mr. Gnome."
+   ]
+  },
+  {
+   "id": "first",
+   "who": "M",
+   "text": "Good. Then you're moving out.",
+   "cap": [
+    "Good. Then",
+    "you're *MOVING OUT."
+   ]
+  },
+  {
+   "id": "here",
+   "who": "Y",
+   "text": "But I brought my rent envelope!",
+   "cap": [
+    "But I brought",
+    "*my rent",
+    "envelope!"
+   ]
+  },
+  {
+   "id": "ornament",
+   "who": "G",
+   "text": "It's a lawn ornament!",
+   "cap": [
+    "It's a *LAWN",
+    "ornament!"
+   ]
+  },
+  {
+   "id": "hand",
+   "who": "N",
+   "text": "You hand the lawn ornament your rent envelope.",
+   "cap": [
+    "You hand",
+    "the *lawn ornament",
+    "your rent *ENVELOPE."
+   ]
+  }
+ ]
+}

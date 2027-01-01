@@ -1,0 +1,39 @@
+{
+ "rounds": [
+  {
+   "role": "script",
+   "reviewer": "Mara",
+   "key": "02ed16bf704e8978224f9daa4f402820693529ed3030c98577d615c9fa3cf12f",
+   "hook_seconds": 2.6,
+   "turn": 1,
+   "score": 8.7,
+   "passed": false,
+   "open": [
+    {
+     "id": "script1-1",
+     "level": "must",
+     "time": "first",
+     "problem": "The declared twist, \"I'll need first month's rent.\", is another request for money from the same landlord; it does not change what the story meant. The whole script has said he is a landlord who wants money, so this lands as one more bill, not a twist.",
+     "fix": "Rewrite the last five lines so the twist re-frames the whole delusion. For example: after \"More than anything in the world, Mr. Gnome.\" the gnome says \"Good. Then you're moving out.\" (or \"Then you own this house.\" / \"Actually, I'm your tenant.\"), and Greg's flat reply stays the truth. Keep the serious beat before it and keep the envelope for the last line."
+    },
+    {
+     "id": "script1-2",
+     "level": "should",
+     "time": "hand",
+     "problem": "The last line, \"You hand Mr. Gnome the envelope.\", is a plain action. It brings the envelope back, but it is not the strongest line and ends on the object, not on a punch.",
+     "fix": "Make the last line the hardest hit and end on the punch word, for example: \"You hand the lawn ornament your rent envelope.\" or \"You pay the lawn ornament your rent.\""
+    }
+   ]
+  },
+  {
+   "role": "script",
+   "reviewer": "Ellis",
+   "key": "21b37207e388b8fc05c8d89554fd1744cb7e4f193d05c57c20775912a6bac3a0",
+   "hook_seconds": 2.6,
+   "turn": 2,
+   "score": 10,
+   "passed": true,
+   "open": []
+  }
+ ]
+}

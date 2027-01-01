@@ -11,6 +11,7 @@
   ./geeked stills NAME                draw one picture per shot and make the sheets for the stills vet
   ./geeked look NAME 3.2,7.5          draw pictures at these seconds (for the maker)
   ./geeked render NAME                draw the video (in the background; run again to see progress)
+  ./geeked patch NAME SHOT[,SHOT]     redraw only these shots on the runner and join them back into the film
   ./geeked film NAME                  machine check of the finished film, then the sheets for the last two vets
   ./geeked eyes [CODE]                can this reviewer see pictures?
   ./geeked submit ROLE REVIEW.json NAME   hand in a review (ROLE: script, stills, picture, viewer)
@@ -162,12 +163,30 @@ def check_shots(S,d):
     if d/len(S)>1.7: bad.append(f'{len(S)} shots in {d:.0f} s is too slow; it needs at least {int(d/1.7)+1}')
     if S[0][1]>2.5: bad.append(f'the first cut is at {S[0][1]:.1f} s; cut by 2.5 s')
     return bad
-def do_stills(n):
+def do_stills(n,only=None):
     drafted(n)
-    if not (ep(n)/'timeline.json').exists(): raise Stop('Make the voice first.')
-    d=ROOT/'out'/f'{n}-stills'; shutil.rmtree(d,ignore_errors=True); need(run('node','render.mjs','stills','shots',d,'6',env={'EP':n}),'The pictures did not draw; fix the error above'); S=load(d/'shots.json'); bad=check_shots(S,load(ep(n)/'timeline.json')['duration'])
+    if not (ep(n)/'timeline.json').exists(): raise Stop('Make the voice first (the runner sound job writes timeline.json).')
+    S=json.loads(need(run('node','render.mjs','list',env={'EP':n},quiet=True),'The shot list could not be read; fix the error above').stdout)
+    bad=check_shots(S,load(ep(n)/'timeline.json')['duration'])
     if bad: raise Stop('Fix the cutting first:\n'+'\n'.join('  - '+b for b in bad))
-    w,p=newpack(n,'stills',pict=pict(n)); sheets(w,'stills',[(f'{a:.1f} {says(n,a,b)}',f) for (a,b,_),f in zip(S,sorted(d.glob('*.jpg')))],4,(360,640),n,p); save(w/'pack.json',p); print(f"{len(S)} shots on {len(p['sheets'])} sheets in {w.relative_to(ROOT)}. Look at them yourself first and fix what is plainly wrong."); brief(n,'stills')
+    names={x for x in (only or '').replace(',',' ').split() if x}; v=ep(n)/'vet'
+    prev=[q.parent for q in sorted(v.glob('r*/pack.json'),key=lambda q:int(q.parent.name[1:])) if load(q)['kind']=='stills']
+    old=prev[-1] if prev else None; partial=False
+    if names and old and all(list(old.glob(f'{i:03d}_*.jpg')) for i in range(len(S))): partial=True
+    elif names: raise Stop('No earlier stills round with pictures is here to copy the other shots from. Run stills without names for a full round.')
+    d=ROOT/'out'/f'{n}-stills'; shutil.rmtree(d,ignore_errors=True); d.mkdir(parents=True)
+    idx=[i for i,s in enumerate(S) if not partial or s[2] in names]
+    if partial and not idx: raise Stop('None of those shot names are in the film: '+', '.join(s[2] for s in S))
+    td=ROOT/'out'/f'{n}-stills-new'; shutil.rmtree(td,ignore_errors=True)
+    need(run('node','render.mjs','stills',','.join(f'{S[i][0]+(S[i][1]-S[i][0])*.6:.3f}' for i in idx),td,'6',env={'EP':n}),'The pictures did not draw; fix the error above')
+    new=sorted(td.glob('*.jpg'))
+    if len(new)!=len(idx): raise Stop('The pictures did not all come out.')
+    for k,i in enumerate(idx): shutil.copyfile(new[k],d/f'{i:03d}_{S[i][0]+(S[i][1]-S[i][0])*.6:.2f}.jpg')
+    if partial:
+        for i,s in enumerate(S):
+            if i not in idx: shutil.copyfile(next(old.glob(f'{i:03d}_*.jpg')),d/f'{i:03d}_{s[0]+(s[1]-s[0])*.6:.2f}.jpg')
+    w,p=newpack(n,'stills',pict=pict(n)); sheets(w,'stills',[(f'{a:.1f} {says(n,a,b)}',f) for (a,b,_),f in zip(S,sorted(d.glob('*.jpg')))],4,(360,640),n,p); save(w/'pack.json',p)
+    print(f"{len(S)} shots on {len(p['sheets'])} sheets in {w.relative_to(ROOT)}"+(f' ({len(idx)} redrawn: {", ".join(S[i][2] for i in idx)})' if partial else '')+". Look at them yourself first and fix what is plainly wrong."); brief(n,'stills')
 def do_look(n,ts): d=ROOT/'out'/f'{n}-look'; shutil.rmtree(d,ignore_errors=True); need(run('node','render.mjs','stills',ts,d,'6',env={'EP':n}),'The pictures did not draw'); print('\n'.join(str(f) for f in sorted(d.glob('*.jpg'))))
 def alive(pid):
     if pid<=0: return False
@@ -179,27 +198,49 @@ def soft(): return os.environ.get('GEEKED_GL')=='swiftshader' or (sys.platform!=
 def do_render(n):
     for r in ('script','stills'):
         if not ok(n,r): raise Stop(f'The {r} vet has not passed yet.')
-    drafted(n); e=ep(n); f=film(n); part=f.with_name(f'{n}.silent.mp4'); lg=f.with_name(f'{n}.log'); st=f.with_name(f'{n}.job.json'); f.parent.mkdir(exist_ok=True); S=str(CFG['samples'] or (8 if soft() else 24)); k=pict(n)
-    job=load(st,{})
+    drafted(n); e=ep(n); f=film(n); part=f.with_name(f'{n}.silent.mp4'); lg=f.with_name(f'{n}.log'); st=f.with_name(f'{n}.job.json'); f.parent.mkdir(exist_ok=True); S=str(CFG['samples'] or (8 if soft() else 24)); k=pict(n); job=load(st,{})
+    if job.get('key')==k and job.get('done') and f.exists() and part.with_name(f'{n}.silent.shots.json').exists() and job.get('mix')==sha(e/'audio/mix.wav'): print(f'The film is ready: {f.relative_to(ROOT)}'); return
+    if CFG['render']=='github': return github(n,S,k,f,part,st)
     if job.get('key')==k and part.exists() and part.with_name(f'{n}.silent.shots.json').exists():
         tmp=f.with_name(f'{n}.tmp.mp4'); need(run('ffmpeg','-v','error','-y','-i',part,'-i',e/'audio/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','256k','-movflags','+faststart','-shortest',tmp,quiet=True),'Joining sound and picture failed'); tmp.replace(f); save(st,{**job,'done':True,'mix':sha(e/'audio/mix.wav')}); print(f'The film is ready: {f.relative_to(ROOT)}'); return
     if job.get('key')==k and alive(job.get('pid',-1)) and not job.get('done'): print('Still drawing. Last line: '+(lg.read_text().strip().split('\n') or [''])[-1]+f'\nRun ./geeked render {n} again later.'); return
-    if job.get('remote') and job.get('key')==k or CFG['render']=='github': return github(n,S,k,part,st)
     for x in (part,part.with_name(f'{n}.silent.shots.json')): x.unlink(missing_ok=True)
     p=subprocess.Popen(['node','render.mjs','video',str(part),S],cwd=ROOT,env={**os.environ,'EP':n},stdout=open(lg,'w'),stderr=subprocess.STDOUT,start_new_session=True); save(st,{'key':k,'pid':p.pid}); time.sleep(25); t=lg.read_text().strip()
     if p.poll() not in (None,0): raise Stop('Drawing failed:\n'+t[-800:]+'\nFinished pieces are kept; run it again.')
     if p.poll()==0: return do_render(n)
     print(f'Drawing in the background. {t.splitlines()[-1] if t else ""}\nRun ./geeked render {n} again to see progress. If this computer restarts, the same command carries on where it stopped.')
 GH='https://github.com/rbdayq5-oss/geeked-autopilot.git'
-def github(n,S,k,part,st):
-    """Lets GitHub Actions draw the film on many computers at once. The finished picture comes back on a branch of the public repository. This machine asks GitHub for the branch; the maker starts the workflow."""
+def collect_render(n,k,f,part,st,b):
+    f.parent.mkdir(exist_ok=True)
+    for src,dst in ((f'{n}.mp4',f),(f'{n}.silent.shots.json',part.with_name(f'{n}.silent.shots.json'))):
+        data=subprocess.run(['git','show',f'refs/remotes/cloud/{b}:{src}'],cwd=ROOT,capture_output=True,check=True).stdout
+        if not data: raise Stop('The branch has an empty '+src)
+        dst.write_bytes(data)
+    save(st,{'key':k,'remote':True,'branch':b,'done':True,'mix':sha(ep(n)/'audio/mix.wav')})
+    print(f'The film is ready: {f.relative_to(ROOT)} (from branch {b})')
+def github(n,S,k,f,part,st):
+    """Lets GitHub Actions draw the film on many computers at once (voice, sound, stills and the final mix happen there too). The finished film comes back on a branch of the public repository. This machine asks GitHub for the branch; the maker starts the workflow."""
     b=f'render-{n}-{k[:10]}'; run('git','fetch','-q',GH,f'+refs/heads/{b}:refs/remotes/cloud/{b}',quiet=True)
-    if run('git','rev-parse','-q','--verify',f'refs/remotes/cloud/{b}',quiet=True).returncode==0:
-        for x in (f'{n}.silent.mp4',f'{n}.silent.shots.json'): (part.parent/x).write_bytes(subprocess.run(['git','show',f'refs/remotes/cloud/{b}:{x}'],cwd=ROOT,capture_output=True,check=True).stdout)
-        save(st,{'key':k,'pid':-1}); return do_render(n)
-    if load(ROOT/'jobs/render.json',{}).get('key')==k: print(f'GitHub is still drawing (branch {b} is not ready). Run ./geeked render {n} again later.'); return
-    save(ROOT/'jobs/render.json',{'episode':n,'samples':S,'branch':b,'key':k}); save(st,{'key':k,'remote':True})
-    print(f'CLOUD DISPATCH: mode=render episode={n} samples={S} branch={b} key={k}')
+    if run('git','rev-parse','-q','--verify',f'refs/remotes/cloud/{b}',quiet=True).returncode==0: return collect_render(n,k,f,part,st,b)
+    job=load(st,{})
+    if job.get('remote') and job.get('key')==k: print(f'GitHub is still making the film (branch {b} is not ready). Run ./geeked render {n} again later.'); return
+    save(st,{'key':k,'remote':True,'branch':b}); save(ROOT/'jobs'/f'render-{n}.json',{'episode':n,'samples':S,'branch':b,'key':k,'mode':'film'})
+    print(f'CLOUD DISPATCH: mode=film episode={n} samples={S} branch={b} key={k}')
+def do_patch(n,names):
+    drafted(n); e=ep(n); f=film(n); part=f.with_name(f'{n}.silent.mp4'); st=f.with_name(f'{n}.job.json'); job=load(st,{})
+    sj=part.with_name(f'{n}.silent.shots.json')
+    if not f.exists() or not sj.exists() or not job.get('branch'): raise Stop('There is no finished film to patch yet. Run ./geeked render '+n)
+    old=job['branch']; S=load(sj); have=[x[2] for x in S]; want=[x.strip() for x in names.split(',') if x.strip()]
+    bad=[x for x in want if x not in have]
+    if not want or bad: raise Stop('Name the shots to redraw, comma separated, from: '+', '.join(have)+(f'. Unknown: {bad}' if bad else ''))
+    if not (e/'audio/mix.wav').exists(): raise Stop('The sound is not here. Collect the sound branch first.')
+    k=pict(n); b=f'render-{n}-{k[:10]}'
+    if b==old: raise Stop('The shots or timeline did not change, so there is nothing new to draw. Edit the shot first.')
+    run('git','fetch','-q',GH,f'+refs/heads/{b}:refs/remotes/cloud/{b}',quiet=True)
+    if run('git','rev-parse','-q','--verify',f'refs/remotes/cloud/{b}',quiet=True).returncode==0: return collect_render(n,k,f,part,st,b)
+    save(st,{'key':k,'remote':True,'branch':b,'patch':True})
+    save(ROOT/'jobs'/f'render-{n}.json',{'episode':n,'samples':str(CFG['samples'] or (8 if soft() else 24)),'branch':b,'from':old,'shots':','.join(want),'key':k,'mode':'patch'})
+    print(f'CLOUD DISPATCH: mode=patch episode={n} branch={b} from={old} shots={",".join(want)} key={k}')
 # ---------------------------------------------------------------- the finished film
 def read(video,w,h,colour=False):
     import numpy as np
@@ -383,7 +424,7 @@ def main(a):
     if not a or a[0] in ('help','-h','--help'): print(__doc__); return
     c,*r=a
     if c=='post': from post import main as P; return P(r,ROOT,CFG)
-    F={'doctor':do_doctor,'song':do_song,'new':do_new,'next':do_next,'script':do_script,'voice':do_voice,'mix':mix,'draft':do_draft,'stills':do_stills,'look':do_look,'render':do_render,'film':do_film,'eyes':do_eyes,'submit':do_submit,'status':do_status,'deliver':do_deliver,'park':do_park}
+    F={'doctor':do_doctor,'song':do_song,'new':do_new,'next':do_next,'script':do_script,'voice':do_voice,'mix':mix,'draft':do_draft,'stills':do_stills,'look':do_look,'render':do_render,'patch':do_patch,'film':do_film,'eyes':do_eyes,'submit':do_submit,'status':do_status,'deliver':do_deliver,'park':do_park}
     if c not in F: raise Stop(f'No command called {c}. ./geeked help')
     if c not in ('doctor','song','new','eyes','submit') and r and not (ep(r[0])/'script.json').exists(): raise Stop(f'No episode called {r[0]}')
     try: F[c](*r)

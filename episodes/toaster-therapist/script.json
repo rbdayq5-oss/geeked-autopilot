@@ -1,0 +1,50 @@
+{
+ "title": "The toaster is your therapist",
+ "plant": "toast",
+ "twist": "time",
+ "cast": {
+  "M": {
+   "voice": "am_michael",
+   "speed": 1.0,
+   "fx": "speaker"
+  },
+  "G": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "person": "greg"
+  }
+ },
+ "lines": [
+  {"id": "hook", "who": "N", "text": "You're so fucking geeked, you think the toaster is your therapist.", "cap": ["You're so", "*f**king geeked,", "you think the", "*toaster", "is your *THERAPIST."]},
+  {"id": "sit", "who": "N", "text": "You pull a stool up to the counter.", "cap": ["You pull", "a *stool up", "to the counter."]},
+  {"id": "toast", "who": "N", "text": "You set your toast down beside you.", "cap": ["You set", "your *toast down", "beside you."]},
+  {"id": "sad", "who": "Y", "text": "I just feel so burnt out, Doc.", "cap": ["I just feel", "so *burnt out,", "Doc."]},
+  {"id": "hm", "who": "M", "text": "Mm-hmm. And how does that make you feel?", "cap": ["Mm-hmm.", "And how does that", "make you *feel?"]},
+  {"id": "listen", "who": "Y", "text": "Like nobody ever really listens.", "cap": ["Like nobody", "ever *really", "listens."]},
+  {"id": "eggs", "who": "G", "text": "Do you want eggs with that toast?", "cap": ["Do you want", "*eggs with", "that toast?"]},
+  {"id": "greg", "who": "Y", "text": "Greg, I'm in a session.", "cap": ["Greg, I'm", "in a *session."]},
+  {"id": "sorry", "who": "G", "text": "Sorry. I'll keep it down.", "cap": ["Sorry.", "I'll keep", "it *down."]},
+  {"id": "open", "who": "N", "text": "You open up to the toaster.", "cap": ["You open up", "to the *toaster."]},
+  {"id": "best", "who": "Y", "text": "You're the only one who gets me.", "cap": ["You're the", "*only one", "who gets me."]},
+  {"id": "lever", "who": "M", "text": "Push the lever down.", "cap": ["Push the", "*lever down."]},
+  {"id": "repeat", "who": "Y", "text": "Push the lever down?", "cap": ["Push the", "*lever down?"]},
+  {"id": "press", "who": "N", "text": "You push the lever down.", "cap": ["You push the", "*lever down."]},
+  {"id": "dark", "who": "Y", "text": "I don't know who I am anymore.", "cap": ["I don't know", "who I am", "*anymore."]},
+  {"id": "crumbs", "who": "M", "text": "Most people just leave crumbs.", "cap": ["Most people", "just leave", "*crumbs."]},
+  {"id": "crumbs2", "who": "Y", "text": "Wow. That's so deep.", "cap": ["Wow.", "That's so *deep."]},
+  {"id": "quiet", "who": "N", "text": "Your roommates gather in the doorway.", "cap": ["Your *roommates", "gather in", "the doorway."]},
+  {"id": "watch", "who": "G", "text": "He's been at it for an hour.", "cap": ["He's been", "at it for", "an *hour."]},
+  {"id": "notnow", "who": "Y", "text": "Not now, Greg. Boundaries.", "cap": ["Not now,", "Greg.", "*Boundaries."]},
+  {"id": "serious", "who": "N", "text": "You ask the hard question.", "cap": ["You ask", "the *hard question."]},
+  {"id": "care", "who": "Y", "text": "Do you even fucking care?", "cap": ["Do you even", "*f**king care?"]},
+  {"id": "flat", "who": "M", "text": "The lever is still up.", "cap": ["The *lever", "is still up."]},
+  {"id": "needed", "who": "Y", "text": "That's all I needed to hear.", "cap": ["That's all", "I *needed", "to hear."]},
+  {"id": "slam", "who": "N", "text": "You slam the lever down.", "cap": ["You *slam", "the lever down."]},
+  {"id": "ding", "who": "N", "text": "The toaster dings.", "cap": ["The toaster", "*DINGS."]},
+  {"id": "pop", "who": "N", "text": "Two slices of toast shoot up.", "cap": ["Two slices", "of *toast", "shoot up."]},
+  {"id": "time", "who": "M", "text": "Our time is up.", "cap": ["Our *time", "is up."]},
+  {"id": "bill", "who": "M", "text": "That will be two hundred dollars.", "cap": ["That will be", "*two hundred", "dollars."]},
+  {"id": "next", "who": "Y", "text": "Same time next week?", "cap": ["Same *time", "next week?"]},
+  {"id": "pay", "who": "N", "text": "You pay him with your toast.", "cap": ["You pay him", "with your *TOAST."]}
+ ]
+}

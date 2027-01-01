@@ -45,6 +45,108 @@
    "score": 10,
    "passed": true,
    "open": []
+  },
+  {
+   "role": "viewer",
+   "reviewer": "Quinn",
+   "key": "3fdf35228f975b9277aebd6d4562b6bf4e19858577f5bd5576ab866639587198",
+   "round": 6,
+   "questions": [
+    {
+     "from": 0,
+     "to": 3.0,
+     "question": "what is You so geeked about?"
+    },
+    {
+     "from": 3.0,
+     "to": 6.5,
+     "question": "what is wrong with the parking meter?"
+    },
+    {
+     "from": 6.5,
+     "to": 11.0,
+     "question": "what does the meter say happened to it?"
+    },
+    {
+     "from": 11.0,
+     "to": 15.5,
+     "question": "is the meter dying and can You help it?"
+    },
+    {
+     "from": 15.5,
+     "to": 21.5,
+     "question": "will the quarter and ransom money save the meter?"
+    },
+    {
+     "from": 21.5,
+     "to": 25.5,
+     "question": "what does the meter demand and who is Greg?"
+    },
+    {
+     "from": 25.5,
+     "to": 30.0,
+     "question": "will Greg help or will the line of cars wait?"
+    },
+    {
+     "from": 30.0,
+     "to": 37.0,
+     "question": "is the meter a machine or a hostage?"
+    },
+    {
+     "from": 37.0,
+     "to": 44.5,
+     "question": "will more quarters work and who is the woman watching?"
+    },
+    {
+     "from": 44.5,
+     "to": 50.0,
+     "question": "can You save the meter before the street gets angry?"
+    },
+    {
+     "from": 50.0,
+     "to": 54.5,
+     "question": "what did the meter call the tow truck for?"
+    },
+    {
+     "from": 54.5,
+     "to": 59.2,
+     "question": "does the last quarter finally work?"
+    }
+   ],
+   "weakest": [
+    "13.5-15.5: You holds his own wrist, so the pulse check reads a little unclear",
+    "28.0-29.5: the car behind you is mostly hidden behind the characters",
+    "35.5-37.0: the second quarter drop is a small hand gesture that is easy to miss"
+   ],
+   "turn": 1,
+   "score": 9.8,
+   "passed": true,
+   "open": [
+    {
+     "id": "viewer1-1",
+     "level": "nit",
+     "time": "28.0-29.5",
+     "problem": "The caption says a line of cars builds behind you, but only one blue car shows and it is mostly hidden behind You and Greg, so the line of cars is hard to see.",
+     "fix": "Pull the camera back or place the cars in a clear row behind the characters so more than one car shows."
+    },
+    {
+     "id": "viewer1-2",
+     "level": "nit",
+     "time": "13.5-15.5",
+     "problem": "You check the meter for a pulse, but your fingers go to your own wrist, so it looks like you check your own pulse.",
+     "fix": "Put your fingers on the meter's side or pole so it reads as checking the meter."
+    }
+   ]
+  },
+  {
+   "role": "picture",
+   "reviewer": "Dana",
+   "key": "3fdf35228f975b9277aebd6d4562b6bf4e19858577f5bd5576ab866639587198",
+   "round": 6,
+   "turn": 1,
+   "score": 10,
+   "passed": true,
+   "open": []
   }
  ]
 }

@@ -1,0 +1,41 @@
+{
+ "title": "The vending machine is a fortune teller",
+ "plant": "coin",
+ "twist": "drop",
+ "cast": {
+  "M": {"voice": "bm_george", "speed": 1.0, "fx": "speaker"},
+  "G": {"voice": "am_puck", "speed": 1.0, "person": "greg"}
+ },
+ "lines": [
+  {"id": "hook", "who": "N", "text": "You're so fucking geeked, you think the vending machine is a fortune teller.", "cap": ["You're so", "*f**king geeked,", "you think the", "*vending machine", "is a", "*FORTUNE TELLER."]},
+  {"id": "coin", "who": "N", "text": "You feed it one shiny coin.", "cap": ["You feed it", "*one shiny coin."]},
+  {"id": "ask", "who": "Y", "text": "Tell me my future.", "cap": ["Tell me", "*my future."]},
+  {"id": "see", "who": "M", "text": "I see a long journey.", "cap": ["I see a", "*long journey."]},
+  {"id": "lean", "who": "N", "text": "You lean in a little closer.", "cap": ["You lean in", "a little *closer."]},
+  {"id": "hunger", "who": "M", "text": "A great hunger follows you.", "cap": ["A *great hunger", "follows you."]},
+  {"id": "nod", "who": "N", "text": "You nod slowly. That tracks.", "cap": ["You nod slowly.", "*That tracks."]},
+  {"id": "greg", "who": "G", "text": "You talking to the machine again?", "cap": ["You *talking", "to the machine", "again?"]},
+  {"id": "busy", "who": "Y", "text": "He's very busy right now, Greg.", "cap": ["He's very busy", "*right now, Greg."]},
+  {"id": "wave", "who": "N", "text": "You wave Greg away.", "cap": ["You *wave", "Greg away."]},
+  {"id": "future", "who": "M", "text": "Your future holds a bag of chips.", "cap": ["Your *future holds", "a bag", "of *CHIPS."]},
+  {"id": "stare", "who": "N", "text": "Greg stares at you from the counter.", "cap": ["Greg *stares at you", "from the counter."]},
+  {"id": "mate", "who": "G", "text": "It's a vending machine, mate.", "cap": ["It's a *vending", "machine, mate."]},
+  {"id": "modest", "who": "Y", "text": "He's just being modest, Greg.", "cap": ["He's just being", "*modest, Greg."]},
+  {"id": "glass", "who": "N", "text": "You put both hands flat on the glass.", "cap": ["You put both hands", "flat on the *glass."]},
+  {"id": "love", "who": "Y", "text": "Will I find love?", "cap": ["Will I find", "*love?"]},
+  {"id": "heart", "who": "M", "text": "Your heart is very hungry tonight.", "cap": ["Your heart is", "very *hungry tonight."]},
+  {"id": "happy", "who": "Y", "text": "Will I ever be happy?", "cap": ["Will I ever", "be *happy?"]},
+  {"id": "hum", "who": "N", "text": "The machine hums and whirs.", "cap": ["The machine *hums", "and whirs."]},
+  {"id": "a1", "who": "M", "text": "A1. Chips.", "cap": ["*A1. Chips."]},
+  {"id": "drop", "who": "N", "text": "A bag of chips drops into the flap.", "cap": ["A bag of chips", "*drops into the flap."]},
+  {"id": "destiny", "who": "Y", "text": "My destiny!", "cap": ["*My destiny!"]},
+  {"id": "chosen", "who": "N", "text": "You have never felt so chosen in your life.", "cap": ["You have never", "felt so *chosen", "in your life."]},
+  {"id": "pay", "who": "G", "text": "That's two fifty, mate.", "cap": ["That's *two", "fifty, mate."]},
+  {"id": "lunch", "who": "N", "text": "You pay with your whole lunch money.", "cap": ["You pay with your", "whole *lunch money."]},
+  {"id": "truth", "who": "Y", "text": "It was never about the chips.", "cap": ["It was *never", "about the chips."]},
+  {"id": "take", "who": "N", "text": "You lift the warm bag out.", "cap": ["You lift the", "*warm bag out."]},
+  {"id": "taste", "who": "Y", "text": "The prophecy tastes like salt and vinegar.", "cap": ["The *prophecy", "tastes like", "salt and vinegar."]},
+  {"id": "slot", "who": "N", "text": "You look back at the coin slot.", "cap": ["You look back at", "the *coin slot."]},
+  {"id": "last", "who": "N", "text": "You slide in another coin.", "cap": ["You slide in", "another *coin."]}
+ ]
+}

@@ -1,0 +1,13 @@
+{"reviewer": "Owen", "made_this_video": false,
+ "codes": {"viewer_1": "GCTHH", "viewer_2": "RWZCX", "viewer_3": "CWFYU", "viewer_4": "ZZVNA", "viewer_5": "NUPJA", "viewer_6": "ZEUHT", "viewer_7": "LWUNF"},
+ "questions": [
+  {"from": 0, "to": 5.5, "question": "Is the parrot really your lawyer?"},
+  {"from": 5.5, "to": 15.5, "question": "Will the whispered alibi and the cracker make the parrot your lawyer?"},
+  {"from": 15.5, "to": 28.0, "question": "Can the parrot win your trial on Monday?"},
+  {"from": 28.0, "to": 40.0, "question": "Will the shop man stop you, and will the parrot sue him as you ask?"},
+  {"from": 40.0, "to": 52.0, "question": "Why does the parrot suddenly turn your words against you?"},
+  {"from": 52.0, "to": 57.7, "question": "The parrot is a cop — what happens to you now?"}
+ ],
+ "weakest": ["17.5-20.0: you talk about prison in one plain close-up; clear but static", "3.5-6.0: whisper at the bars, your head fills the frame; clear but plain", "45.5-47.0: parrot clears its throat in one hold; clear but plain"],
+ "notes": [{"level": "nit", "time": "14.5-15.5", "problem": "The cracker sits high on Polly's face near the hat, so for a moment it looks stuck to the head before the beak.", "fix": "Hold the cracker right at the beak tip."}],
+ "previous": []}

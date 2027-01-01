@@ -119,6 +119,83 @@
    "score": 10,
    "passed": true,
    "open": []
+  },
+  {
+   "role": "viewer",
+   "reviewer": "Iris",
+   "key": "710d9b106449510fb97f6512025c347b732bb46f1653a28c17c76ce72f380bda",
+   "round": 5,
+   "questions": [
+    {
+     "from": 0,
+     "to": 5.5,
+     "question": "What makes him so geeked about this little robot?"
+    },
+    {
+     "from": 5.5,
+     "to": 14.0,
+     "question": "Who keeps stealing his socks, and how will the detective Roomba find them?"
+    },
+    {
+     "from": 14.0,
+     "to": 23.0,
+     "question": "What will the Roomba find on the floor?"
+    },
+    {
+     "from": 23.0,
+     "to": 36.5,
+     "question": "What will the spinning Roomba and its error messages reveal?"
+    },
+    {
+     "from": 36.5,
+     "to": 46.0,
+     "question": "What evidence did the Roomba find in the bin?"
+    },
+    {
+     "from": 46.0,
+     "to": 54.5,
+     "question": "What is inside the Roomba's full bin?"
+    },
+    {
+     "from": 54.5,
+     "to": 60.8,
+     "question": "What will he do when he learns who took the socks?"
+    }
+   ],
+   "weakest": [
+    "9.5-11.5: the sofa bump is clear but the bump itself is subtle",
+    "31.0-32.5: Nan's question lands, but her pose is static",
+    "46.0-47.0: the wide house shot is clear but the faces are small"
+   ],
+   "turn": 1,
+   "score": 9.8,
+   "passed": true,
+   "open": [
+    {
+     "id": "viewer1-1",
+     "level": "nit",
+     "time": "55.5-57.0",
+     "problem": "You is cut off by the left frame edge for most of the shot while the Roomba rolls away.",
+     "fix": "Aim the camera a little to the right or step back so both You and the Roomba are fully in frame."
+    },
+    {
+     "id": "viewer1-2",
+     "level": "nit",
+     "time": "12.0-13.0",
+     "problem": "Greg says the Roomba is eating the rug again, but no rug is visible in the shot.",
+     "fix": "Show a corner of rug under or near the Roomba."
+    }
+   ]
+  },
+  {
+   "role": "picture",
+   "reviewer": "Tessa",
+   "key": "710d9b106449510fb97f6512025c347b732bb46f1653a28c17c76ce72f380bda",
+   "round": 5,
+   "turn": 1,
+   "score": 10,
+   "passed": true,
+   "open": []
   }
  ]
 }
