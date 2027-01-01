@@ -17,6 +17,24 @@
      "fix": "You take back your headshot and slide it into the next printer."
     }
    ]
+  },
+  {
+   "role": "script",
+   "reviewer": "Miles",
+   "key": "86f5d16125b65a398a8ba22a19c377320bedb0445548d2db7946d9145518d28f",
+   "hook_seconds": 2.5,
+   "turn": 2,
+   "score": 9.9,
+   "passed": true,
+   "open": [
+    {
+     "id": "script1-1",
+     "level": "nit",
+     "time": "last",
+     "problem": "the last line is a calm action and not the strongest line; the twist lands harder",
+     "fix": "You take back your headshot and slide it into the next printer."
+    }
+   ]
   }
  ]
 }

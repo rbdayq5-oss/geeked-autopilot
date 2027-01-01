@@ -17,6 +17,16 @@
      "fix": "You do one last rep with the pickle jar."
     }
    ]
+  },
+  {
+   "role": "script",
+   "reviewer": "Nils",
+   "key": "4c5c102a1e77d7ab3185b8e9b30c92cd2486d1752d249418fa6552eb4e3acba2",
+   "hook_seconds": 2.1,
+   "turn": 2,
+   "score": 10,
+   "passed": true,
+   "open": []
   }
  ]
 }
