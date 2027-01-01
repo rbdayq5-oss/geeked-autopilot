@@ -1,0 +1,10 @@
+{"reviewer": "Quill", "made_this_video": false,
+ "codes": {"stills_1": "ENBNE", "stills_2": "XWAKP", "stills_3": "XMNDD", "stills_4": "JJHED", "stills_5": "MMVPB"},
+ "notes": [
+  {"level": "must", "time": "1.3", "problem": "The caption 'Roomba' sits on top of the Roomba's DETECTIVE sign; only the black corners peek out around the words.", "fix": "Show the DETECTIVE sign fully above the caption (raise the Roomba or aim the camera higher)."},
+  {"level": "must", "time": "3.5", "problem": "The caption 'You kneel beside' covers most of the DETECTIVE sign; only 'DE' and 'VE' show beside the words.", "fix": "Keep the whole DETECTIVE sign visible above the caption in this close shot."},
+  {"level": "must", "time": "32.7", "problem": "'It stops. The red light blinks.' shows the Roomba's front with no red light anywhere in the picture.", "fix": "Show a clear red light on the Roomba (for example on its top or front), blinking or glowing red."},
+  {"level": "must", "time": "45.6", "problem": "In the wide shot Greg's head and body are sliced off by the right frame edge, and his name tag is cut to 'GR'.", "fix": "Pull the camera back or recentre so Greg, you and the Roomba all fit inside the frame."},
+  {"level": "must", "time": "58.4", "problem": "The pink sock touches your nose and mouth and is not in your hand, so it looks stuck to your face; also the caption 'last sock.' covers most of the DETECTIVE sign.", "fix": "Hold the sock out in your open hand toward the Roomba, clear of your face, and keep the DETECTIVE sign visible above the caption."}
+ ],
+ "previous": []}
