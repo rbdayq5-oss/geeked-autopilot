@@ -1,0 +1,13 @@
+{
+ "round": 2,
+ "kind": "stills",
+ "salt": "db3a3098bc4a1f66",
+ "sheets": {
+  "stills_1": "956fbb0da5ac3b68fe38a0b0665b13d210d01313d9ee29d6bd42879cc962c26b",
+  "stills_2": "d70fe6427c84eb494b4612d143c742d795e52e92550801d6f823f7b67f682383",
+  "stills_3": "11f16e385ba9ddc88d53ddc23c8980d72815361ef4cb0622bece4840fc8f5d79",
+  "stills_4": "26945eb5f4595a8827484216448804e9011f446364bdda78e5ef54b467fb87ce",
+  "stills_5": "b21dfc9ef670997e645f3c2cba14dada5988227fc7b62e05748d0ab64e1b767b"
+ },
+ "pict": "f3f8da8de31954946d6a38e0af3acb4bf2cae17995c9e1c965a61a2843901838"
+}
