@@ -1,0 +1,43 @@
+{
+ "reviewer": "Nadia",
+ "made_this_video": false,
+ "hook_seconds": 2.5,
+ "chain": [
+  {"line": "hook", "waiting_for": "how the cash machine answers a confession"},
+  {"line": "kneel", "waiting_for": "what you say to the machine first"},
+  {"line": "bless", "waiting_for": "how the machine replies to your confession"},
+  {"line": "pin", "waiting_for": "what you think the PIN is for"},
+  {"line": "secret", "waiting_for": "whether the machine accepts your sin"},
+  {"line": "thanks", "waiting_for": "what the priest asks for next"},
+  {"line": "debt", "waiting_for": "what debt it means"},
+  {"line": "credit", "waiting_for": "what penance it will give"},
+  {"line": "penance", "waiting_for": "what you owe for the penance"},
+  {"line": "donation", "waiting_for": "how much the machine charges"},
+  {"line": "fee", "waiting_for": "who sees you paying the fee"},
+  {"line": "greg", "waiting_for": "what Greg makes of this"},
+  {"line": "line", "waiting_for": "how you answer Greg's complaint"},
+  {"line": "busy", "waiting_for": "what Greg says back"},
+  {"line": "atm", "waiting_for": "how you defend the machine"},
+  {"line": "listener", "waiting_for": "whether Greg pushes back"},
+  {"line": "granny", "waiting_for": "how the line behind you grows"},
+  {"line": "serious", "waiting_for": "what you ask the priest now"},
+  {"line": "worth", "waiting_for": "how the machine judges you"},
+  {"line": "pause", "waiting_for": "what the machine decides"},
+  {"line": "priest", "waiting_for": "whether you really repent"},
+  {"line": "repent", "waiting_for": "if that is enough to be forgiven"},
+  {"line": "peace", "waiting_for": "whether it is really over"},
+  {"line": "twist", "waiting_for": "what kind of penance costs twenty dollars"},
+  {"line": "cash", "waiting_for": "what you do with the money"},
+  {"line": "miracle", "waiting_for": "what the others think of the money"},
+  {"line": "granny2", "waiting_for": "how you top granny's forty"},
+  {"line": "more", "waiting_for": "whether the machine pays you fifty"},
+  {"line": "denied", "waiting_for": "what the machine gives you instead"},
+  {"line": "receipt", "waiting_for": "what the receipt says"},
+  {"line": "last", "waiting_for": "what you do with the receipt"}
+ ],
+ "notes": [
+  {"level": "nit", "time": "thanks", "problem": "this line only repeats the joke and could be cut with nothing lost", "fix": "Already feels lighter."},
+  {"level": "nit", "time": "last", "problem": "the last line is gentle; it brings the receipt back but is not the punchiest line in the script", "fix": "You frame the receipt as proof of the miracle."}
+ ],
+ "previous": []
+}

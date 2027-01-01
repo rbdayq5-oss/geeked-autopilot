@@ -1,0 +1,54 @@
+{
+ "rounds": [
+  {
+   "role": "script",
+   "reviewer": "Nadia",
+   "key": "308b871d03f86ab8abf7adff3bb28cd0ccc3cfebe05e893bcefdbac3cae4014e",
+   "hook_seconds": 2.5,
+   "turn": 1,
+   "score": 9.8,
+   "passed": true,
+   "open": [
+    {
+     "id": "script1-1",
+     "level": "nit",
+     "time": "thanks",
+     "problem": "this line only repeats the joke and could be cut with nothing lost",
+     "fix": "Already feels lighter."
+    },
+    {
+     "id": "script1-2",
+     "level": "nit",
+     "time": "last",
+     "problem": "the last line is gentle; it brings the receipt back but is not the punchiest line in the script",
+     "fix": "You frame the receipt as proof of the miracle."
+    }
+   ]
+  },
+  {
+   "role": "stills",
+   "reviewer": "Mara",
+   "key": "308b871d03f86ab8abf7adff3bb28cd0ccc3cfebe05e893bcefdbac3cae4014e",
+   "round": 2,
+   "turn": 1,
+   "score": 8.7,
+   "passed": false,
+   "open": [
+    {
+     "id": "stills1-1",
+     "level": "must",
+     "time": "15.7-17.6",
+     "problem": "In the shot for 'the credit card.' no credit card is in the picture; the hand is raised empty next to the face.",
+     "fix": "Show the credit card held up in the raised hand in the 'the credit card.' shot, clearly visible beside the face."
+    },
+    {
+     "id": "stills1-2",
+     "level": "should",
+     "time": "54.0-55.3",
+     "problem": "'He gave me forty!' shows Granny close up, but the green bill is almost all out of frame at the right edge, so she does not look like she is holding money.",
+     "fix": "Show Granny holding the green bill up clearly inside the frame beside her face."
+    }
+   ]
+  }
+ ]
+}
