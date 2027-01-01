@@ -243,9 +243,9 @@ jobs:
           find drop -type f | head -20
           ls -la "out/$EP.silent.mp4.parts" | head -40
           node render.mjs video "out/$EP.silent.mp4" "$S"
-          git fetch -q origin "stills-$EP"
-          git show "FETCH_HEAD:episodes/$EP/audio/mix.wav" > out/mix.wav
-          [ -s out/mix.wav ] || { echo '::error::no sound on the stills branch'; exit 1; }
+          ( git fetch -q origin "stills-$EP" && git show "FETCH_HEAD:episodes/$EP/audio/mix.wav" > out/mix.wav ) 2>/dev/null || true
+          [ -s out/mix.wav ] || cp "episodes/$EP/audio/mix.wav" out/mix.wav 2>/dev/null || true
+          [ -s out/mix.wav ] || { echo '::error::no sound for this episode'; exit 1; }
           ffmpeg -y -v error -i "out/$EP.silent.mp4" -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -movflags +faststart -shortest "out/$EP.mp4"
           mkdir -p ../give && cp "out/$EP.mp4" "out/$EP.silent.shots.json" ../give/
           cd ../give && git init -q -b "$B" && git add . && git -c user.name=render -c user.email=render@users.noreply.github.com commit -qm "Film for $EP"
@@ -272,10 +272,11 @@ jobs:
           git show "FETCH_HEAD:$EP.silent.shots.json" > "out/$EP.silent.shots.json"
           [ -s "out/$EP.old.mp4" ] || { echo '::error::the old film is empty'; exit 1; }
           node render.mjs patch "out/$EP.old.mp4" "out/$EP.silent.mp4" "$SH" "$S"
-          git fetch -q origin "stills-$EP"
-          git show "FETCH_HEAD:episodes/$EP/audio/mix.wav" > out/mix.wav
-          [ -s out/mix.wav ] || { echo '::error::no sound on the stills branch'; exit 1; }
+          ( git fetch -q origin "stills-$EP" && git show "FETCH_HEAD:episodes/$EP/audio/mix.wav" > out/mix.wav ) 2>/dev/null || true
+          [ -s out/mix.wav ] || cp "episodes/$EP/audio/mix.wav" out/mix.wav 2>/dev/null || true
+          [ -s out/mix.wav ] || { echo '::error::no sound for this episode'; exit 1; }
           ffmpeg -y -v error -i "out/$EP.silent.mp4" -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -movflags +faststart -shortest "out/$EP.mp4"
           mkdir -p ../give && cp "out/$EP.mp4" "out/$EP.silent.shots.json" ../give/
+          [ -f "out/$EP.silent.patch.json" ] && cp "out/$EP.silent.patch.json" ../give/ || true
           cd ../give && git init -q -b "$B" && git add . && git -c user.name=render -c user.email=render@users.noreply.github.com commit -qm "Patched film for $EP"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "$B"
