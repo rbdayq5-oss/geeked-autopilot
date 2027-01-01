@@ -20,7 +20,7 @@ export function roomba() {
   return {
     g, f,
     set(p = {}) {
-      const q = { lid: .6, gx: 0, gy: 0, open: 0, smile: 0, blush: 0, wink: 0, ...p };
+      const q = { lid: .8, gx: 0, gy: 0, open: 0, smile: 0, blush: 0, wink: 0, ...p };
       f.set(q); return q;
     }
   };
