@@ -1,0 +1,1 @@
+{"line": "Polly, I trusted you!", "who": "Y", "text": " Polly, I trusted you.", "acc": 1.0, "sim": 0.7764443755149841, "dur": 1.936, "wps": 2.066115702479339, "words": [{"w": "Polly,", "s": 0.0, "e": 0.44}, {"w": "I", "s": 0.76, "e": 0.82}, {"w": "trusted", "s": 0.82, "e": 1.26}, {"w": "you.", "s": 1.26, "e": 1.74}]}

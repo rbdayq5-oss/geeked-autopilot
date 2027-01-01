@@ -1,0 +1,1 @@
+{"line": "That's attorney-client privilege!", "who": "Y", "text": " That's attorney-client privilege.", "acc": 1.0, "sim": 0.864608645439148, "dur": 1.4666666666666666, "wps": 2.7272727272727275, "words": [{"w": "That's", "s": 0.0, "e": 0.24}, {"w": "attorney", "s": 0.24, "e": 0.52}, {"w": "-client", "s": 0.52, "e": 0.82}, {"w": "privilege.", "s": 0.82, "e": 1.18}]}

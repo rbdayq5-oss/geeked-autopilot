@@ -1,0 +1,1 @@
+{"line": "Polly wants a cracker.", "who": "M", "text": " Polly wants a cracker.", "acc": 1.0, "sim": 1.0, "dur": 1.3653333333333333, "wps": 2.9296875, "words": [{"w": "Polly", "s": 0.0, "e": 0.32}, {"w": "wants", "s": 0.32, "e": 0.56}, {"w": "a", "s": 0.56, "e": 0.74}, {"w": "cracker.", "s": 0.74, "e": 1.18}]}

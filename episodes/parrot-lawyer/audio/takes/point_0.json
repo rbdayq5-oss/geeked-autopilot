@@ -1,0 +1,1 @@
+{"line": "You point at the parrot.", "who": "N", "text": " You point at the parrot.", "acc": 1.0, "sim": 0.7760331630706787, "dur": 1.6213333333333333, "wps": 3.0838815789473686, "words": [{"w": "You", "s": 0.0, "e": 0.16}, {"w": "point", "s": 0.16, "e": 0.52}, {"w": "at", "s": 0.52, "e": 0.92}, {"w": "the", "s": 0.92, "e": 1.14}, {"w": "parrot.", "s": 1.14, "e": 1.46}]}
