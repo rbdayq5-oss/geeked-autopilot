@@ -34,7 +34,7 @@ else if (mode === 'patch') {
   if (cur < F) { fg.push(`[0:v]trim=start_frame=${cur}:end_frame=${F},setpts=PTS-STARTPTS[v${seg}]`); parts.push(`[v${seg}]`); seg++; }
   fg.push(`${parts.join('')}concat=n=${seg}:v=1:a=0,format=yuv420p[out]`);
   await closed(ff([...inputs, '-filter_complex', fg.join(';'), '-map', '[out]', '-r', String(FPS), '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', b]));
-  fs.rmSync(dir, { recursive: true, force: true }); console.log('patched', F, 'frames in', ((Date.now() - T) / 1000).toFixed(0), 's'); await br.close(); srv.close(); process.exit(0);
+  fs.writeFileSync(b.replace(/\.mp4$/, '') + '.patch.json', JSON.stringify({ shots: sel.map(s => s[2]), redraw_pieces: K, total_pieces: N, frames_per_piece: P, total_frames: F, samples: S })); fs.rmSync(dir, { recursive: true, force: true }); console.log('patched', F, 'frames in', ((Date.now() - T) / 1000).toFixed(0), 's'); await br.close(); srv.close(); process.exit(0);
 }
 else if (mode === 'stills') { fs.mkdirSync(b, { recursive: true }); const p = await open(n || 16); const shots = await p.evaluate(() => SHOTS); if (a === 'shots') fs.writeFileSync(path.join(b, 'shots.json'), JSON.stringify(shots)); const ts = a === 'shots' ? shots.map(s => s[0] + (s[1] - s[0]) * .6) : a.split(',').map(Number), T = Date.now(); let i = 0;
   for (const t of ts) { fs.writeFileSync(path.join(b, `${String(i++).padStart(3, '0')}_${t.toFixed(2)}.jpg`), Buffer.from(await p.evaluate(t => grab(t), t), 'base64')); } console.log(ts.length, 'stills', ((Date.now() - T) / ts.length).toFixed(0), 'ms each', `(${GL})`); }
