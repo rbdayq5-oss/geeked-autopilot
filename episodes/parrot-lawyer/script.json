@@ -1,0 +1,325 @@
+{
+ "title": "The parrot is your lawyer",
+ "plant": "cracker",
+ "twist": "rights",
+ "cast": {
+  "M": {
+   "voice": "af_heart",
+   "speed": 1.0,
+   "fx": "speaker"
+  },
+  "G": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "person": "greg"
+  },
+  "O": {
+   "voice": "bf_alice",
+   "speed": 1.0,
+   "person": "granny",
+   "fx": "old"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "N",
+   "text": "You're so fucking geeked, you think the parrot is your lawyer.",
+   "cap": [
+    "You're so",
+    "*f**king geeked,",
+    "you think the",
+    "*parrot",
+    "is your *LAWYER."
+   ]
+  },
+  {
+   "id": "whisper",
+   "who": "N",
+   "text": "You whisper your alibi through the cage bars.",
+   "cap": [
+    "You whisper",
+    "your *alibi",
+    "through the",
+    "cage bars."
+   ]
+  },
+  {
+   "id": "alibi",
+   "who": "Y",
+   "text": "I was at home all night.",
+   "cap": [
+    "I was at",
+    "*home",
+    "all night."
+   ]
+  },
+  {
+   "id": "repeat",
+   "who": "M",
+   "text": "I was at home all night!",
+   "cap": [
+    "I was at",
+    "*home",
+    "all night!"
+   ]
+  },
+  {
+   "id": "privilege",
+   "who": "Y",
+   "text": "That's attorney-client privilege!",
+   "cap": [
+    "That's",
+    "*attorney-client",
+    "privilege!"
+   ]
+  },
+  {
+   "id": "cracker",
+   "who": "N",
+   "text": "You slide a cracker through the bars.",
+   "cap": [
+    "You slide",
+    "a *cracker",
+    "through the bars."
+   ]
+  },
+  {
+   "id": "retainer",
+   "who": "Y",
+   "text": "You're on retainer now.",
+   "cap": [
+    "You're on",
+    "*retainer now."
+   ]
+  },
+  {
+   "id": "polly",
+   "who": "M",
+   "text": "Polly wants a cracker.",
+   "cap": [
+    "Polly wants",
+    "a *cracker."
+   ]
+  },
+  {
+   "id": "monday",
+   "who": "N",
+   "text": "Your trial starts on Monday.",
+   "cap": [
+    "Your *trial",
+    "starts on Monday."
+   ]
+  },
+  {
+   "id": "life",
+   "who": "Y",
+   "text": "I'm facing life in prison, Polly.",
+   "cap": [
+    "I'm facing",
+    "*life in prison,",
+    "Polly."
+   ]
+  },
+  {
+   "id": "evidence",
+   "who": "N",
+   "text": "You show Polly the evidence.",
+   "cap": [
+    "You show Polly",
+    "the *evidence."
+   ]
+  },
+  {
+   "id": "shop",
+   "who": "N",
+   "text": "The pet shop man clears his throat.",
+   "cap": [
+    "The pet shop man",
+    "*clears his throat."
+   ]
+  },
+  {
+   "id": "price",
+   "who": "G",
+   "text": "That's four hundred dollars.",
+   "cap": [
+    "That's *four",
+    "hundred dollars."
+   ]
+  },
+  {
+   "id": "lawyer",
+   "who": "Y",
+   "text": "Talk to my lawyer.",
+   "cap": [
+    "Talk to",
+    "*my lawyer."
+   ]
+  },
+  {
+   "id": "point",
+   "who": "N",
+   "text": "You point at the parrot.",
+   "cap": [
+    "You point",
+    "at the *parrot."
+   ]
+  },
+  {
+   "id": "birds",
+   "who": "G",
+   "text": "I just sell the birds.",
+   "cap": [
+    "I just sell",
+    "the *birds."
+   ]
+  },
+  {
+   "id": "close",
+   "who": "G",
+   "text": "The shop closes in five minutes.",
+   "cap": [
+    "The shop closes",
+    "in *five minutes."
+   ]
+  },
+  {
+   "id": "obj",
+   "who": "Y",
+   "text": "Objection, your honour!",
+   "cap": [
+    "*Objection,",
+    "your honour!"
+   ]
+  },
+  {
+   "id": "obj2",
+   "who": "M",
+   "text": "Objection, your honour!",
+   "cap": [
+    "*Objection,",
+    "your honour!"
+   ]
+  },
+  {
+   "id": "crowd",
+   "who": "N",
+   "text": "Three shoppers stop to watch.",
+   "cap": [
+    "Three shoppers",
+    "*stop to watch."
+   ]
+  },
+  {
+   "id": "words",
+   "who": "O",
+   "text": "He's got a way with words.",
+   "cap": [
+    "He's got",
+    "a way",
+    "*with words."
+   ]
+  },
+  {
+   "id": "sue",
+   "who": "N",
+   "text": "You tell the parrot to sue him.",
+   "cap": [
+    "You tell the parrot",
+    "to *sue him."
+   ]
+  },
+  {
+   "id": "sue2",
+   "who": "M",
+   "text": "Sue him! Sue him!",
+   "cap": [
+    "*Sue him!",
+    "Sue him!"
+   ]
+  },
+  {
+   "id": "quiet",
+   "who": "N",
+   "text": "The whole shop goes quiet.",
+   "cap": [
+    "The whole shop",
+    "*goes quiet."
+   ]
+  },
+  {
+   "id": "loyal",
+   "who": "Y",
+   "text": "Do you even know what loyalty is?",
+   "cap": [
+    "Do you even know",
+    "what *loyalty is?"
+   ]
+  },
+  {
+   "id": "cracker2",
+   "who": "M",
+   "text": "Cracker.",
+   "cap": [
+    "*Cracker."
+   ]
+  },
+  {
+   "id": "throat",
+   "who": "N",
+   "text": "The parrot clears its throat.",
+   "cap": [
+    "The parrot",
+    "*clears its throat."
+   ]
+  },
+  {
+   "id": "rights",
+   "who": "M",
+   "text": "Anything you say can be used against you.",
+   "cap": [
+    "Anything you say",
+    "can be *used",
+    "against you."
+   ]
+  },
+  {
+   "id": "trust",
+   "who": "Y",
+   "text": "Polly, I trusted you!",
+   "cap": [
+    "Polly, I",
+    "*trusted you!"
+   ]
+  },
+  {
+   "id": "badge",
+   "who": "N",
+   "text": "The parrot flashes a little badge.",
+   "cap": [
+    "The parrot flashes",
+    "a little *BADGE."
+   ]
+  },
+  {
+   "id": "cop",
+   "who": "Y",
+   "text": "You were a cop this whole time?",
+   "cap": [
+    "You were a *cop",
+    "this whole time?"
+   ]
+  },
+  {
+   "id": "last",
+   "who": "N",
+   "text": "You give the officer one last cracker.",
+   "cap": [
+    "You give the officer",
+    "one last",
+    "*cracker."
+   ]
+  }
+ ]
+}
