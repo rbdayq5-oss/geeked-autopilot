@@ -43,6 +43,7 @@ jobs:
           git config user.name geeked
           git config user.email geeked@users.noreply.github.com
           git add -A
+          git reset -q -- .github
           if git diff --cached --quiet; then echo 'no file changes'; exit 0; fi
           git commit -q -m "sync files ${{ inputs.episode }}"
           for i in 1 2 3 4; do
