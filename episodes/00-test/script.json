@@ -1,0 +1,15 @@
+{
+ "title": "Pipeline test",
+ "plant": "toaster",
+ "twist": "d",
+ "cast": {
+  "M": {"voice": "af_heart", "speed": 0.98, "fx": "speaker"},
+  "G": {"voice": "am_puck", "speed": 1.0}
+ },
+ "lines": [
+  {"id": "a", "who": "N", "text": "You are so geeked right now.", "cap": ["You are so", "*geeked", "right now."]},
+  {"id": "b", "who": "Y", "text": "Turn it up, I love this song.", "cap": ["Turn it up,", "I *love", "this song."]},
+  {"id": "c", "who": "M", "text": "Your toast is ready.", "cap": ["Your toast", "*is ready."]},
+  {"id": "d", "who": "G", "text": "Sir, that is a toaster.", "cap": ["Sir, that is", "a *toaster."]}
+ ]
+}
