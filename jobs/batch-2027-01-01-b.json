@@ -1,0 +1,15 @@
+{
+ "batch": "2027-01-01-b",
+ "batch_start_utc": "2027-01-01T12:15:12Z",
+ "note": "second batch of the day; 8 shards per film; 3 new ideas",
+ "episodes": ["atm-priest", "fridge-coach", "printer-agent"],
+ "hooks": {
+  "atm-priest": "You're so fucking geeked, you think the ATM is your priest.",
+  "fridge-coach": "You're so fucking geeked, you think the fridge is your gym coach.",
+  "printer-agent": "You're so fucking geeked, you think the printer is your agent."
+ },
+ "scripts_done_utc": "2027-01-01T12:23:44Z",
+ "script_vet_pass_utc": {"atm-priest": "2027-01-01T12:26:00Z", "fridge-coach": "2027-01-01T12:26:00Z", "printer-agent": "2027-01-01T12:26:00Z"},
+ "shots_done_utc": "2027-01-01T12:41:00Z",
+ "sound_dispatched_utc": "2027-01-01T12:41:30Z"
+}
