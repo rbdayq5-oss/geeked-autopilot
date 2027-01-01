@@ -9,6 +9,16 @@
    "score": 10,
    "passed": true,
    "open": []
+  },
+  {
+   "role": "stills",
+   "reviewer": "stills-vet-toaster",
+   "key": "cb30eacbb7469c77b06db9d15c387f19ccd79001030e023746222da2b6275c29",
+   "round": 2,
+   "turn": 1,
+   "score": 10,
+   "passed": true,
+   "open": []
   }
  ]
 }
