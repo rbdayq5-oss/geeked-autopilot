@@ -1,0 +1,40 @@
+{
+ "reviewer": "Miles",
+ "made_this_video": false,
+ "hook_seconds": 2.5,
+ "chain": [
+  {"line": "hook", "waiting_for": "how a printer could be someone's agent"},
+  {"line": "deck", "waiting_for": "what the printer will do with the headshot"},
+  {"line": "top", "waiting_for": "what deal the printer offers back"},
+  {"line": "deal", "waiting_for": "how far out there your face will go"},
+  {"line": "far", "waiting_for": "where exactly your face will end up"},
+  {"line": "every", "waiting_for": "what that looks like when it prints"},
+  {"line": "copies", "waiting_for": "whether this is the big break or a mistake"},
+  {"line": "contract", "waiting_for": "whether the printer calls the copies a contract"},
+  {"line": "exposure", "waiting_for": "whether you accept copies as fame"},
+  {"line": "everywhere", "waiting_for": "how being on every desk will land"},
+  {"line": "greg", "waiting_for": "what Greg says about the headshot in the bin"},
+  {"line": "why", "waiting_for": "how you explain the recycling"},
+  {"line": "star", "waiting_for": "how Greg reacts to your big deal claim"},
+  {"line": "laughed", "waiting_for": "how you defend eight hundred copies"},
+  {"line": "still", "waiting_for": "whether Greg buys the exposure line"},
+  {"line": "serious", "waiting_for": "what the red warning light means"},
+  {"line": "ink", "waiting_for": "where you will find ink for the printer"},
+  {"line": "anything", "waiting_for": "what you will actually do for your agent"},
+  {"line": "steal", "waiting_for": "whether anyone catches you taking the ink"},
+  {"line": "caught", "waiting_for": "whether granny suspects you"},
+  {"line": "deny", "waiting_for": "whether the lie holds up"},
+  {"line": "promise", "waiting_for": "what the agent says about your big break"},
+  {"line": "pause", "waiting_for": "what verdict the printer is thinking about"},
+  {"line": "twist", "waiting_for": "what the copies were really for"},
+  {"line": "so", "waiting_for": "how the printer explains the copies"},
+  {"line": "just", "waiting_for": "how you take the news"},
+  {"line": "dream", "waiting_for": "what is left of your career now"},
+  {"line": "quote", "waiting_for": "what you do with the headshot now"},
+  {"line": "last", "waiting_for": "what you will do with the headshot next"}
+ ],
+ "notes": [],
+ "previous": [
+  {"id": "script1-1", "status": "open"}
+ ]
+}
