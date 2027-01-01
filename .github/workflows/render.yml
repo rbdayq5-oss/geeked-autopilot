@@ -186,6 +186,10 @@ jobs:
           EP="${{ inputs.episode }}"; B="${{ inputs.branch }}"; S="${{ inputs.samples }}"
           [[ "$EP" =~ ^[a-z0-9-]+$ && "$B" =~ ^render-[a-z0-9-]+$ ]] || exit 1
           export EP
+          mkdir -p "out/$EP.silent.mp4.parts"
+          for f in out/*.mp4; do [ -e "$f" ] && mv "$f" "out/$EP.silent.mp4.parts/"; done
+          [ -e out/id ] && mv out/id "out/$EP.silent.mp4.parts/id" || true
+          ls out out/$EP.silent.mp4.parts | head -40
           node render.mjs video "out/$EP.silent.mp4" "$S"
           mkdir -p ../give && cp "out/$EP.silent.mp4" "out/$EP.silent.shots.json" ../give/
           cd ../give && git init -q -b "$B" && git add . && git -c user.name=render -c user.email=render@users.noreply.github.com commit -qm "Film for $EP"
