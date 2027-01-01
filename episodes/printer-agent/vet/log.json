@@ -1,0 +1,22 @@
+{
+ "rounds": [
+  {
+   "role": "script",
+   "reviewer": "Nora",
+   "key": "93cb9d74d769b5cf9ac892da0dc75c0ab5e561a73eb663f86e897406f28dfea9",
+   "hook_seconds": 2.6,
+   "turn": 1,
+   "score": 9.9,
+   "passed": true,
+   "open": [
+    {
+     "id": "script1-1",
+     "level": "nit",
+     "time": "last",
+     "problem": "the last line is a calm action and not the strongest line; the twist lands harder",
+     "fix": "You take back your headshot and slide it into the next printer."
+    }
+   ]
+  }
+ ]
+}

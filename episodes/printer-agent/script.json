@@ -1,0 +1,299 @@
+{
+ "title": "The printer is your agent",
+ "plant": "headshot",
+ "twist": "twist",
+ "cast": {
+  "M": {
+   "voice": "am_michael",
+   "speed": 1.02,
+   "fx": "speaker"
+  },
+  "G": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "person": "greg"
+  },
+  "O": {
+   "voice": "bf_alice",
+   "speed": 1.0,
+   "person": "granny",
+   "fx": "old"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "N",
+   "text": "You're so fucking geeked, you think the printer is your agent.",
+   "cap": [
+    "You're so f**king",
+    "geeked, you think",
+    "the printer is",
+    "your *agent."
+   ]
+  },
+  {
+   "id": "deck",
+   "who": "N",
+   "text": "You slide your headshot into the tray.",
+   "cap": [
+    "You slide your",
+    "*headshot into the",
+    "tray."
+   ]
+  },
+  {
+   "id": "top",
+   "who": "Y",
+   "text": "Take me to the top, baby.",
+   "cap": [
+    "Take me to",
+    "the *top, baby."
+   ]
+  },
+  {
+   "id": "deal",
+   "who": "M",
+   "text": "I'll get your face out there.",
+   "cap": [
+    "I'll get your",
+    "*face out there."
+   ]
+  },
+  {
+   "id": "far",
+   "who": "Y",
+   "text": "How far out there?",
+   "cap": [
+    "How *far out",
+    "there?"
+   ]
+  },
+  {
+   "id": "every",
+   "who": "M",
+   "text": "Every desk in the building.",
+   "cap": [
+    "*Every desk in",
+    "the building."
+   ]
+  },
+  {
+   "id": "copies",
+   "who": "N",
+   "text": "The printer spits out eight hundred copies.",
+   "cap": [
+    "The printer spits",
+    "out eight *hundred",
+    "copies."
+   ]
+  },
+  {
+   "id": "contract",
+   "who": "Y",
+   "text": "Is this my big contract?",
+   "cap": [
+    "Is this my",
+    "big *contract?"
+   ]
+  },
+  {
+   "id": "exposure",
+   "who": "M",
+   "text": "It's called exposure, kid.",
+   "cap": [
+    "It's called",
+    "*exposure, kid."
+   ]
+  },
+  {
+   "id": "everywhere",
+   "who": "Y",
+   "text": "I'm going to be everywhere.",
+   "cap": [
+    "I'm going to",
+    "be *everywhere."
+   ]
+  },
+  {
+   "id": "greg",
+   "who": "N",
+   "text": "Greg fishes your headshot out of the bin.",
+   "cap": [
+    "Greg fishes your",
+    "headshot out of",
+    "the *bin."
+   ]
+  },
+  {
+   "id": "why",
+   "who": "G",
+   "text": "Why is your face in the recycling?",
+   "cap": [
+    "Why is your",
+    "face in the",
+    "*recycling?"
+   ]
+  },
+  {
+   "id": "star",
+   "who": "Y",
+   "text": "I'm kind of a big deal now, Greg.",
+   "cap": [
+    "I'm kind of",
+    "a *big deal",
+    "now, Greg."
+   ]
+  },
+  {
+   "id": "laughed",
+   "who": "G",
+   "text": "You made eight hundred copies of yourself.",
+   "cap": [
+    "You made eight",
+    "hundred copies of",
+    "*yourself."
+   ]
+  },
+  {
+   "id": "still",
+   "who": "Y",
+   "text": "It's called exposure, Greg.",
+   "cap": [
+    "It's called",
+    "*exposure, Greg."
+   ]
+  },
+  {
+   "id": "serious",
+   "who": "N",
+   "text": "Then the printer blinks a red warning light.",
+   "cap": [
+    "Then the printer",
+    "blinks a *red",
+    "warning light."
+   ]
+  },
+  {
+   "id": "ink",
+   "who": "M",
+   "text": "Toner's low, kid. Bring me ink.",
+   "cap": [
+    "Toner's low, kid.",
+    "Bring me *ink."
+   ]
+  },
+  {
+   "id": "anything",
+   "who": "Y",
+   "text": "Anything for my agent.",
+   "cap": [
+    "Anything for my",
+    "*agent."
+   ]
+  },
+  {
+   "id": "steal",
+   "who": "N",
+   "text": "You empty the supply cupboard into your bag.",
+   "cap": [
+    "You empty the",
+    "supply *cupboard",
+    "into your bag."
+   ]
+  },
+  {
+   "id": "caught",
+   "who": "O",
+   "text": "Has anyone seen the new ink cartridges?",
+   "cap": [
+    "Has anyone seen",
+    "the new *ink",
+    "cartridges?"
+   ]
+  },
+  {
+   "id": "deny",
+   "who": "Y",
+   "text": "Haven't seen them, ma'am.",
+   "cap": [
+    "Haven't seen them,",
+    "ma'am."
+   ]
+  },
+  {
+   "id": "promise",
+   "who": "Y",
+   "text": "I'm ready for my big break.",
+   "cap": [
+    "I'm ready for",
+    "my big *break."
+   ]
+  },
+  {
+   "id": "pause",
+   "who": "N",
+   "text": "The printer whirs. Nobody speaks. It is thinking.",
+   "cap": [
+    "The printer whirs.",
+    "Nobody *speaks. It",
+    "is thinking."
+   ]
+  },
+  {
+   "id": "twist",
+   "who": "M",
+   "text": "There is no big break, kid. I'm a printer.",
+   "cap": [
+    "There is no",
+    "big break, kid.",
+    "I'm a *printer."
+   ]
+  },
+  {
+   "id": "so",
+   "who": "Y",
+   "text": "So the copies were...",
+   "cap": [
+    "So the *copies",
+    "were..."
+   ]
+  },
+  {
+   "id": "just",
+   "who": "M",
+   "text": "Just copies.",
+   "cap": [
+    "Just *copies."
+   ]
+  },
+  {
+   "id": "dream",
+   "who": "Y",
+   "text": "My whole career was a print job.",
+   "cap": [
+    "My whole *career",
+    "was a print",
+    "job."
+   ]
+  },
+  {
+   "id": "quote",
+   "who": "M",
+   "text": "The headshot's good, though.",
+   "cap": [
+    "The headshot's good,",
+    "though."
+   ]
+  },
+  {
+   "id": "last",
+   "who": "N",
+   "text": "You take back your headshot.",
+   "cap": [
+    "You take back",
+    "your *headshot."
+   ]
+  }
+ ]
+}

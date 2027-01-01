@@ -19,6 +19,81 @@
    "score": 10,
    "passed": true,
    "open": []
+  },
+  {
+   "role": "picture",
+   "reviewer": "Mara",
+   "key": "60ae2ee7a2b48d2363455a61963f7d1d4bbc9853cf0b29ce9f89df105545b485",
+   "round": 3,
+   "turn": 1,
+   "score": 10,
+   "passed": true,
+   "open": []
+  },
+  {
+   "role": "viewer",
+   "reviewer": "Wren",
+   "key": "60ae2ee7a2b48d2363455a61963f7d1d4bbc9853cf0b29ce9f89df105545b485",
+   "round": 3,
+   "questions": [
+    {
+     "from": 0.0,
+     "to": 10.5,
+     "question": "why is he telling a kitchen toaster his problems?"
+    },
+    {
+     "from": 10.5,
+     "to": 20.0,
+     "question": "what will the toaster say back to him?"
+    },
+    {
+     "from": 20.0,
+     "to": 26.0,
+     "question": "will pushing the lever cure his burnout?"
+    },
+    {
+     "from": 26.0,
+     "to": 35.0,
+     "question": "what happens after he pushes the lever down?"
+    },
+    {
+     "from": 35.0,
+     "to": 43.0,
+     "question": "what will the roommates say about his toaster therapy?"
+    },
+    {
+     "from": 43.0,
+     "to": 50.0,
+     "question": "what happens when he slams the lever down?"
+    },
+    {
+     "from": 50.0,
+     "to": 53.5,
+     "question": "what is the toaster's answer now?"
+    },
+    {
+     "from": 53.5,
+     "to": 58.58,
+     "question": "how much does the toaster charge him?"
+    }
+   ],
+   "weakest": [
+    "0.0-2.0: the hook close-up is a still, closed-mouth deadpan face for the whole first line",
+    "27.0-28.5: the lever push is clear but the lever is small at the edge of the machine",
+    "43.0-44.0: the flat 'still up' reply is meant to be plain, and it is"
+   ],
+   "turn": 1,
+   "score": 9.9,
+   "passed": true,
+   "open": [
+    {
+     "id": "viewer1-1",
+     "level": "nit",
+     "time": "0.0-2.0",
+     "problem": "the hook close-up holds a closed mouth and a still face for the whole first line; it reads as deadpan, but the line lands slowly",
+     "fix": "give the hook close-up a moving mouth, or one eyebrow or eye beat, before the cut"
+    }
+   ]
   }
  ]
 }

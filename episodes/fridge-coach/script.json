@@ -1,0 +1,282 @@
+{
+ "title": "The fridge is your gym coach",
+ "plant": "pickle jar",
+ "twist": "twist",
+ "cast": {
+  "M": {
+   "voice": "bm_george",
+   "speed": 1.0,
+   "fx": "speaker"
+  },
+  "G": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "person": "greg"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "N",
+   "text": "You're so fucking geeked, you think the fridge is your gym coach.",
+   "cap": [
+    "You're so f**king",
+    "geeked, you think",
+    "the fridge is",
+    "your gym *coach."
+   ]
+  },
+  {
+   "id": "open",
+   "who": "N",
+   "text": "You open the door at six a.m.",
+   "cap": [
+    "You open the",
+    "door at *six",
+    "a.m."
+   ]
+  },
+  {
+   "id": "ready",
+   "who": "Y",
+   "text": "Morning, coach!",
+   "cap": [
+    "Morning, *coach!"
+   ]
+  },
+  {
+   "id": "ten",
+   "who": "M",
+   "text": "Give me ten reps.",
+   "cap": [
+    "Give me *ten",
+    "reps."
+   ]
+  },
+  {
+   "id": "curl",
+   "who": "N",
+   "text": "You curl the pickle jar ten times.",
+   "cap": [
+    "You curl the",
+    "*pickle jar ten",
+    "times."
+   ]
+  },
+  {
+   "id": "burn",
+   "who": "M",
+   "text": "Breathe! Feel the burn!",
+   "cap": [
+    "Breathe! Feel the",
+    "*burn!"
+   ]
+  },
+  {
+   "id": "burns",
+   "who": "Y",
+   "text": "It burns, coach!",
+   "cap": [
+    "It *burns, coach!"
+   ]
+  },
+  {
+   "id": "proud",
+   "who": "M",
+   "text": "That's my boy.",
+   "cap": [
+    "That's my *boy."
+   ]
+  },
+  {
+   "id": "shake",
+   "who": "N",
+   "text": "You chug a protein shake.",
+   "cap": [
+    "You chug a",
+    "*protein shake."
+   ]
+  },
+  {
+   "id": "sip",
+   "who": "Y",
+   "text": "One more sip, coach.",
+   "cap": [
+    "One more *sip,",
+    "coach."
+   ]
+  },
+  {
+   "id": "greg",
+   "who": "N",
+   "text": "Greg walks in for his breakfast.",
+   "cap": [
+    "*Greg walks in",
+    "for his breakfast."
+   ]
+  },
+  {
+   "id": "gym",
+   "who": "G",
+   "text": "Mate, you're in the fridge again.",
+   "cap": [
+    "Mate, you're in",
+    "the *fridge again."
+   ]
+  },
+  {
+   "id": "train",
+   "who": "Y",
+   "text": "I'm in training, Greg.",
+   "cap": [
+    "I'm in *training,",
+    "Greg."
+   ]
+  },
+  {
+   "id": "hour",
+   "who": "G",
+   "text": "It's six in the morning.",
+   "cap": [
+    "It's six in",
+    "the *morning."
+   ]
+  },
+  {
+   "id": "push",
+   "who": "Y",
+   "text": "He pushes me harder than anyone.",
+   "cap": [
+    "He *pushes me",
+    "harder than anyone."
+   ]
+  },
+  {
+   "id": "rival",
+   "who": "N",
+   "text": "The coach points at Greg.",
+   "cap": [
+    "The coach *points",
+    "at Greg."
+   ]
+  },
+  {
+   "id": "form",
+   "who": "M",
+   "text": "Look at that form. Beautiful.",
+   "cap": [
+    "Look at that",
+    "*form. Beautiful."
+   ]
+  },
+  {
+   "id": "jealous",
+   "who": "Y",
+   "text": "Coach! What about me?!",
+   "cap": [
+    "Coach! What about",
+    "*me?!"
+   ]
+  },
+  {
+   "id": "serious",
+   "who": "M",
+   "text": "You want the championship?",
+   "cap": [
+    "You want the",
+    "*championship?"
+   ]
+  },
+  {
+   "id": "yes",
+   "who": "Y",
+   "text": "More than anything, coach.",
+   "cap": [
+    "More than *anything,",
+    "coach."
+   ]
+  },
+  {
+   "id": "lean",
+   "who": "N",
+   "text": "You grip the pickle jar tighter.",
+   "cap": [
+    "You grip the",
+    "pickle jar *tighter."
+   ]
+  },
+  {
+   "id": "one",
+   "who": "M",
+   "text": "Then give me one more rep.",
+   "cap": [
+    "Then give me",
+    "*one more rep."
+   ]
+  },
+  {
+   "id": "cant",
+   "who": "Y",
+   "text": "I can't, coach! I'm full!",
+   "cap": [
+    "I can't, coach!",
+    "I'm *full!"
+   ]
+  },
+  {
+   "id": "twist",
+   "who": "M",
+   "text": "I'm not a coach. I'm cleaning out my shelves.",
+   "cap": [
+    "I'm not a",
+    "coach. I'm cleaning",
+    "out my *shelves."
+   ]
+  },
+  {
+   "id": "quiet",
+   "who": "N",
+   "text": "You look at the empty fridge.",
+   "cap": [
+    "You look at",
+    "the *empty fridge."
+   ]
+  },
+  {
+   "id": "truth",
+   "who": "Y",
+   "text": "So all those reps...",
+   "cap": [
+    "So all those",
+    "*reps..."
+   ]
+  },
+  {
+   "id": "used",
+   "who": "M",
+   "text": "You moved a lot of cheese.",
+   "cap": [
+    "You moved a",
+    "lot of *cheese."
+   ]
+  },
+  {
+   "id": "late",
+   "who": "M",
+   "text": "Same time tomorrow, champ?",
+   "cap": [
+    "Same time *tomorrow,",
+    "champ?"
+   ]
+  },
+  {
+   "id": "last",
+   "who": "N",
+   "text": "You put the pickle jar back.",
+   "cap": [
+    "You put the",
+    "*pickle jar back."
+   ]
+  }
+ ]
+}

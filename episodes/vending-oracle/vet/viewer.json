@@ -1,0 +1,27 @@
+{"reviewer": "fresh viewer reviewer", "made_this_video": false,
+ "codes": {"viewer_1": "EGBHJ", "viewer_2": "PDCTP", "viewer_3": "LXVDV", "viewer_4": "PUVNH", "viewer_5": "NXXXF", "viewer_6": "EFTUP", "viewer_7": "VFCTZ"},
+ "questions": [
+  {"from": 0, "to": 2.0, "question": "what is he so geeked about?"},
+  {"from": 2.0, "to": 7.5, "question": "will the vending machine really tell his future?"},
+  {"from": 7.5, "to": 16.5, "question": "what will the prophecy say about his future?"},
+  {"from": 16.5, "to": 21.0, "question": "why does Greg object, and will the prophecy finish?"},
+  {"from": 21.0, "to": 26.5, "question": "a bag of chips is his destiny? how will Greg answer?"},
+  {"from": 26.5, "to": 33.0, "question": "will he find love?"},
+  {"from": 33.0, "to": 40.5, "question": "what does the machine really promise him?"},
+  {"from": 40.5, "to": 43.0, "question": "will the chips drop and prove the prophecy?"},
+  {"from": 43.0, "to": 47.5, "question": "how will Greg react to his destiny?"},
+  {"from": 47.5, "to": 51.0, "question": "will he really spend his whole lunch money?"},
+  {"from": 51.0, "to": 55.0, "question": "what does the prophecy taste like?"},
+  {"from": 55.0, "to": 61.1, "question": "why does he look back and what will he do next?"}
+ ],
+ "weakest": [
+  "0.0-2.0: the flat face on the hook line reads as deadpan, but the mouth never opens, so only the subtitle says he is talking",
+  "19.5-20.5: the wave reads, but Greg is not in the frame, so the words carry the action",
+  "4.5-6.0: the coin is held up by the machine, never clearly fed into the slot"
+ ],
+ "notes": [
+  {"level": "nit", "time": "0.0-2.0", "problem": "the spoken hook line has a closed mouth for the whole close-up; it reads as deadpan, which is funny, but the line lands slowly", "fix": "give the hook close-up a moving mouth, or one small eyebrow or eye beat, before the cut"},
+  {"level": "nit", "time": "19.5-20.5", "problem": "the line says Greg is waved away, but only you is on screen; the wave goes to nobody in view", "fix": "show Greg at the edge of the frame while the hand waves him off"},
+  {"level": "nit", "time": "4.5-6.0", "problem": "the coin is raised beside the machine, not put into a slot, so the feed is told by the words only", "fix": "move the hand to the coin slot so the coin is seen going in"}
+ ],
+ "previous": []}

@@ -5,6 +5,18 @@
   "gnome-landlord": "2027-01-01T07:15:30Z",
   "vending-oracle": "2027-01-01T07:15:30Z"
  },
- "note": "idea start = maker agents launched for the three films",
- "delivered_utc": {}
+ "note": "idea start = maker agents launched for the three films; delivered = ./geeked deliver ran (file in Finished Videos)",
+ "sound_jobs_done_utc": {"toaster-therapist": "2027-01-01T09:08:00Z", "gnome-landlord": "2027-01-01T09:09:16Z", "vending-oracle": "2027-01-01T09:10:01Z"},
+ "stills_vet_pass_utc": {"toaster-therapist": "2027-01-01T09:52:00Z", "gnome-landlord": "2027-01-01T09:49:00Z", "vending-oracle": "2027-01-01T09:53:00Z"},
+ "film_dispatched_utc": "2027-01-01T09:54:20Z",
+ "first_film_ready_utc": {"gnome-landlord": "2027-01-01T11:15:17Z", "vending-oracle": "2027-01-01T11:15:19Z", "toaster-therapist": "2027-01-01T11:54:07Z"},
+ "film_branches": {"toaster-therapist": "render-toaster-therapist-41bdba08ba", "gnome-landlord": "render-gnome-landlord-bec931b506", "vending-oracle": "render-vending-oracle-968a8442a5"},
+ "delivered_utc": {
+  "gnome-landlord": "2027-01-01T11:24:46Z",
+  "vending-oracle": "2027-01-01T11:24:46Z",
+  "toaster-therapist": "2027-01-01T11:58:46Z"
+ },
+ "vet_rounds": {"toaster-therapist": "stills 1, picture 1, viewer 1 (9.9, one nit left open)", "gnome-landlord": "stills 1, picture 1, viewer 1", "vending-oracle": "stills 1, picture 1, viewer 1 (9.7, three nits left open)"},
+ "wall_clock": "idea start 07:15:30Z -> last delivered 11:58:46Z = 4 h 43 min; film draw 09:54:20Z -> last film ready 11:54:07Z = 2 h; slowest toaster draw shard 119 min vs fastest 31 min",
+ "patch_proof": "out/test-patch/proof.txt: 00-patch-test shot c only, 1 of 4 pieces, 3 min 43 s runner"
 }

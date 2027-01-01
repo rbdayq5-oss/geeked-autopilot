@@ -1,0 +1,30 @@
+{
+  "reviewer": "Owen",
+  "made_this_video": false,
+  "codes": {
+    "viewer_1": "MFBWJ",
+    "viewer_2": "AGPFM",
+    "viewer_3": "BTAWG",
+    "viewer_4": "DADGL",
+    "viewer_5": "MNHGN",
+    "viewer_6": "GXANA",
+    "viewer_7": "GMEVY"
+  },
+  "questions": [
+    {"from": 0.0, "to": 8.0, "question": "Is the garden gnome really his landlord?"},
+    {"from": 8.0, "to": 16.5, "question": "Will Mr. Gnome take the rent envelope?"},
+    {"from": 16.5, "to": 26.5, "question": "How much money does the gnome demand, and can he pay it?"},
+    {"from": 26.5, "to": 35.0, "question": "Who is Greg, and will he go along with the landlord delusion?"},
+    {"from": 35.0, "to": 44.5, "question": "How far will the gnome's strict house rules go?"},
+    {"from": 44.5, "to": 48.7, "question": "What does the neighbor who stopped to watch think of this?"},
+    {"from": 48.7, "to": 53.4, "question": "Does he really want to live here, and what will the gnome answer?"},
+    {"from": 53.4, "to": 60.3, "question": "If he is moving out, what happens to the rent envelope?"}
+  ],
+  "weakest": [
+    "0.0-0.5: the first half second is only the words 'You're so' on a still face, a soft start before the swear and the premise land.",
+    "22.5-26.5: emptying both pockets onto the grass is played small in the wide shot, so the falling coins and the green bill are easy to miss.",
+    "42.0-48.5: the rule list and the inspection line sit on three nearly identical gnome close-ups, the plainest stretch of pictures in the film."
+  ],
+  "notes": [],
+  "previous": []
+}

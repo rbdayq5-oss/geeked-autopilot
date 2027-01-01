@@ -1,0 +1,313 @@
+{
+ "title": "The ATM is your priest",
+ "plant": "receipt",
+ "twist": "twist",
+ "cast": {
+  "M": {
+   "voice": "am_michael",
+   "speed": 1.0,
+   "fx": "speaker"
+  },
+  "G": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "person": "greg"
+  },
+  "O": {
+   "voice": "bf_alice",
+   "speed": 1.0,
+   "person": "granny",
+   "fx": "old"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "N",
+   "text": "You're so fucking geeked, you think the ATM is your priest.",
+   "cap": [
+    "You're so f**king",
+    "geeked, you think",
+    "the ATM is",
+    "your *priest."
+   ]
+  },
+  {
+   "id": "kneel",
+   "who": "N",
+   "text": "You kneel at the cash machine, receipt in hand.",
+   "cap": [
+    "You kneel at",
+    "the cash machine,",
+    "*receipt in hand."
+   ]
+  },
+  {
+   "id": "bless",
+   "who": "Y",
+   "text": "Forgive me, father, for I have sinned.",
+   "cap": [
+    "Forgive me, father,",
+    "for I have",
+    "*sinned."
+   ]
+  },
+  {
+   "id": "pin",
+   "who": "M",
+   "text": "Please enter your PIN.",
+   "cap": [
+    "Please enter your",
+    "*PIN."
+   ]
+  },
+  {
+   "id": "secret",
+   "who": "Y",
+   "text": "It's my secret sin.",
+   "cap": [
+    "It's my *secret",
+    "sin."
+   ]
+  },
+  {
+   "id": "thanks",
+   "who": "Y",
+   "text": "Thank you, father.",
+   "cap": [
+    "Thank you, *father."
+   ]
+  },
+  {
+   "id": "debt",
+   "who": "M",
+   "text": "I sense great debt in you.",
+   "cap": [
+    "I sense great",
+    "*debt in you."
+   ]
+  },
+  {
+   "id": "credit",
+   "who": "Y",
+   "text": "Yes, father. It's the credit card.",
+   "cap": [
+    "Yes, father. It's",
+    "the *credit card."
+   ]
+  },
+  {
+   "id": "penance",
+   "who": "M",
+   "text": "For your penance, say ten Hail Marys.",
+   "cap": [
+    "For your *penance,",
+    "say ten Hail",
+    "Marys."
+   ]
+  },
+  {
+   "id": "donation",
+   "who": "Y",
+   "text": "And a donation, father?",
+   "cap": [
+    "And a *donation,",
+    "father?"
+   ]
+  },
+  {
+   "id": "fee",
+   "who": "M",
+   "text": "There is a service fee of three dollars.",
+   "cap": [
+    "There is a",
+    "service *fee of",
+    "three dollars."
+   ]
+  },
+  {
+   "id": "greg",
+   "who": "N",
+   "text": "Then Greg walks up behind you.",
+   "cap": [
+    "Then *Greg walks",
+    "up behind you."
+   ]
+  },
+  {
+   "id": "line",
+   "who": "G",
+   "text": "Mate, you've been in there ten minutes.",
+   "cap": [
+    "Mate, you've been",
+    "in there *ten",
+    "minutes."
+   ]
+  },
+  {
+   "id": "busy",
+   "who": "Y",
+   "text": "Not now, Greg. I'm confessing.",
+   "cap": [
+    "Not now, Greg.",
+    "I'm *confessing."
+   ]
+  },
+  {
+   "id": "atm",
+   "who": "G",
+   "text": "It's a cash machine.",
+   "cap": [
+    "It's a *cash",
+    "machine."
+   ]
+  },
+  {
+   "id": "listener",
+   "who": "Y",
+   "text": "He's a very good listener.",
+   "cap": [
+    "He's a very",
+    "*good listener."
+   ]
+  },
+  {
+   "id": "granny",
+   "who": "O",
+   "text": "Hurry up, dear. I've got sins too.",
+   "cap": [
+    "Hurry up, dear.",
+    "I've got *sins",
+    "too."
+   ]
+  },
+  {
+   "id": "serious",
+   "who": "N",
+   "text": "You put both hands flat on the screen.",
+   "cap": [
+    "You put *both",
+    "hands flat on",
+    "the screen."
+   ]
+  },
+  {
+   "id": "worth",
+   "who": "Y",
+   "text": "Father, do I deserve forgiveness?",
+   "cap": [
+    "Father, do I",
+    "deserve",
+    "*forgiveness?"
+   ]
+  },
+  {
+   "id": "pause",
+   "who": "N",
+   "text": "The machine whirs. Nobody breathes.",
+   "cap": [
+    "The machine whirs.",
+    "*Nobody breathes."
+   ]
+  },
+  {
+   "id": "priest",
+   "who": "M",
+   "text": "Do you truly repent, my child?",
+   "cap": [
+    "Do you truly",
+    "*repent, my child?"
+   ]
+  },
+  {
+   "id": "repent",
+   "who": "Y",
+   "text": "With my whole overdraft.",
+   "cap": [
+    "With my whole",
+    "*overdraft."
+   ]
+  },
+  {
+   "id": "peace",
+   "who": "M",
+   "text": "Then go in peace.",
+   "cap": [
+    "Then go in",
+    "*peace."
+   ]
+  },
+  {
+   "id": "twist",
+   "who": "M",
+   "text": "Your penance is twenty dollars.",
+   "cap": [
+    "Your penance is",
+    "*twenty dollars."
+   ]
+  },
+  {
+   "id": "cash",
+   "who": "N",
+   "text": "Cash bursts out of the slot.",
+   "cap": [
+    "*Cash bursts out",
+    "of the slot."
+   ]
+  },
+  {
+   "id": "miracle",
+   "who": "Y",
+   "text": "A miracle!",
+   "cap": [
+    "A *miracle!"
+   ]
+  },
+  {
+   "id": "granny2",
+   "who": "O",
+   "text": "He gave me forty!",
+   "cap": [
+    "He gave me",
+    "*forty!"
+   ]
+  },
+  {
+   "id": "more",
+   "who": "Y",
+   "text": "Father, bless me with fifty!",
+   "cap": [
+    "Father, bless me",
+    "with *fifty!"
+   ]
+  },
+  {
+   "id": "denied",
+   "who": "M",
+   "text": "Insufficient funds.",
+   "cap": [
+    "Insufficient *funds."
+   ]
+  },
+  {
+   "id": "receipt",
+   "who": "N",
+   "text": "A receipt prints out for the blessing.",
+   "cap": [
+    "A *receipt prints",
+    "out for the",
+    "blessing."
+   ]
+  },
+  {
+   "id": "last",
+   "who": "N",
+   "text": "You keep the receipt as a holy relic.",
+   "cap": [
+    "You keep the",
+    "receipt as a",
+    "holy *relic."
+   ]
+  }
+ ]
+}
