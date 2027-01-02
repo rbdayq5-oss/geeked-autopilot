@@ -10,3 +10,5 @@ assets/voyage_*.wav
 episodes/*/audio/
 __pycache__/
 .DS_Store
+
+!assets/voyage-voyage.mp3
